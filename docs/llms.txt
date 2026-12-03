@@ -1,10 +1,10 @@
-# awesome-ai-agent-tools
+# Just Enough Tools (just-enough-tools)
 
 > Catalog of 5,874 tools for AI agents in 35 categories, plus a minimum-tool picker (scripts/toolpick.py) that says which tools a task or project actually needs.
 
 ## Use
-- [Picker usage](https://github.com/YOUR_GITHUB_USERNAME/awesome-ai-agent-tools#-pick-the-fewest-tools-the-minimum-tool-picker): python3 scripts/toolpick.py task "<task>" | scan <path> | search "<keywords>"
-- [All tools as JSON](https://your_github_username.github.io/awesome-ai-agent-tools/tools.json): name, url, description, category, pricing, stars, tags
+- [Picker usage](https://github.com/rohaansk/just-enough-tools#-pick-the-fewest-tools-the-minimum-tool-picker): python3 scripts/toolpick.py task "<task>" | scan <path> | search "<keywords>"
+- [All tools as JSON](https://rohaansk.github.io/just-enough-tools/tools.json): name, url, description, category, pricing, stars, tags
 
 ## Categories
 - Web Search & Research APIs (61): Give the agent facts it was not trained on: web search, academic search, and search over your own content.

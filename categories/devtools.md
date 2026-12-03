@@ -1,6 +1,6 @@
 # Developer Tools, Cloud & DevOps
 
-[← Back to the catalog](../README.md#developer-tools-cloud--devops) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=devtools)
+[← Back to the catalog](../README.md#developer-tools-cloud--devops) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=devtools)
 
 *🔧 Tools Your Agent Can Call* · 133 tools
 

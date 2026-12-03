@@ -1,6 +1,6 @@
 # Tool Platforms, MCP & Skills
 
-[← Back to the catalog](../README.md#tool-platforms-mcp--skills) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=integrations)
+[← Back to the catalog](../README.md#tool-platforms-mcp--skills) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=integrations)
 
 *🔧 Tools Your Agent Can Call* · 178 tools
 

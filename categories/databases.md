@@ -1,6 +1,6 @@
 # Databases & Data Platforms
 
-[← Back to the catalog](../README.md#databases--data-platforms) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=databases)
+[← Back to the catalog](../README.md#databases--data-platforms) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=databases)
 
 *🔧 Tools Your Agent Can Call* · 136 tools
 

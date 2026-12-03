@@ -1,6 +1,6 @@
 # Guardrails, Safety & Structured Output
 
-[← Back to the catalog](../README.md#guardrails-safety--structured-output) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=guardrails)
+[← Back to the catalog](../README.md#guardrails-safety--structured-output) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=guardrails)
 
 *🧱 Building Blocks* · 132 tools
 

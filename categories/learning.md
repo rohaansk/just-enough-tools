@@ -1,6 +1,6 @@
 # Learning Resources
 
-[← Back to the catalog](../README.md#learning-resources) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=learning)
+[← Back to the catalog](../README.md#learning-resources) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=learning)
 
 *📚 Learn* · 370 tools
 

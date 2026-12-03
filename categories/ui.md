@@ -1,6 +1,6 @@
 # Agent UIs & Chat Interfaces
 
-[← Back to the catalog](../README.md#agent-uis--chat-interfaces) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=ui)
+[← Back to the catalog](../README.md#agent-uis--chat-interfaces) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=ui)
 
 *🧱 Building Blocks* · 185 tools
 

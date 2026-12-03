@@ -1,6 +1,6 @@
 ---
 name: agent-tool-picker
-description: Decide which MCP servers, plugins or APIs (if any) a task or project actually needs, using the awesome-ai-agent-tools catalog. Use when the user asks what tools/MCPs/plugins to add, before installing any MCP server, when setting up a new project for an AI agent, or when a task seems to need an external capability (web, browser, database, SaaS app, media generation).
+description: Decide which MCP servers, plugins or APIs (if any) a task or project actually needs, using the Just Enough Tools catalog (just-enough-tools). Use when the user asks what tools/MCPs/plugins to add, before installing any MCP server, when setting up a new project for an AI agent, or when a task seems to need an external capability (web, browser, database, SaaS app, media generation).
 ---
 
 # Agent tool picker

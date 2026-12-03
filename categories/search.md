@@ -1,6 +1,6 @@
 # Web Search & Research APIs
 
-[← Back to the catalog](../README.md#web-search--research-apis) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=search)
+[← Back to the catalog](../README.md#web-search--research-apis) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=search)
 
 *🔧 Tools Your Agent Can Call* · 61 tools
 

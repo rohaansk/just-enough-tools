@@ -1,6 +1,6 @@
 # Other Awesome Lists
 
-[← Back to the catalog](../README.md#other-awesome-lists) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=awesome)
+[← Back to the catalog](../README.md#other-awesome-lists) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=awesome)
 
 *📚 Learn* · 211 tools
 

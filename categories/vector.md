@@ -1,6 +1,6 @@
 # Vector Databases
 
-[← Back to the catalog](../README.md#vector-databases) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=vector)
+[← Back to the catalog](../README.md#vector-databases) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=vector)
 
 *🔧 Tools Your Agent Can Call* · 39 tools
 

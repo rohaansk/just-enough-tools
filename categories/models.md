@@ -1,6 +1,6 @@
 # Models, Gateways & Inference
 
-[← Back to the catalog](../README.md#models-gateways--inference) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=models)
+[← Back to the catalog](../README.md#models-gateways--inference) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=models)
 
 *🧱 Building Blocks* · 354 tools
 

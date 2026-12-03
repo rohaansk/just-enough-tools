@@ -1,6 +1,6 @@
 # Research Agents
 
-[← Back to the catalog](../README.md#research-agents) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=research-agents)
+[← Back to the catalog](../README.md#research-agents) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=research-agents)
 
 *🤖 Ready-Made Agents* · 44 tools
 

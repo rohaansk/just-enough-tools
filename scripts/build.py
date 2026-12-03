@@ -11,7 +11,9 @@ import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / 'data' / 'config.json').read_text(encoding='utf-8'))
-REPO = CONFIG['repo']  # e.g. "your-username/awesome-ai-agent-tools"
+REPO = CONFIG['repo']  # e.g. "your-username/just-enough-tools"
+TITLE = 'Just Enough Tools'
+TAGLINE = "The AI agent tool catalog that tells you what you *don't* need."
 OWNER, NAME = REPO.split('/')
 if OWNER.startswith('YOUR_'):
     print('WARNING: set "repo" in data/config.json to your-username/repo-name so site links work.')
@@ -126,15 +128,18 @@ def popular(items, n):
 lines = []
 total = len(tools)
 lines += [
-    f'# 🛠️ Awesome AI Agent Tools',
+    f'# 🛠️ {TITLE}',
     '',
-    f'[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)',
     f'![Tools](https://img.shields.io/badge/tools-{total:,}-blue)'.replace(',', '%2C'),
     f'![Categories](https://img.shields.io/badge/categories-{len(CATS)}-orange)',
     f'![Updated](https://img.shields.io/badge/updated-{TODAY.replace("-", "--")}-brightgreen)',
+    f'[![Tests](https://github.com/{REPO}/actions/workflows/build.yml/badge.svg)](https://github.com/{REPO}/actions/workflows/build.yml)',
+    '[![License: CC BY 4.0 / MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MIT-lightgrey)](#-license)',
     '[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)',
     '',
-    '> **A searchable map of everything your AI agent can plug into**: search APIs, scrapers, browsers, sandboxes, '
+    f'> **{TAGLINE}**',
+    '>',
+    '> A searchable map of everything your AI agent can plug into: search APIs, scrapers, browsers, sandboxes, '
     'databases, MCP servers, frameworks, memory, evals and ready-made agents.',
     '',
     'An LLM on its own can only produce text. **Tools** are what let an agent look things up, open a page, run code, '
@@ -282,7 +287,7 @@ slim = [{k: t[k] for k in ('name', 'url', 'description', 'category', 'subcategor
 (docs / 'tools.json').write_text(json.dumps({'generated': TODAY, 'repo': REPO, 'groups': GROUPS, 'categories': CATS, 'tools': slim},
                                             ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 # llms.txt: a short, LLM-friendly map of the repo (https://llmstxt.org)
-llms = [f'# {NAME}', '', f'> Catalog of {total:,} tools for AI agents in {len(CATS)} categories, plus a minimum-tool picker '
+llms = [f'# {TITLE} ({NAME})', '', f'> Catalog of {total:,} tools for AI agents in {len(CATS)} categories, plus a minimum-tool picker '
         '(scripts/toolpick.py) that says which tools a task or project actually needs.', '',
         '## Use', f'- [Picker usage](https://github.com/{REPO}#-pick-the-fewest-tools-the-minimum-tool-picker): python3 scripts/toolpick.py task "<task>" | scan <path> | search "<keywords>"',
         f'- [All tools as JSON]({SITE}tools.json): name, url, description, category, pricing, stars, tags', '',

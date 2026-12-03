@@ -1,6 +1,6 @@
 # Instructions for AI coding agents
 
-This repository is a catalog of AI agent tools, plus a picker that decides which ones a task actually needs.
+This repository (Just Enough Tools, `just-enough-tools`) is a catalog of AI agent tools, plus a picker that decides which ones a task actually needs.
 
 ## When someone asks "what tools / MCP servers / plugins do I need?"
 

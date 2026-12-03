@@ -1,6 +1,6 @@
 # Support, Sales & Business Agents
 
-[← Back to the catalog](../README.md#support-sales--business-agents) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=business-agents)
+[← Back to the catalog](../README.md#support-sales--business-agents) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=business-agents)
 
 *🤖 Ready-Made Agents* · 40 tools
 

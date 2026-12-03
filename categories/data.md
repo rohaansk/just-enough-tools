@@ -1,6 +1,6 @@
 # Datasets & Synthetic Data
 
-[← Back to the catalog](../README.md#datasets--synthetic-data) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=data)
+[← Back to the catalog](../README.md#datasets--synthetic-data) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=data)
 
 *🧱 Building Blocks* · 101 tools
 

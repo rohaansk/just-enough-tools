@@ -1,6 +1,6 @@
 # Coding Agents
 
-[← Back to the catalog](../README.md#coding-agents) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=coding-agents)
+[← Back to the catalog](../README.md#coding-agents) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=coding-agents)
 
 *🤖 Ready-Made Agents* · 408 tools
 

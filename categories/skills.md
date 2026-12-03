@@ -1,6 +1,6 @@
 # Agent Skills, Rules & Plugins
 
-[← Back to the catalog](../README.md#agent-skills-rules--plugins) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=skills)
+[← Back to the catalog](../README.md#agent-skills-rules--plugins) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=skills)
 
 *🔧 Tools Your Agent Can Call* · 584 tools
 

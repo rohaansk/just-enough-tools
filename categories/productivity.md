@@ -1,6 +1,6 @@
 # Productivity & Communication
 
-[← Back to the catalog](../README.md#productivity--communication) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=productivity)
+[← Back to the catalog](../README.md#productivity--communication) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=productivity)
 
 *🔧 Tools Your Agent Can Call* · 115 tools
 

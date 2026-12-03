@@ -1,6 +1,6 @@
 # RAG & Retrieval
 
-[← Back to the catalog](../README.md#rag--retrieval) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=rag)
+[← Back to the catalog](../README.md#rag--retrieval) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=rag)
 
 *🧱 Building Blocks* · 92 tools
 

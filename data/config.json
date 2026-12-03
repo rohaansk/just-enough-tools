@@ -1,5 +1,5 @@
 {
-  "repo": "YOUR_GITHUB_USERNAME/awesome-ai-agent-tools",
+  "repo": "rohaansk/just-enough-tools",
   "sources": [
     {"name": "tayyabimam1/awesome-ai-agent-stack", "license": "CC BY 4.0, descriptions adapted"},
     {"name": "punkpeye/awesome-mcp-servers", "license": "MIT, descriptions adapted"},

@@ -1,6 +1,6 @@
 # Security
 
-This repo is a list of links plus a static website. The things that can go wrong are:
+Just Enough Tools is a list of links, a dependency-free picker script and a static website. The things that can go wrong are:
 
 - **A link points somewhere harmful** (a hijacked domain, a deleted repo re-registered by someone else, a malicious fork).
 - **A listed project helps people break a provider's terms** (account pooling, reselling subscriptions, CAPTCHA solving). These are removed on sight.

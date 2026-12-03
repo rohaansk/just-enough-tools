@@ -1,6 +1,6 @@
 # Domain-Specific Agents
 
-[← Back to the catalog](../README.md#domain-specific-agents) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=domain-agents)
+[← Back to the catalog](../README.md#domain-specific-agents) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=domain-agents)
 
 *🤖 Ready-Made Agents* · 143 tools
 

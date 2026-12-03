@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping keep this catalog useful! There are two ways to add or fix a tool.
+Thanks for helping keep Just Enough Tools useful! There are two ways to add or fix a tool.
 
 ## 1. Open an issue (easiest)
 

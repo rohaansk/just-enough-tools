@@ -1,6 +1,6 @@
 # Science, Health, Legal & Other Domains
 
-[← Back to the catalog](../README.md#science-health-legal--other-domains) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=domain-data)
+[← Back to the catalog](../README.md#science-health-legal--other-domains) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=domain-data)
 
 *🔧 Tools Your Agent Can Call* · 29 tools
 

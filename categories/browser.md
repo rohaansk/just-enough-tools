@@ -1,6 +1,6 @@
 # Browser Automation & Computer Use
 
-[← Back to the catalog](../README.md#browser-automation--computer-use) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=browser)
+[← Back to the catalog](../README.md#browser-automation--computer-use) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=browser)
 
 *🔧 Tools Your Agent Can Call* · 188 tools
 

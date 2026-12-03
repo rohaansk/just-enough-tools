@@ -1,6 +1,6 @@
 # Document Parsing & File Operations
 
-[← Back to the catalog](../README.md#document-parsing--file-operations) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=documents)
+[← Back to the catalog](../README.md#document-parsing--file-operations) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=documents)
 
 *🔧 Tools Your Agent Can Call* · 138 tools
 

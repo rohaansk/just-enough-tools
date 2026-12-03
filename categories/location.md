@@ -1,6 +1,6 @@
 # Maps, Location & Travel
 
-[← Back to the catalog](../README.md#maps-location--travel) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=location)
+[← Back to the catalog](../README.md#maps-location--travel) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=location)
 
 *🔧 Tools Your Agent Can Call* · 26 tools
 

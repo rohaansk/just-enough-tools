@@ -1,6 +1,6 @@
 # Image, Video & Creative Generation
 
-[← Back to the catalog](../README.md#image-video--creative-generation) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=media)
+[← Back to the catalog](../README.md#image-video--creative-generation) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=media)
 
 *🔧 Tools Your Agent Can Call* · 403 tools
 

@@ -1,6 +1,6 @@
 # Finance, Commerce & Marketing
 
-[← Back to the catalog](../README.md#finance-commerce--marketing) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=finance)
+[← Back to the catalog](../README.md#finance-commerce--marketing) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=finance)
 
 *🔧 Tools Your Agent Can Call* · 113 tools
 

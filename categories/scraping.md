@@ -1,6 +1,6 @@
 # Web Scraping & Crawling
 
-[← Back to the catalog](../README.md#web-scraping--crawling) · [Search on the website](https://your_github_username.github.io/awesome-ai-agent-tools/#cat=scraping)
+[← Back to the catalog](../README.md#web-scraping--crawling) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=scraping)
 
 *🔧 Tools Your Agent Can Call* · 83 tools
 

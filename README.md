@@ -1,16 +1,19 @@
-# 🛠️ Awesome AI Agent Tools
+# 🛠️ Just Enough Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![Tools](https://img.shields.io/badge/tools-5%2C874-blue)
 ![Categories](https://img.shields.io/badge/categories-35-orange)
 ![Updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen)
+[![Tests](https://github.com/rohaansk/just-enough-tools/actions/workflows/build.yml/badge.svg)](https://github.com/rohaansk/just-enough-tools/actions/workflows/build.yml)
+[![License: CC BY 4.0 / MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MIT-lightgrey)](#-license)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-> **A searchable map of everything your AI agent can plug into**: search APIs, scrapers, browsers, sandboxes, databases, MCP servers, frameworks, memory, evals and ready-made agents.
+> **The AI agent tool catalog that tells you what you *don't* need.**
+>
+> A searchable map of everything your AI agent can plug into: search APIs, scrapers, browsers, sandboxes, databases, MCP servers, frameworks, memory, evals and ready-made agents.
 
 An LLM on its own can only produce text. **Tools** are what let an agent look things up, open a page, run code, query data or send a message. This catalog merges and de-duplicates the best community lists into one place, sorted into **35 categories** with a hand-picked **Start here** shortlist (with pricing) at the top of each. Then it goes one step further: a **picker** that tells you which of them you *don't* need.
 
-### 🔎 [Search all 5,874 tools on the website →](https://your_github_username.github.io/awesome-ai-agent-tools/)
+### 🔎 [Search all 5,874 tools on the website →](https://rohaansk.github.io/just-enough-tools/)
 
 Filter by category, pricing and MCP support, or sort by GitHub stars. Prefer the terminal? Everything lives in [`data/tools.json`](data/tools.json).
 
@@ -19,7 +22,7 @@ Filter by category, pricing and MCP support, or sort by GitHub stars. Prefer the
 **Rule: if your coding agent can already do it, you get no tool.** Every extra MCP server costs context, adds a credential to leak, and makes tool selection worse. Describe a task, or point the picker at a project, and it tells you, step by step, what your agent can already do and what is worth adding. Configs come from each server's official README.
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/awesome-ai-agent-tools && cd awesome-ai-agent-tools
+git clone https://github.com/rohaansk/just-enough-tools && cd just-enough-tools
 python3 scripts/toolpick.py task "scrape 500 pages from a JS-heavy site, load them into Postgres, post a summary to Slack"
 python3 scripts/toolpick.py scan ~/code/my-app            # reads package.json, requirements, compose files, .env.example names
 python3 scripts/toolpick.py scan ~/code/my-app --write-mcp  # writes .mcp.json.suggested (never touches .mcp.json)
@@ -42,7 +45,7 @@ python3 scripts/toolpick.py scan ~/code/my-app --write-mcp  # writes .mcp.json.s
 **Use it from your coding agent:**
 - **Claude Code:** run `sh scripts/install_skill.sh` once. Then in any project, ask *"what tools do I need for this project?"* Inside this repo, the `/pick-tools` command works too.
 - **Codex, Cursor, Gemini CLI, Copilot:** they read [`AGENTS.md`](AGENTS.md) (Cursor also gets `.cursor/rules/`). Pass `--agent codex` and so on so the picker knows each agent's built-ins.
-- **No terminal?** Use the task box on the [website](https://your_github_username.github.io/awesome-ai-agent-tools/). It runs the same rules in your browser.
+- **No terminal?** Use the task box on the [website](https://rohaansk.github.io/just-enough-tools/). It runs the same rules in your browser.
 
 The picker is plain Python with no dependencies. Its rules are data you can improve: [`data/intents.json`](data/intents.json) (tasks), [`data/signals.json`](data/signals.json) (project scan), [`data/agents.json`](data/agents.json) (built-ins per agent), [`data/mcp_install.json`](data/mcp_install.json) (verified configs).
 
