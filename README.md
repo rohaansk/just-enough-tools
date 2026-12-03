@@ -2,7 +2,7 @@
 
 ![Tools](https://img.shields.io/badge/tools-5%2C866-blue)
 ![Categories](https://img.shields.io/badge/categories-35-orange)
-![Updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen)
+![Updated](https://img.shields.io/badge/updated-2026--12--03-brightgreen)
 [![Tests](https://github.com/rohaansk/just-enough-tools/actions/workflows/build.yml/badge.svg)](https://github.com/rohaansk/just-enough-tools/actions/workflows/build.yml)
 [![License: CC BY 4.0 / MIT](https://img.shields.io/badge/license-CC%20BY%204.0%20%2F%20MIT-lightgrey)](#-license)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -1407,4 +1407,4 @@ Star counts are refreshed weekly via the GitHub API.
 
 The list content is licensed [CC BY 4.0](LICENSE) (it includes material adapted from CC BY 4.0 sources). Scripts in `scripts/` and the website in `docs/` are [MIT](LICENSE-CODE).
 
-<sub>Last generated 2026-12-02 · 5,866 tools · 35 categories</sub>
+<sub>Last generated 2026-12-03 · 5,866 tools · 35 categories</sub>
