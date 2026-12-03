@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#memory--context-engineering) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=memory)
 
-*🧱 Building Blocks* · 136 tools
+*🧱 Building Blocks* · 137 tools
 
 Persistent memory, knowledge graphs and context management.
 
@@ -16,7 +16,7 @@ Persistent memory, knowledge graphs and context management.
 | [Cognee](https://github.com/topoteretes/cognee) 🔌 | Memory for agents built on knowledge graphs + vectors. | 🟣 OSS | 33.3k |
 | [LangMem](https://github.com/langchain-ai/langmem) | Long-term memory primitives for LangGraph agents. | 🟣 OSS | 1.8k |
 
-**Jump to:** [Memory layers & frameworks](#memory-layers--frameworks) (42) · [Memory for coding agents](#memory-for-coding-agents) (21) · [Knowledge & code graphs](#knowledge--code-graphs) (15) · [Codebase context & packing](#codebase-context--packing) (14) · [Context compression & management](#context-compression--management) (14) · [Memory MCP servers](#memory-mcp-servers) (3) · [MCP server](#mcp-server) (16) · [More tools](#more-tools) (6)
+**Jump to:** [Memory layers & frameworks](#memory-layers--frameworks) (42) · [Memory for coding agents](#memory-for-coding-agents) (21) · [Knowledge & code graphs](#knowledge--code-graphs) (16) · [Codebase context & packing](#codebase-context--packing) (14) · [Context compression & management](#context-compression--management) (14) · [Memory MCP servers](#memory-mcp-servers) (3) · [MCP server](#mcp-server) (16) · [More tools](#more-tools) (6)
 
 ## Memory layers & frameworks
 
@@ -99,6 +99,7 @@ Persistent memory, knowledge graphs and context management.
 | [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Interactive knowledge graphs from any code. | 🟣 OSS | 92.8k |
 | [codegraph](https://github.com/colbymchenry/codegraph) | Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini. | 🟣 OSS | 77.7k |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) 🔌 | Code intelligence MCP server that indexes codebases into a persistent graph. | 🟣 OSS | 48.7k |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) | GitNexus: The Zero-Server Code Intelligence Engine. | 🟣 OSS | 48.6k |
 | [gbrain](https://github.com/garrytan/gbrain) | Self-wiring knowledge graph brain for AI agents with hybrid search. | 🟣 OSS | 33.1k |
 | [code-review-graph](https://github.com/tirth8205/code-review-graph) | Local-first code-intelligence graph so agents read only what matters. | 🟣 OSS | 32.8k |
 | [semantica](https://github.com/semantica-agi/semantica) | Graph-native infrastructure for building context graphs and accountable AI systems. | 🟣 OSS | 14.6k |

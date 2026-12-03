@@ -2,11 +2,11 @@
 
 [← Back to the catalog](../README.md#learning-resources) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=learning)
 
-*📚 Learn* · 370 tools
+*📚 Learn* · 368 tools
 
 Courses, cookbooks, tutorials and reference architectures.
 
-**Jump to:** [Foundations](#foundations) (88) · [Agents & AI engineering](#agents--ai-engineering) (48) · [Prompt engineering](#prompt-engineering) (31) · [Research](#research) (28) · [RL & post-training](#rl--post-training) (26) · [Build it from scratch](#build-it-from-scratch) (21) · [Interpretability](#interpretability) (20) · [Guides & best practices](#guides--best-practices) (17) · [Reinforcement learning](#reinforcement-learning) (17) · [Cookbooks](#cookbooks) (13) · [Example apps & use cases](#example-apps--use-cases) (11) · [System prompt collections](#system-prompt-collections) (10) · [Templates & starter kits](#templates--starter-kits) (10) · [Reference architectures](#reference-architectures) (9) · [Steering & model editing](#steering--model-editing) (3) · [Alignment](#alignment) (2) · [Benchmarks & papers](#benchmarks--papers) (1) · [Production RAG systems](#production-rag-systems) (1) · [More tools](#more-tools) (14)
+**Jump to:** [Foundations](#foundations) (87) · [Agents & AI engineering](#agents--ai-engineering) (48) · [Prompt engineering](#prompt-engineering) (31) · [Research](#research) (27) · [RL & post-training](#rl--post-training) (26) · [Build it from scratch](#build-it-from-scratch) (21) · [Interpretability](#interpretability) (20) · [Guides & best practices](#guides--best-practices) (17) · [Reinforcement learning](#reinforcement-learning) (17) · [Cookbooks](#cookbooks) (13) · [Example apps & use cases](#example-apps--use-cases) (11) · [System prompt collections](#system-prompt-collections) (10) · [Templates & starter kits](#templates--starter-kits) (10) · [Reference architectures](#reference-architectures) (9) · [Steering & model editing](#steering--model-editing) (3) · [Alignment](#alignment) (2) · [Benchmarks & papers](#benchmarks--papers) (1) · [Production RAG systems](#production-rag-systems) (1) · [More tools](#more-tools) (14)
 
 ## Foundations
 
@@ -16,7 +16,6 @@ Courses, cookbooks, tutorials and reference architectures.
 | [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all. | 🟣 OSS | 92.2k |
 | [llm-course](https://github.com/mlabonne/llm-course) | LLM roadmap with Colab notebooks. | 🟣 OSS | 85.1k |
 | [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 12-week AI curriculum. | 🟣 OSS | 70.9k |
-| [up](https://github.com/byoungd/up) | Bilingual lifelong learning guide covering AI, learning, wealth, and life. | 🟣 OSS | 70.6k |
 | [Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Learn how to develop, deploy and iterate on production-grade ML applications. | 🟣 OSS | 50k |
 | [cs249rbook](https://github.com/harvard-edge/cs249r_book) | Harvard machine learning systems textbook covering scaling, agentic AI and physical AI. | 🟣 OSS | 30.2k |
 | [fastbook](https://github.com/fastai/fastbook) | The fast.ai deep learning book as Jupyter notebooks. | 🟣 OSS | 25.5k |
@@ -194,7 +193,6 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [papers-we-love](https://github.com/papers-we-love/papers-we-love) | Reading group for classic CS papers. | 🟣 OSS | 111.6k |
 | [google-research](https://github.com/google-research/google-research) | Code for Google Research papers. | 🟣 OSS | 39.2k |
 | [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | GenAI research updates and interview prep. | 🟣 OSS | 30.3k |
 | [mamba](https://github.com/state-spaces/mamba) | Selective state-space sequence models; the leading Transformer alternative. | 🟣 OSS | 19k |

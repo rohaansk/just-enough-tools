@@ -20,7 +20,7 @@ Libraries for writing your own single agents.
 | [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript toolkit for AI apps and agents. | 🟣 OSS | 28k |
 | [Agno](https://github.com/agno-agi/agno) | Fast framework and runtime for agents with memory and knowledge. | 🟣 OSS | 43.2k |
 
-**Jump to:** [Core frameworks](#core-frameworks) (93) · [Azure AI Foundry](#azure-ai-foundry) (39) · [Go, Java, Rust, Ruby & other languages](#go-java-rust-ruby--other-languages) (29) · [TypeScript & JavaScript frameworks](#typescript--javascript-frameworks) (16) · [LLM SDKs & tokenizers](#llm-sdks--tokenizers) (13) · [More tools](#more-tools) (6)
+**Jump to:** [Core frameworks](#core-frameworks) (95) · [Azure AI Foundry](#azure-ai-foundry) (37) · [Go, Java, Rust, Ruby & other languages](#go-java-rust-ruby--other-languages) (29) · [TypeScript & JavaScript frameworks](#typescript--javascript-frameworks) (16) · [LLM SDKs & tokenizers](#llm-sdks--tokenizers) (13) · [More tools](#more-tools) (6)
 
 ## Core frameworks
 
@@ -31,6 +31,8 @@ Libraries for writing your own single agents.
 | [AgentScope](https://github.com/agentscope-ai/agentscope) | Build agents you can see, understand and trust. | 🟣 OSS | 36.1k |
 | [LangChain Deep Agents](https://github.com/langchain-ai/deepagents) | The batteries-included agent harness. | 🟣 OSS | 31.3k |
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | Microsoft's SDK for building LLM agents into .NET, Python, and Java apps. | 🟣 OSS | 28.8k |
+| [harness2](https://github.com/google-research/harness2) | Framework that optimizes the prompts, tools, memory and orchestration around a model. | 🟣 OSS | 24.1k |
+| [dsh-superagent](https://github.com/deepseek-ai/dsh-superagent-prototype) | Towards a more autonomous agent system: the DeepSeek Harness super-agent prototype. | 🟣 OSS | 23.4k |
 | [Rasa](https://github.com/RasaHQ/rasa) | Open-source machine learning framework for text and voice assistants. | 🟣 OSS | 21.4k |
 | [openworker](https://github.com/andrewyng/openworker) | Andrew Ng's open agentic-worker framework. | 🟣 OSS | 19.4k |
 | [agent-lightning](https://github.com/microsoft/agent-lightning) | The absolute trainer to light up AI agents. | 🟣 OSS | 19k |
@@ -124,8 +126,6 @@ Libraries for writing your own single agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [harness2](https://github.com/google-research/harness2) | Framework that optimizes the prompts, tools, memory and orchestration around a model. | 🟣 OSS | 24.1k |
-| [dsh-superagent](https://github.com/deepseek-ai/dsh-superagent-prototype) | Towards a more autonomous agent system: the DeepSeek Harness super-agent prototype. | 🟣 OSS | 23.4k |
 | [Kortix](https://github.com/kortix-ai/CompanyOS) | The open-source operating system for your company: multiplayer AI agents, your company as code, sovereign on your infrastructure. | 🟣 OSS | 20.7k |
 | [Paradev](https://github.com/ParadevAI/Paradev) | Paradev (formerly Superset) is an agentic IDE to orchestrate 100+ coding agents in parallel. Run any agent with your own subscription. | 🟣 OSS | 16.3k |
 | [ironclaw](https://github.com/nearai/ironclaw) | IronClaw is an Agent OS focused on privacy, security and extensibility. | 🟣 OSS | 12.7k |

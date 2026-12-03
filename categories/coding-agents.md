@@ -19,7 +19,7 @@ IDE, terminal and autonomous software-engineering agents.
 | [OpenHands](https://github.com/OpenHands/OpenHands) | Open platform for autonomous software engineering agents. | 🟣 OSS + Cloud | 93.6k |
 | [Cursor](https://cursor.com) | AI-first code editor with background agents. | 🟡 Free tier | — |
 
-**Jump to:** [IDE, editor & desktop agents](#ide-editor--desktop-agents) (63) · [Terminal coding agents](#terminal-coding-agents) (63) · [Multi-agent orchestration on top of coding agents](#multi-agent-orchestration-on-top-of-coding-agents) (56) · [General-purpose agent harnesses](#general-purpose-agent-harnesses) (38) · [Remote control & session monitoring](#remote-control--session-monitoring) (35) · [Code review](#code-review) (29) · [Autonomous software engineers](#autonomous-software-engineers) (24) · [Protocols & standards](#protocols--standards) (23) · [App builders](#app-builders) (8) · [Account, session & proxy managers](#account-session--proxy-managers) (6) · [CI & GitHub Actions](#ci--github-actions) (4) · [MCP server](#mcp-server) (3) · [More tools](#more-tools) (48)
+**Jump to:** [IDE, editor & desktop agents](#ide-editor--desktop-agents) (63) · [Terminal coding agents](#terminal-coding-agents) (63) · [Multi-agent orchestration on top of coding agents](#multi-agent-orchestration-on-top-of-coding-agents) (56) · [General-purpose agent harnesses](#general-purpose-agent-harnesses) (38) · [Remote control & session monitoring](#remote-control--session-monitoring) (36) · [Code review](#code-review) (28) · [Autonomous software engineers](#autonomous-software-engineers) (24) · [Protocols & standards](#protocols--standards) (23) · [App builders](#app-builders) (8) · [Account, session & proxy managers](#account-session--proxy-managers) (6) · [CI & GitHub Actions](#ci--github-actions) (4) · [MCP server](#mcp-server) (3) · [More tools](#more-tools) (48)
 
 ## IDE, editor & desktop agents
 
@@ -267,6 +267,7 @@ IDE, terminal and autonomous software-engineering agents.
 |------|--------------|---------|---------:|
 | [t3code](https://github.com/pingdotgg/t3code) | Mobile, web and desktop control surface for the coding agents on your machine. | 🟣 OSS | 62.1k |
 | [happy](https://github.com/slopus/happy) | Mobile client for monitoring Claude Code sessions. | 🟣 OSS | 24.7k |
+| [CodexBar](https://github.com/steipete/CodexBar) | Menu-bar usage tracker for Codex and other coding agents. | 🟣 OSS | 23.2k |
 | [hermes-webui](https://github.com/nesquena/hermes-webui) | Web interface for using Hermes Agent from a browser or a phone. | 🟣 OSS | 19.5k |
 | [cc-connect](https://github.com/chenhg5/cc-connect) | Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Disco. | 🟣 OSS | 16.4k |
 | [claudecodeui](https://github.com/siteboon/claudecodeui) | Use Claude Code on mobile and web via CloudCLI. | 🟣 OSS | 14.6k |
@@ -305,7 +306,6 @@ IDE, terminal and autonomous software-engineering agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for reviewing what your agent just did to git. | 🟣 OSS | 83.9k |
 | [OpenCodeReview](https://github.com/alibaba/open-code-review) | Hybrid deterministic + LLM code review, battle-tested at Alibaba scale. | 🟣 OSS | 52.6k |
 | [PR-Agent](https://github.com/The-PR-Agent/pr-agent) | AI pull-request review, description and improvement suggestions. | 🟣 OSS | 16.3k |
 | [react-doctor](https://github.com/millionco/react-doctor) | Scanner that catches problems in React code written by AI coding agents. | 🟣 OSS | 15.1k |

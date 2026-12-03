@@ -18,7 +18,7 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server) 🔌 | Native Go MCP server for Kubernetes and OpenShift. | 🟣 OSS | 2.3k |
 | [Context7](https://github.com/upstash/context7) 🔌 | Up-to-date library documentation for coding agents over MCP. | 🟣 OSS + Cloud | 64.9k |
 
-**Jump to:** [Developer utilities](#developer-utilities) (35) · [Cloud & DevOps servers](#cloud--devops-servers) (14) · [Git & commit tools](#git--commit-tools) (6) · [MCP server](#mcp-server) (70) · [More tools](#more-tools) (1)
+**Jump to:** [Developer utilities](#developer-utilities) (34) · [Cloud & DevOps servers](#cloud--devops-servers) (14) · [Git & commit tools](#git--commit-tools) (7) · [MCP server](#mcp-server) (70) · [More tools](#more-tools) (1)
 
 ## Developer utilities
 
@@ -30,7 +30,6 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [Pydantic](https://github.com/pydantic/pydantic) | Data validation in Python using type hints; core of most agent frameworks. | 🟣 OSS | 29.5k |
 | [rocketride-server](https://github.com/rocketride-org/rocketride-server) 🔌 | High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model pr. | 🟣 OSS | 20k |
 | [tenacity](https://github.com/jd/tenacity) | Python retry library with exponential backoff for flaky LLM API calls. | 🟣 OSS | 8.8k |
-| [ts-jest](https://github.com/kulshekhar/ts-jest) | A Jest transformer for testing TypeScript projects with source map support. | 🟣 OSS | 7.1k |
 | [jscpd](https://github.com/kucherenko/jscpd) 🔌 🎖️ | A copy and paste detector for source code supporting multiple languages. | 🟣 OSS | 6.6k |
 | [git-sim](https://github.com/initialcommit-com/git-sim) | Visual layer for Git to simulate, record, replay, and share entire Git workflows. | 🟣 OSS | 4.7k |
 | [kube-ps1](https://github.com/jonmosco/kube-ps1) | Shows Kubernetes prompt info in bash, fish, and zsh shells. | 🟣 OSS | 3.8k |
@@ -83,6 +82,7 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for reviewing what your agent just did to git. | 🟣 OSS | 83.9k |
 | [aicommits](https://github.com/Nutlope/aicommits) | Write git commit messages with AI. | 🟣 OSS | 9.1k |
 | [opencommit](https://github.com/di-sukharev/opencommit) | Generate commit messages with an LLM. | 🟣 OSS | 7.5k |
 | [sem](https://github.com/Ataraxy-Labs/sem) | Entity-level diffs, blame and impact analysis on top of git, built for coding agents. | 🟣 OSS | 3.5k |

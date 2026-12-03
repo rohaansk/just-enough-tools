@@ -2,11 +2,11 @@
 
 [← Back to the catalog](../README.md#support-sales--business-agents) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=business-agents)
 
-*🤖 Ready-Made Agents* · 40 tools
+*🤖 Ready-Made Agents* · 41 tools
 
 Customer support, CRM, sales and back-office agents.
 
-**Jump to:** [Bots & support platforms](#bots--support-platforms) (9) · [MCP server](#mcp-server) (3) · [More tools](#more-tools) (28)
+**Jump to:** [Bots & support platforms](#bots--support-platforms) (9) · [MCP server](#mcp-server) (3) · [More tools](#more-tools) (29)
 
 ## Bots & support platforms
 
@@ -34,6 +34,7 @@ Customer support, CRM, sales and back-office agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [postiz-app](https://github.com/gitroomhq/postiz-app) | The ultimate agentic social media scheduling tool. | 🟣 OSS | 41.7k |
 | [Ada](https://www.ada.cx) | Autonomous resolution. Multi-channel. SOP Playbooks. | — | — |
 | [Apollo.io](https://www.apollo.io) | AI prospecting, sequences, scoring. 275M+ contacts. | — | — |
 | [Assembled](https://www.assembled.com) | Workforce-aware handoffs. End-to-end resolution. | — | — |

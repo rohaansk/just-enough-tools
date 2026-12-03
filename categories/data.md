@@ -2,17 +2,16 @@
 
 [← Back to the catalog](../README.md#datasets--synthetic-data) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=data)
 
-*🧱 Building Blocks* · 101 tools
+*🧱 Building Blocks* · 100 tools
 
 Data for training, fine-tuning and evaluating agents.
 
-**Jump to:** [Data processing](#data-processing) (24) · [Datasets](#datasets) (18) · [NLP libraries](#nlp-libraries) (15) · [Labeling & annotation](#labeling--annotation) (13) · [Synthetic data](#synthetic-data) (11) · [Data quality & validation](#data-quality--validation) (10) · [Data versioning, catalogs & feature stores](#data-versioning-catalogs--feature-stores) (9) · [Graph analysis libraries](#graph-analysis-libraries) (1)
+**Jump to:** [Data processing](#data-processing) (23) · [Datasets](#datasets) (18) · [NLP libraries](#nlp-libraries) (15) · [Labeling & annotation](#labeling--annotation) (13) · [Synthetic data](#synthetic-data) (11) · [Data quality & validation](#data-quality--validation) (10) · [Data versioning, catalogs & feature stores](#data-versioning-catalogs--feature-stores) (9) · [Graph analysis libraries](#graph-analysis-libraries) (1)
 
 ## Data processing
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | A real-time analytics database management system for high-performance queries. | 🟣 OSS | 51k |
 | [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.3k |
 | [airbyte](https://github.com/airbytehq/airbyte) | Open-source ELT platform with 600+ data connectors. | 🟣 OSS | 22.4k |
 | [dask](https://github.com/dask/dask) | Parallel computing library scaling Python data workflows. | 🟣 OSS | 14k |

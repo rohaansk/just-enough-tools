@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#image-video--creative-generation) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=media)
 
-*🔧 Tools Your Agent Can Call* · 403 tools
+*🔧 Tools Your Agent Can Call* · 402 tools
 
 Generate and edit images, video, music, 3D and design assets.
 
@@ -18,7 +18,7 @@ Generate and edit images, video, music, 3D and design assets.
 | [FFmpeg](https://ffmpeg.org) | The universal tool agents call to cut, convert and stitch media. | 🟣 OSS | — |
 | [Figma MCP server](https://help.figma.com/hc/en-us/articles/32132100833559) | Official MCP server that gives agents design context from Figma files. | 🟡 Free tier | — |
 
-**Jump to:** [Video generation](#video-generation) (89) · [Creative & app-control servers](#creative--app-control-servers) (51) · [ComfyUI extensions](#comfyui-extensions) (40) · [Image editing, upscaling & restoration](#image-editing-upscaling--restoration) (37) · [Image generation UIs](#image-generation-uis) (33) · [Image models & inference](#image-models--inference) (33) · [3D generation](#3d-generation) (30) · [Avatars & lip-sync](#avatars--lip-sync) (13) · [Training & fine-tuning](#training--fine-tuning) (11) · [Audio & music generation](#audio--music-generation) (9) · [Design](#design) (1) · [Media ingestion](#media-ingestion) (1) · [MCP server](#mcp-server) (29) · [More tools](#more-tools) (19)
+**Jump to:** [Video generation](#video-generation) (89) · [Creative & app-control servers](#creative--app-control-servers) (51) · [ComfyUI extensions](#comfyui-extensions) (40) · [Image editing, upscaling & restoration](#image-editing-upscaling--restoration) (36) · [Image generation UIs](#image-generation-uis) (33) · [Image models & inference](#image-models--inference) (33) · [3D generation](#3d-generation) (30) · [Avatars & lip-sync](#avatars--lip-sync) (13) · [Training & fine-tuning](#training--fine-tuning) (11) · [Audio & music generation](#audio--music-generation) (9) · [Design](#design) (1) · [Media ingestion](#media-ingestion) (1) · [MCP server](#mcp-server) (29) · [More tools](#more-tools) (19)
 
 ## Video generation
 
@@ -219,7 +219,6 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Real-time face swap for live video from a single image. | 🟣 OSS | 98.2k |
 | [upscayl](https://github.com/upscayl/upscayl) | Free open-source AI image upscaler for desktop. | 🟣 OSS | 52.7k |
 | [facefusion](https://github.com/facefusion/facefusion) | Industry-leading face swap and manipulation platform. | 🟣 OSS | 30.7k |
 | [rembg](https://github.com/danielgatis/rembg) | Remove image backgrounds with AI, via CLI or library. | 🟣 OSS | 25.5k |

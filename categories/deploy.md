@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#deployment--agent-infrastructure) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=deploy)
 
-*🧱 Building Blocks* · 102 tools
+*🧱 Building Blocks* · 101 tools
 
 Host, serve, scale and secure agents in production.
 
@@ -16,7 +16,7 @@ Host, serve, scale and secure agents in production.
 | [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore) | Runtime, memory, identity and gateway for agents on AWS. | 🔵 Paid | — |
 | [Trigger.dev](https://github.com/triggerdotdev/trigger.dev) | Background jobs and durable AI tasks in TypeScript. | 🟣 OSS + Cloud | 16.8k |
 
-**Jump to:** [Model serving](#model-serving) (25) · [MLOps platforms & pipelines](#mlops-platforms--pipelines) (22) · [Self-hosting & PaaS](#self-hosting--paas) (13) · [Kubernetes for AI workloads](#kubernetes-for-ai-workloads) (10) · [Durable execution & background agents](#durable-execution--background-agents) (9) · [Experiment tracking](#experiment-tracking) (8) · [Serverless](#serverless) (5) · [GitOps, CI & dev environments](#gitops-ci--dev-environments) (2) · [More tools](#more-tools) (3)
+**Jump to:** [Model serving](#model-serving) (25) · [MLOps platforms & pipelines](#mlops-platforms--pipelines) (22) · [Self-hosting & PaaS](#self-hosting--paas) (12) · [Kubernetes for AI workloads](#kubernetes-for-ai-workloads) (10) · [Durable execution & background agents](#durable-execution--background-agents) (9) · [Experiment tracking](#experiment-tracking) (8) · [Serverless](#serverless) (5) · [GitOps, CI & dev environments](#gitops-ci--dev-environments) (2) · [More tools](#more-tools) (3)
 
 ## Model serving
 
@@ -79,7 +79,6 @@ Host, serve, scale and secure agents in production.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [CodexBar](https://github.com/steipete/CodexBar) | Menu-bar usage tracker for Codex and other coding agents. | 🟣 OSS | 23.2k |
 | [sealos](https://github.com/labring/sealos) | Kubernetes-based cloud platform that deploys projects from GitHub or an AI coding agent. | 🟣 OSS | 18.4k |
 | [peon-ping](https://github.com/PeonPing/peon-ping) | Warcraft III Peon voice notifications for Claude Code, Codex, IDEs and any AI agent, so you can stop babysitting your terminal. | 🟣 OSS | 5.1k |
 | [cli-printing-press](https://github.com/mvanhorn/cli-printing-press) | Finds every API's hidden identity, absorbs competing tools' features, then builds the GOAT CLI, designed for AI agents first. | 🟣 OSS | 5k |

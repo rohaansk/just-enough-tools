@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#productivity--communication) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=productivity)
 
-*🔧 Tools Your Agent Can Call* · 115 tools
+*🔧 Tools Your Agent Can Call* · 113 tools
 
 Email, calendar, chat, docs, tickets: the systems teams already live in.
 
@@ -21,7 +21,7 @@ Email, calendar, chat, docs, tickets: the systems teams already live in.
 | [Twilio](https://www.twilio.com) | SMS, WhatsApp and voice messaging. | 🔵 Paid | — |
 | [Cal.com](https://github.com/calcom/cal.com) | Open scheduling infrastructure: availability and bookings. | 🟣 OSS + Cloud | — |
 
-**Jump to:** [Productivity, files & business servers](#productivity-files--business-servers) (39) · [MCP server](#mcp-server) (58) · [More tools](#more-tools) (8)
+**Jump to:** [Productivity, files & business servers](#productivity-files--business-servers) (37) · [MCP server](#mcp-server) (58) · [More tools](#more-tools) (8)
 
 ## Productivity, files & business servers
 
@@ -32,11 +32,9 @@ Email, calendar, chat, docs, tickets: the systems teams already live in.
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) 🔌 | Build n8n workflows from Claude, Cursor or Windsurf. | 🟣 OSS | 23.3k |
 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🔌 | MCP server that lets AI agents work with Xiaohongshu (RedNote). | 🟣 OSS | 17.1k |
 | [Baileys](https://github.com/WhiskeySockets/Baileys) | WhatsApp Web API for building messaging agents. | 🟣 OSS | 11.6k |
-| [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) 🔌 | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2. | 🟣 OSS | 8k |
 | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) 🔌 | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills. | 🟣 OSS | 6.5k |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) 🔌 | MCP server for Atlassian tools (Confluence, Jira). | 🟣 OSS | 6.1k |
 | [zotero-mcp](https://github.com/54yyyu/zotero-mcp) 🔌 | Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get. | 🟣 OSS | 5.9k |
-| [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) 🔌 | TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. St. | 🟣 OSS | 5.3k |
 | [mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) 🔌 | MCP server that interacts with Obsidian via the Obsidian rest API community plugin. | 🟣 OSS | 4.5k |
 | [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) 🔌 | A Model Context Protocol server for Excel file manipulation. | 🟣 OSS | 4.3k |
 | [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) 🔌 | Open-source MCP server for LinkedIn. Give Claude and any MCP-compatible AI agent access to profiles, companies, jobs, and messages. | 🟣 OSS | 4.2k |

@@ -2,17 +2,16 @@
 
 [← Back to the catalog](../README.md#personal-assistants--general-agents) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=assistants)
 
-*🤖 Ready-Made Agents* · 199 tools
+*🤖 Ready-Made Agents* · 198 tools
 
 General-purpose and personal agents.
 
-**Jump to:** [Personal agents](#personal-agents) (81) · [Task-specific assistants](#task-specific-assistants) (71) · [Second brain & knowledge](#second-brain--knowledge) (13) · [Voice assistants & companions](#voice-assistants--companions) (12) · [CLI assistants](#cli-assistants) (6) · [Autonomous agents (2023 wave)](#autonomous-agents-2023-wave) (1) · [Chat bots](#chat-bots) (1) · [MCP server](#mcp-server) (5) · [More tools](#more-tools) (9)
+**Jump to:** [Personal agents](#personal-agents) (80) · [Task-specific assistants](#task-specific-assistants) (71) · [Second brain & knowledge](#second-brain--knowledge) (13) · [Voice assistants & companions](#voice-assistants--companions) (12) · [CLI assistants](#cli-assistants) (6) · [Autonomous agents (2023 wave)](#autonomous-agents-2023-wave) (1) · [Chat bots](#chat-bots) (1) · [MCP server](#mcp-server) (5) · [More tools](#more-tools) (9)
 
 ## Personal agents
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent internet capability layer connecting AI agents to live web services. | 🟣 OSS | 112.2k |
 | [nanobot](https://github.com/HKUDS/nanobot) | Ultra-lightweight, open-source, self-hosted personal AI agent framework in Python with WebUI. | 🟣 OSS | 50.1k |
 | [OpenHuman](https://github.com/tinyhumansai/openhuman) | Local-first personal AI agent harness with persistent memory. | 🟣 OSS | 42.7k |
 | [QwenPaw](https://github.com/agentscope-ai/QwenPaw) | Personal AI assistant workstation deployable locally or in the cloud. | 🟣 OSS | 37.8k |

@@ -17,7 +17,7 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | Agents role-play a software company. | 🟣 OSS | 71.3k |
 | [A2A Protocol](https://github.com/a2aproject/A2A) | Open protocol for agent-to-agent communication. | 🟣 OSS | 26.6k |
 
-**Jump to:** [Multi-agent systems](#multi-agent-systems) (68) · [MCP server](#mcp-server) (12) · [More tools](#more-tools) (25)
+**Jump to:** [Multi-agent systems](#multi-agent-systems) (69) · [MCP server](#mcp-server) (12) · [More tools](#more-tools) (24)
 
 ## Multi-agent systems
 
@@ -26,6 +26,7 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 | [Paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work. | 🟣 OSS | 114.2k |
 | [MiroFish](https://github.com/666ghj/MiroFish) | A simple and universal swarm intelligence engine, predicting anything. | 🟣 OSS | 85.7k |
 | [Ruflo](https://github.com/ruvnet/ruflo) | Agent harness for deploying multi-player swarms and autonomous workflows. | 🟣 OSS | 81.8k |
+| [AutoGen](https://github.com/microsoft/autogen) | Conversational multi-agent systems. | 🟣 OSS | 61.9k |
 | [OpenManus](https://github.com/FoundationAgents/OpenManus) | Open-source generalist multi-agent framework. | 🟣 OSS | 59k |
 | [multica](https://github.com/multica-ai/multica) | Make humans and AI agents work as one team; open-source and self-hostable. | 🟣 OSS | 56.3k |
 | [CowAgent](https://github.com/zhayujie/CowAgent) | Open-source super AI assistant and self-evolving agent harness. | 🟣 OSS | 47.9k |
@@ -113,7 +114,6 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [AutoGen](https://github.com/microsoft/autogen) | Conversational multi-agent systems. | 🟣 OSS | 61.9k |
 | [AgentVerse](https://github.com/OpenBMB/AgentVerse) | Framework for building custom multi-agent environments to accomplish collaborative tasks. | 🟣 OSS | — |
 | [Atomic Mail Agentic](https://github.com/Atomic-Mail/atomic-mail-agentic) 🔌 | Gives each agent its own inbox registered by proof-of-work, with send and receive over JMAP. | 🟣 OSS | — |
 | [AWS Bedrock Agents](https://docs.aws.amazon.com/bedrock/latest/userguide/agents.html) | Managed AWS infrastructure for agents with Bedrock models, enterprise compliance, and auto-scaling deployment. | — | — |

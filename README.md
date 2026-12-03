@@ -1,6 +1,6 @@
 # 🛠️ Just Enough Tools
 
-![Tools](https://img.shields.io/badge/tools-5%2C874-blue)
+![Tools](https://img.shields.io/badge/tools-5%2C866-blue)
 ![Categories](https://img.shields.io/badge/categories-35-orange)
 ![Updated](https://img.shields.io/badge/updated-2026--12--02-brightgreen)
 [![Tests](https://github.com/rohaansk/just-enough-tools/actions/workflows/build.yml/badge.svg)](https://github.com/rohaansk/just-enough-tools/actions/workflows/build.yml)
@@ -13,7 +13,7 @@
 
 An LLM on its own can only produce text. **Tools** are what let an agent look things up, open a page, run code, query data or send a message. This catalog merges and de-duplicates the best community lists into one place, sorted into **35 categories** with a hand-picked **Start here** shortlist (with pricing) at the top of each. Then it goes one step further: a **picker** that tells you which of them you *don't* need.
 
-### 🔎 [Search all 5,874 tools on the website →](https://rohaansk.github.io/just-enough-tools/)
+### 🔎 [Search all 5,866 tools on the website →](https://rohaansk.github.io/just-enough-tools/)
 
 Filter by category, pricing and MCP support, or sort by GitHub stars. Prefer the terminal? Everything lives in [`data/tools.json`](data/tools.json).
 
@@ -91,43 +91,43 @@ The picker is plain Python with no dependencies. Its rules are data you can impr
 
 - **[🎯 Minimum-tool picker](#-pick-the-fewest-tools-the-minimum-tool-picker)**: describe a task or scan a project
 - **[🔧 Tools Your Agent Can Call](#-tools-your-agent-can-call)**
-  - [Web Search & Research APIs](#web-search--research-apis) · 61
+  - [Web Search & Research APIs](#web-search--research-apis) · 62
   - [Web Scraping & Crawling](#web-scraping--crawling) · 83
-  - [Browser Automation & Computer Use](#browser-automation--computer-use) · 188
+  - [Browser Automation & Computer Use](#browser-automation--computer-use) · 187
   - [Code Execution & Sandboxes](#code-execution--sandboxes) · 70
-  - [Databases & Data Platforms](#databases--data-platforms) · 136
+  - [Databases & Data Platforms](#databases--data-platforms) · 135
   - [Vector Databases](#vector-databases) · 39
   - [Document Parsing & File Operations](#document-parsing--file-operations) · 138
-  - [Productivity & Communication](#productivity--communication) · 115
+  - [Productivity & Communication](#productivity--communication) · 113
   - [Developer Tools, Cloud & DevOps](#developer-tools-cloud--devops) · 133
-  - [Finance, Commerce & Marketing](#finance-commerce--marketing) · 113
-  - [Image, Video & Creative Generation](#image-video--creative-generation) · 403
+  - [Finance, Commerce & Marketing](#finance-commerce--marketing) · 115
+  - [Image, Video & Creative Generation](#image-video--creative-generation) · 402
   - [Voice, Speech & Audio](#voice-speech--audio) · 274
-  - [Vision & Multimodal](#vision--multimodal) · 171
+  - [Vision & Multimodal](#vision--multimodal) · 170
   - [Maps, Location & Travel](#maps-location--travel) · 26
   - [Science, Health, Legal & Other Domains](#science-health-legal--other-domains) · 29
-  - [Tool Platforms, MCP & Skills](#tool-platforms-mcp--skills) · 178
+  - [Tool Platforms, MCP & Skills](#tool-platforms-mcp--skills) · 179
   - [Agent Skills, Rules & Plugins](#agent-skills-rules--plugins) · 584
 - **[🧱 Building Blocks](#-building-blocks)**
   - [Agent Frameworks & SDKs](#agent-frameworks--sdks) · 205
   - [Multi-Agent Orchestration](#multi-agent-orchestration) · 111
-  - [Memory & Context Engineering](#memory--context-engineering) · 136
-  - [RAG & Retrieval](#rag--retrieval) · 92
-  - [Workflow Automation & Low-Code Builders](#workflow-automation--low-code-builders) · 154
+  - [Memory & Context Engineering](#memory--context-engineering) · 137
+  - [RAG & Retrieval](#rag--retrieval) · 91
+  - [Workflow Automation & Low-Code Builders](#workflow-automation--low-code-builders) · 153
   - [Models, Gateways & Inference](#models-gateways--inference) · 354
   - [Guardrails, Safety & Structured Output](#guardrails-safety--structured-output) · 132
   - [Evaluation, Observability & Testing](#evaluation-observability--testing) · 146
-  - [Deployment & Agent Infrastructure](#deployment--agent-infrastructure) · 102
-  - [Agent UIs & Chat Interfaces](#agent-uis--chat-interfaces) · 185
-  - [Datasets & Synthetic Data](#datasets--synthetic-data) · 101
+  - [Deployment & Agent Infrastructure](#deployment--agent-infrastructure) · 101
+  - [Agent UIs & Chat Interfaces](#agent-uis--chat-interfaces) · 184
+  - [Datasets & Synthetic Data](#datasets--synthetic-data) · 100
 - **[🤖 Ready-Made Agents](#-ready-made-agents)**
   - [Coding Agents](#coding-agents) · 408
   - [Research Agents](#research-agents) · 44
-  - [Personal Assistants & General Agents](#personal-assistants--general-agents) · 199
-  - [Support, Sales & Business Agents](#support-sales--business-agents) · 40
+  - [Personal Assistants & General Agents](#personal-assistants--general-agents) · 198
+  - [Support, Sales & Business Agents](#support-sales--business-agents) · 41
   - [Domain-Specific Agents](#domain-specific-agents) · 143
 - **[📚 Learn](#-learn)**
-  - [Learning Resources](#learning-resources) · 370
+  - [Learning Resources](#learning-resources) · 368
   - [Other Awesome Lists](#other-awesome-lists) · 211
 - [Choosing tools: rules of thumb](#-choosing-tools-rules-of-thumb)
 - [Contributing](#-contributing) · [Sources](#-sources--acknowledgements) · [License](#-license)
@@ -152,6 +152,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 39.6k |
 | [Tavily](https://tavily.com) | Search API built for agents; returns cleaned page content, not just links. | 🟡 Free tier | — |
 | [Exa](https://exa.ai) | Embeddings-based search engine designed for LLM consumption; neural + keyword modes. | 🟡 Free tier | — |
 | [Brave Search API](https://brave.com/search/api) | Independent web index with a privacy-first API. | 🟡 Free tier | — |
@@ -164,7 +165,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 | [Linkup](https://www.linkup.so) | Web search API for AI with sourced answers; deployable in your own cloud. | 🟡 Free tier | — |
 | [Parallel](https://parallel.ai) | Search, extract and deep-research APIs built for agents. | 🟡 Free tier | — |
 
-➡️ **[See all 61 web search & research apis tools](categories/search.md)**
+➡️ **[See all 62 web search & research apis tools](categories/search.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -241,9 +242,9 @@ Drive a real browser or desktop: click, type, navigate, screenshot.
 | [obscura](https://github.com/h4ckf0r0day/obscura) | Headless browser purpose-built for agents and scraping. | 🟣 OSS | 35.8k |
 | [selenium](https://github.com/SeleniumHQ/selenium) | The W3C WebDriver standard for browser automation that GUI agents build on. | 🟣 OSS | 34.6k |
 | [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) | Stealth Chromium with source-level fingerprint patches for bot-free automation. | 🟣 OSS | 32.9k |
-| [QtScrcpy](https://github.com/barry-ran/QtScrcpy) | Android real-time display control software. | 🟣 OSS | 32.9k |
+| [cua](https://github.com/trycua/cua) | Open-source computer-use stack: drivers, cross-OS VM fleets, models, and benchmarks. | 🟣 OSS | 32.4k |
 
-➡️ **[See all 188 browser automation & computer use tools](categories/browser.md)**
+➡️ **[See all 187 browser automation & computer use tools](categories/browser.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -302,7 +303,6 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [Vanna](https://github.com/vanna-ai/vanna) | Text-to-SQL with RAG over your schema. | 🟣 OSS | — |
 | [LangChain SQLDatabase Toolkit](https://python.langchain.com/docs/integrations/tools/sql_database) | Inspect schema and run SQL against any SQLAlchemy source. | 🟣 OSS | — |
 | [pandas](https://github.com/pandas-dev/pandas) | Load, reshape and aggregate tabular data in memory. | 🟣 OSS | — |
-| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 39.6k |
 
 **Most popular**
 
@@ -312,14 +312,14 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [redis](https://github.com/redis/redis) | In-memory data store for cache and state. | 🟣 OSS | 77.5k |
 | [superset](https://github.com/apache/superset) | Data exploration and visualization platform at scale. | 🟣 OSS | 75.5k |
 | [meilisearch](https://github.com/meilisearch/meilisearch) | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. | 🟣 OSS | 59.9k |
-| [etcd](https://github.com/etcd-io/etcd) | Distributed key-value store for configuration. | 🟣 OSS | 52.6k |
+| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | A real-time analytics database management system for high-performance queries. | 🟣 OSS | 51k |
 | [metabase](https://github.com/metabase/metabase) | Open-source BI dashboards anyone can use. | 🟣 OSS | 50.4k |
 | [posthog](https://github.com/PostHog/posthog) 🔌 🎖️ | Product analytics and feature flags, self-hostable. | 🟣 OSS | 40.8k |
 | [surrealdb](https://github.com/surrealdb/surrealdb) | Multi-model cloud database in Rust. | 🟣 OSS | 33.3k |
 | [cockroach](https://github.com/cockroachdb/cockroach) | Distributed SQL database that scales. | 🟣 OSS | 32.6k |
 | [dragonfly](https://github.com/dragonflydb/dragonfly) | Drop-in Redis replacement built for scale. | 🟣 OSS | 31.9k |
 
-➡️ **[See all 136 databases & data platforms tools](categories/databases.md)**
+➡️ **[See all 135 databases & data platforms tools](categories/databases.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -426,13 +426,13 @@ Email, calendar, chat, docs, tickets: the systems teams already live in.
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) 🔌 | Build n8n workflows from Claude, Cursor or Windsurf. | 🟣 OSS | 23.3k |
 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🔌 | MCP server that lets AI agents work with Xiaohongshu (RedNote). | 🟣 OSS | 17.1k |
 | [Baileys](https://github.com/WhiskeySockets/Baileys) | WhatsApp Web API for building messaging agents. | 🟣 OSS | 11.6k |
-| [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) 🔌 | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2. | 🟣 OSS | 8k |
 | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) 🔌 | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills. | 🟣 OSS | 6.5k |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) 🔌 | MCP server for Atlassian tools (Confluence, Jira). | 🟣 OSS | 6.1k |
 | [zotero-mcp](https://github.com/54yyyu/zotero-mcp) 🔌 | Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get. | 🟣 OSS | 5.9k |
-| [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) 🔌 | TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. St. | 🟣 OSS | 5.3k |
+| [mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) 🔌 | MCP server that interacts with Obsidian via the Obsidian rest API community plugin. | 🟣 OSS | 4.5k |
+| [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) 🔌 | A Model Context Protocol server for Excel file manipulation. | 🟣 OSS | 4.3k |
 
-➡️ **[See all 115 productivity & communication tools](categories/productivity.md)**
+➡️ **[See all 113 productivity & communication tools](categories/productivity.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -460,6 +460,7 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 |------|--------------|---------|---------:|
 | [rea](https://github.com/morluto/rea) | Reverse-engineer anything with agents, from app behavior down to native binaries. | 🟣 OSS | 462.9k |
 | [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM token consumption by 60-90% on common dev commands. | 🟣 OSS | 86.7k |
+| [lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for reviewing what your agent just did to git. | 🟣 OSS | 83.9k |
 | [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Interactive TLS-capable intercepting HTTP proxy for developers. | 🟣 OSS | 47k |
 | [Pydantic](https://github.com/pydantic/pydantic) | Data validation in Python using type hints; core of most agent frameworks. | 🟣 OSS | 29.5k |
 | [rocketride-server](https://github.com/rocketride-org/rocketride-server) 🔌 | High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model pr. | 🟣 OSS | 20k |
@@ -467,7 +468,6 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [tenacity](https://github.com/jd/tenacity) | Python retry library with exponential backoff for flaky LLM API calls. | 🟣 OSS | 8.8k |
 | [git-mcp](https://github.com/idosal/git-mcp) 🔌 | Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project. | 🟣 OSS | 8.5k |
 | [opencommit](https://github.com/di-sukharev/opencommit) | Generate commit messages with an LLM. | 🟣 OSS | 7.5k |
-| [ts-jest](https://github.com/kulshekhar/ts-jest) | A Jest transformer for testing TypeScript projects with source map support. | 🟣 OSS | 7.1k |
 
 ➡️ **[See all 133 developer tools, cloud & devops tools](categories/devtools.md)**
 
@@ -489,7 +489,14 @@ Market data, payments, e-commerce, CRM and marketing APIs.
 | [HubSpot MCP](https://developers.hubspot.com/mcp) | Official MCP server for CRM records. | 🟡 Free tier | — |
 | [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) 🔌 🎖️ | Official PayPal tools and MCP server for agent payments. | 🟣 OSS | — |
 
-➡️ **[See all 113 finance, commerce & marketing tools](categories/finance.md)**
+**Most popular**
+
+| Tool | What it does | Pricing | ⭐ Stars |
+|------|--------------|---------|---------:|
+| [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) 🔌 | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2. | 🟣 OSS | 8k |
+| [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) 🔌 | TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. St. | 🟣 OSS | 5.3k |
+
+➡️ **[See all 115 finance, commerce & marketing tools](categories/finance.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -517,14 +524,14 @@ Generate and edit images, video, music, 3D and design assets.
 | [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Stable Diffusion web UI. | 🟣 OSS | 165.3k |
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generates short videos from a topic with an automated LLM workflow. | 🟣 OSS | 143.9k |
 | [Open Design](https://github.com/nexu-io/open-design) | Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes t. | 🟣 OSS | 107.8k |
-| [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Real-time face swap for live video from a single image. | 🟣 OSS | 98.2k |
 | [hyperframes](https://github.com/heygen-com/hyperframes) | HTML-to-video rendering framework built for agents. | 🟣 OSS | 84.9k |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | World's first open-source, agentic video production system. 12 production pipelines, 100+ tools. | 🟣 OSS | 80.8k |
 | [Fooocus](https://github.com/lllyasviel/Fooocus) | Focus on prompting and generating; Midjourney-style UI for SDXL. | 🟣 OSS | 53.9k |
 | [upscayl](https://github.com/upscayl/upscayl) | Free open-source AI image upscaler for desktop. | 🟣 OSS | 52.7k |
 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Open-source web studio UI for generating AI images and videos across multiple models. | 🟣 OSS | 35k |
+| [diffusers](https://github.com/huggingface/diffusers) | State-of-the-art diffusion models for image, video and audio. | 🟣 OSS | 34.9k |
 
-➡️ **[See all 403 image, video & creative generation tools](categories/media.md)**
+➡️ **[See all 402 image, video & creative generation tools](categories/media.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -589,14 +596,14 @@ See and reason about images, screens and video.
 | [yolov5](https://github.com/ultralytics/yolov5) | Object detection, instance segmentation and classification in PyTorch, with training and export. | 🟣 OSS | 58.3k |
 | [facerecognition](https://github.com/ageitgey/face_recognition) | The simplest facial recognition API for Python and the command line. | 🟣 OSS | 56.9k |
 | [supervision](https://github.com/roboflow/supervision) | We write your reusable computer vision tools. | 🟣 OSS | 51.6k |
-| [frigate](https://github.com/blakeblackshear/frigate) | NVR with real-time local object detection for IP cameras. | 🟣 OSS | 37.5k |
 | [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | Largest collection of PyTorch image backbones with pretrained weights. | 🟣 OSS | 37.3k |
 | [detectron2](https://github.com/facebookresearch/detectron2) | Platform for object detection, segmentation, and visual recognition tasks. | 🟣 OSS | 35k |
 | [CLIP](https://github.com/openai/CLIP) | Contrastive image-text model; the backbone of most multimodal retrieval. | 🟣 OSS | 34.6k |
 | [insightface](https://github.com/deepinsight/insightface) | State-of-the-art 2D and 3D face analysis toolkit. | 🟣 OSS | 30.2k |
 | [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | Pocket-sized multimodal LLM for efficient image and video understanding on phones. | 🟣 OSS | 27.2k |
+| [deepface](https://github.com/serengil/deepface) | Lightweight face recognition and facial attribute analysis for Python. | 🟣 OSS | 23.7k |
 
-➡️ **[See all 171 vision & multimodal tools](categories/vision.md)**
+➡️ **[See all 170 vision & multimodal tools](categories/vision.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -659,6 +666,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent internet capability layer connecting AI agents to live web services. | 🟣 OSS | 112.2k |
 | [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Make any software agent-native by wrapping it as a CLI. | 🟣 OSS | 58.8k |
 | [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | Official Python SDK. | 🟣 OSS | 24.9k |
 | [Microsoft: MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) 🔌 | Curriculum on MCP fundamentals. | 🟣 OSS | 17.7k |
@@ -668,9 +676,8 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 | [fastapimcp](https://github.com/tadata-org/fastapi_mcp) 🔌 | Exposes FastAPI endpoints as authenticated MCP tools. | 🟣 OSS | 12k |
 | [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) 🔌 | MCP Server for Ghidra. | 🟣 OSS | 11.9k |
 | [pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) 🔌 | MCP server that unifies Claude Code, Gemini CLI and Codex CLI with multiple model providers. | 🟣 OSS | 11.8k |
-| [inspector](https://github.com/modelcontextprotocol/inspector) 🔌 | Visual debugger for MCP servers. | 🟣 OSS | 11.3k |
 
-➡️ **[See all 178 tool platforms, mcp & skills tools](categories/integrations.md)**
+➡️ **[See all 179 tool platforms, mcp & skills tools](categories/integrations.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -810,10 +817,10 @@ Persistent memory, knowledge graphs and context management.
 | [Hindsight](https://github.com/vectorize-io/hindsight) 🔌 | Hindsight: agent memory that learns from outcomes. | 🟣 OSS | 61.3k |
 | [MemPalace](https://github.com/MemPalace/mempalace) | The best-benchmarked open-source AI memory system. And it's free. | 🟣 OSS | 60.6k |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) 🔌 | Code intelligence MCP server that indexes codebases into a persistent graph. | 🟣 OSS | 48.7k |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) | GitNexus: The Zero-Server Code Intelligence Engine. | 🟣 OSS | 48.6k |
 | [OpenViking](https://github.com/volcengine/OpenViking) | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. | 🟣 OSS | 42.3k |
-| [context-mode](https://github.com/mksglu/context-mode) | Context window optimizer that sandboxes tool output for AI coding agents. | 🟣 OSS | 34.2k |
 
-➡️ **[See all 136 memory & context engineering tools](categories/memory.md)**
+➡️ **[See all 137 memory & context engineering tools](categories/memory.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -841,15 +848,15 @@ Indexing, retrieval and reranking pipelines.
 | [Pathway](https://github.com/pathwaycom/pathway) | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. | 🟣 OSS | 62k |
 | [serviette](https://github.com/pathwaycom/serviette) | Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. | 🟣 OSS | 58.7k |
 | [Private GPT](https://github.com/zylon-ai/private-gpt) 🔌 | Complete API layer for private AI applications on local models: RAG, skills, tools, MCP. | 🟣 OSS | 57.6k |
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) | GitNexus: The Zero-Server Code Intelligence Engine. | 🟣 OSS | 48.6k |
 | [open-notebook](https://github.com/lfnovo/open-notebook) | An Open Source implementation of Notebook LM with more flexibility and features. | 🟣 OSS | 42k |
 | [PageIndex](https://github.com/VectifyAI/PageIndex) | PageIndex: Document Index for Vectorless, Reasoning-based RAG. | 🟣 OSS | 40.5k |
 | [quivr](https://github.com/The-Vibe-Company/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠 Focus on your product rather than the RAG. | 🟣 OSS | 39.7k |
 | [WeKnora](https://github.com/Tencent/WeKnora) | LLM knowledge platform that turns documents into queryable RAG and agent workflows. | 🟣 OSS | 37.5k |
 | [onyx](https://github.com/onyx-dot-app/onyx) | Open Source AI Platform - AI Chat with advanced features that works with every LLM. | 🟣 OSS | 33.4k |
 | [RAGTechniques](https://github.com/NirDiamant/RAG_Techniques) | Advanced RAG techniques, each with runnable code. | 🟣 OSS | 30.4k |
+| [FastGPT](https://github.com/labring/FastGPT) | FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of. | 🟣 OSS | 30k |
 
-➡️ **[See all 92 rag & retrieval tools](categories/rag.md)**
+➡️ **[See all 91 rag & retrieval tools](categories/rag.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -874,7 +881,6 @@ Visual builders and workflow engines for agent pipelines.
 |------|--------------|---------|---------:|
 | [n8n-workflows](https://github.com/Zie619/n8n-workflows) | Large searchable archive of n8n workflows. | 🟣 OSS | 57.3k |
 | [huginn](https://github.com/huginn/huginn) | Agents that monitor and act on your behalf. | 🟣 OSS | 50.6k |
-| [postiz-app](https://github.com/gitroomhq/postiz-app) | The ultimate agentic social media scheduling tool. | 🟣 OSS | 41.7k |
 | [xstate](https://github.com/statelyai/xstate) | State machines, statecharts, and actors for complex app logic. | 🟣 OSS | 30.5k |
 | [kestra](https://github.com/kestra-io/kestra) | Declarative orchestration platform with AI steps. | 🟣 OSS | 30.2k |
 | [sim](https://github.com/simstudioai/sim) | Collaborative workspace to build, deploy, and monitor AI agents. | 🟣 OSS | 30.1k |
@@ -882,8 +888,9 @@ Visual builders and workflow engines for agent pipelines.
 | [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 280+ ready-to-use n8n workflow templates for email, chat, AI agents, RAG and DevOps. | 🟣 OSS | 26.4k |
 | [dapr](https://github.com/dapr/dapr) | Portable runtime for distributed apps with workflow orchestration. | 🟣 OSS | 26.2k |
 | [Prefect](https://github.com/PrefectHQ/prefect) | Workflow orchestration for resilient data and agent pipelines. | 🟣 OSS | 24.2k |
+| [node-red](https://github.com/node-red/node-red) | Low-code visual programming for event-driven applications. | 🟣 OSS | 23.9k |
 
-➡️ **[See all 154 workflow automation & low-code builders tools](categories/workflow.md)**
+➡️ **[See all 153 workflow automation & low-code builders tools](categories/workflow.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1017,10 +1024,10 @@ Host, serve, scale and secure agents in production.
 | [faas](https://github.com/openfaas/faas) | Serverless functions made simple, on Kubernetes or faasd. | 🟣 OSS | 26.3k |
 | [argo-cd](https://github.com/argoproj/argo-cd) | GitOps continuous delivery for Kubernetes; how agents ship to clusters. | 🟣 OSS | 24.6k |
 | [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a. | 🟣 OSS | 23.6k |
-| [CodexBar](https://github.com/steipete/CodexBar) | Menu-bar usage tracker for Codex and other coding agents. | 🟣 OSS | 23.2k |
 | [onnx](https://github.com/onnx/onnx) | Open standard format for portable, interoperable ML models. | 🟣 OSS | 21.7k |
+| [sealos](https://github.com/labring/sealos) | Kubernetes-based cloud platform that deploys projects from GitHub or an AI coding agent. | 🟣 OSS | 18.4k |
 
-➡️ **[See all 102 deployment & agent infrastructure tools](categories/deploy.md)**
+➡️ **[See all 101 deployment & agent infrastructure tools](categories/deploy.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1052,9 +1059,9 @@ Front-ends, chat UIs and generative UI kits.
 | [LobeChat](https://github.com/lobehub/lobehub) | LobeHub is your Chief Agent Operator, organizing your agents into 7×24 operations by hiring. | 🟣 OSS | 85.6k |
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | AI collaborative workspace; open Notion alternative. | 🟣 OSS | 79k |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | Next-gen knowledge base with an AI copilot. | 🟣 OSS | 74.6k |
-| [strapi](https://github.com/strapi/strapi) | Open-source headless CMS with REST and GraphQL. | 🟣 OSS | 73.5k |
+| [Anything LLM](https://github.com/Mintplex-Labs/anything-llm) | Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience. | 🟣 OSS | 68.3k |
 
-➡️ **[See all 185 agent uis & chat interfaces tools](categories/ui.md)**
+➡️ **[See all 184 agent uis & chat interfaces tools](categories/ui.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1066,7 +1073,6 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | A real-time analytics database management system for high-performance queries. | 🟣 OSS | 51k |
 | [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.3k |
 | [spaCy](https://github.com/explosion/spaCy) | Industrial-strength NLP pipelines in Python. | 🟣 OSS | 34.1k |
 | [label-studio](https://github.com/HumanSignal/label-studio) | Label Studio is a multi-type data labeling and annotation tool with standardized output format. | 🟣 OSS | 28.7k |
@@ -1081,8 +1087,9 @@ Data for training, fine-tuning and evaluating agents.
 | [easy-dataset](https://github.com/ConardLi/easy-dataset) | Tool for building datasets for LLM fine-tuning, RAG and evaluation. | 🟣 OSS | 15.1k |
 | [nltk](https://github.com/nltk/nltk) | Python toolkit for natural language processing with text-processing libraries and corpora. | 🟣 OSS | 14.8k |
 | [flair](https://github.com/flairNLP/flair) | NLP framework with state-of-the-art sequence labeling. | 🟣 OSS | 14.4k |
+| [dask](https://github.com/dask/dask) | Parallel computing library scaling Python data workflows. | 🟣 OSS | 14k |
 
-➡️ **[See all 101 datasets & synthetic data tools](categories/data.md)**
+➡️ **[See all 100 datasets & synthetic data tools](categories/data.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1120,7 +1127,7 @@ IDE, terminal and autonomous software-engineering agents.
 | [Orca](https://github.com/stablyai/orca) | Agentic Development Environment for running fleets of parallel coding agents. | 🟣 OSS | 126.2k |
 | [pi](https://github.com/earendil-works/pi) | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI. | 🟣 OSS | 122.3k |
 | [zed](https://github.com/zed-industries/zed) | High-performance editor with built-in agentic coding. | 🟣 OSS | 95.1k |
-| [lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for reviewing what your agent just did to git. | 🟣 OSS | 83.9k |
+| [screenshot-to-code](https://github.com/abi/screenshot-to-code) | Turn a screenshot into clean HTML/Tailwind/React. | 🟣 OSS | 81.2k |
 
 ➡️ **[See all 408 coding agents tools](categories/coding-agents.md)**
 
@@ -1167,7 +1174,6 @@ General-purpose and personal agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent internet capability layer connecting AI agents to live web services. | 🟣 OSS | 112.2k |
 | [career-ops](https://github.com/career-ops-hq/career-ops) | AI job-search agent that scores listings, tailors CVs, tracks applications. | 🟣 OSS | 82.9k |
 | [ppt-master](https://github.com/hugohe3/ppt-master) | Agentic workflow that generates fully editable PowerPoint presentations. | 🟣 OSS | 77.4k |
 | [ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | The job search that runs on your machine: an AI job application framework built on Claude Code that evaluates postings, tailors CVs and writes cover letters. | 🟣 OSS | 72k |
@@ -1182,8 +1188,9 @@ General-purpose and personal agents.
 | [meetily](https://github.com/Zackriya-Solutions/meetily) | Local, privacy-first meeting note taker with live Whisper and Parakeet transcription. | 🟣 OSS | 32.7k |
 | [nanoclaw](https://github.com/nanocoai/nanoclaw) | A lightweight alternative to OpenClaw that runs in containers for security. | 🟣 OSS | 31.1k |
 | [picoclaw](https://github.com/sipeed/picoclaw) | Ultra-lightweight personal AI assistant in Go that runs on $10 hardware. | 🟣 OSS | 30.1k |
+| [AiToEarn](https://github.com/yikart/AiToEarn) | AI content creation and auto-publishing across social platforms. | 🟣 OSS | 28.1k |
 
-➡️ **[See all 199 personal assistants & general agents tools](categories/assistants.md)**
+➡️ **[See all 198 personal assistants & general agents tools](categories/assistants.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1195,6 +1202,7 @@ Customer support, CRM, sales and back-office agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [postiz-app](https://github.com/gitroomhq/postiz-app) | The ultimate agentic social media scheduling tool. | 🟣 OSS | 41.7k |
 | [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source omnichannel live chat and support desk. | 🟣 OSS | 40k |
 | [kirara-ai](https://github.com/lss233/kirara-ai) | Multimodal chatbot supporting multiple messaging platforms, web search, and workflows. | 🟣 OSS | 19.3k |
 | [LangBot](https://github.com/langbot-app/LangBot) | Platform for building agentic bots on Discord, Slack, Telegram, WeChat, DingTalk, QQ and more. | 🟣 OSS | 19k |
@@ -1205,7 +1213,7 @@ Customer support, CRM, sales and back-office agents.
 | [openilink-hub](https://github.com/openilink/openilink-hub) | Self-hosted WeChat bot platform with app marketplace and multi-platform support. | 🟣 OSS | 1.6k |
 | [chatgpt-plugin](https://github.com/ikechan8370/chatgpt-plugin) | Intelligent chat plugin for the Yunzai-bot ecosystem. | 🟣 OSS | 1.1k |
 
-➡️ **[See all 40 support, sales & business agents tools](categories/business-agents.md)**
+➡️ **[See all 41 support, sales & business agents tools](categories/business-agents.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1252,7 +1260,6 @@ Courses, cookbooks, tutorials and reference architectures.
 | [prompts.chat](https://github.com/f/prompts.chat) | F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free. | 🟣 OSS | 177.6k |
 | [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source agent, skill and RAG apps. | 🟣 OSS | 144.8k |
 | [Microsoft GenAI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | 21 lessons on building with generative AI. | 🟣 OSS | 123.6k |
-| [papers-we-love](https://github.com/papers-we-love/papers-we-love) | Reading group for classic CS papers. | 🟣 OSS | 111.6k |
 | [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step. | 🟣 OSS | 108.5k |
 | [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all. | 🟣 OSS | 92.2k |
 | [hello-agents](https://github.com/datawhalechina/hello-agents) | Chinese tutorial on agent principles and practice, building agents from scratch. | 🟣 OSS | 87.1k |
@@ -1262,10 +1269,11 @@ Courses, cookbooks, tutorials and reference architectures.
 | [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn it, build it, ship it. | 🟣 OSS | 79.1k |
 | [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | Examples and guides for using the OpenAI API. | 🟣 OSS | 77.2k |
 | [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 12-week AI curriculum. | 🟣 OSS | 70.9k |
-| [up](https://github.com/byoungd/up) | Bilingual lifelong learning guide covering AI, learning, wealth, and life. | 🟣 OSS | 70.6k |
 | [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | From vibe coding to agentic engineering. | 🟣 OSS | 69.1k |
+| [annotateddeeplearningpaperimplementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Paper implementations with line-by-line notes. | 🟣 OSS | 67.8k |
+| [minimind](https://github.com/jingyaogong/minimind) | Train a 64M-parameter LLM from scratch in just 2h! | 🟣 OSS | 65.4k |
 
-➡️ **[See all 370 learning resources tools](categories/learning.md)**
+➡️ **[See all 368 learning resources tools](categories/learning.md)**
 
 <div align="right"><a href="#-contents">↑ back to contents</a></div>
 
@@ -1331,4 +1339,4 @@ Star counts are refreshed weekly via the GitHub API.
 
 The list content is licensed [CC BY 4.0](LICENSE) (it includes material adapted from CC BY 4.0 sources). Scripts in `scripts/` and the website in `docs/` are [MIT](LICENSE-CODE).
 
-<sub>Last generated 2026-12-02 · 5,874 tools · 35 categories</sub>
+<sub>Last generated 2026-12-02 · 5,866 tools · 35 categories</sub>

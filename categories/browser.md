@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#browser-automation--computer-use) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=browser)
 
-*🔧 Tools Your Agent Can Call* · 188 tools
+*🔧 Tools Your Agent Can Call* · 187 tools
 
 Drive a real browser or desktop: click, type, navigate, screenshot.
 
@@ -22,7 +22,7 @@ Drive a real browser or desktop: click, type, navigate, screenshot.
 | [Kernel](https://www.kernel.sh) | Cloud Chromium sessions for web agents, controllable over CDP. | 🟡 Free tier | — |
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) | ByteDance's open multimodal agent stack for computer and browser use. | 🟣 OSS | — |
 
-**Jump to:** [Browser & desktop agents](#browser--desktop-agents) (35) · [Browser automation](#browser-automation) (26) · [Desktop automation libraries](#desktop-automation-libraries) (19) · [Mobile agents](#mobile-agents) (17) · [Browser testing frameworks](#browser-testing-frameworks) (16) · [Mobile device automation](#mobile-device-automation) (16) · [Stealth & anti-detection](#stealth--anti-detection) (11) · [RPA](#rpa) (8) · [VMs & remote desktop](#vms--remote-desktop) (6) · [GUI grounding models & research](#gui-grounding-models--research) (4) · [MCP server](#mcp-server) (4) · [More tools](#more-tools) (15)
+**Jump to:** [Browser & desktop agents](#browser--desktop-agents) (35) · [Browser automation](#browser-automation) (26) · [Desktop automation libraries](#desktop-automation-libraries) (19) · [Mobile agents](#mobile-agents) (17) · [Browser testing frameworks](#browser-testing-frameworks) (16) · [Mobile device automation](#mobile-device-automation) (15) · [Stealth & anti-detection](#stealth--anti-detection) (11) · [RPA](#rpa) (8) · [VMs & remote desktop](#vms--remote-desktop) (6) · [GUI grounding models & research](#gui-grounding-models--research) (4) · [MCP server](#mcp-server) (4) · [More tools](#more-tools) (15)
 
 ## Browser & desktop agents
 
@@ -167,7 +167,6 @@ Drive a real browser or desktop: click, type, navigate, screenshot.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device. | 🟣 OSS | 154.9k |
-| [QtScrcpy](https://github.com/barry-ran/QtScrcpy) | Android real-time display control software. | 🟣 OSS | 32.9k |
 | [appium](https://github.com/appium/appium) | Cross-platform automation for mobile apps on the WebDriver protocol. | 🟣 OSS | 22.2k |
 | [Maestro](https://github.com/mobile-dev-inc/Maestro) | Painless E2E Automation for Mobile and Web. | 🟣 OSS | 16.4k |
 | [docker-android](https://github.com/budtmo/docker-android) 🔌 | Android in docker solution with noVNC supported, video recording, mcp server and AI-agent. | 🟣 OSS | 16.1k |

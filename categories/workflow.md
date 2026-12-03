@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#workflow-automation--low-code-builders) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=workflow)
 
-*🧱 Building Blocks* · 154 tools
+*🧱 Building Blocks* · 153 tools
 
 Visual builders and workflow engines for agent pipelines.
 
@@ -17,7 +17,7 @@ Visual builders and workflow engines for agent pipelines.
 | [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | 🟣 OSS + Cloud | 24.4k |
 | [Activepieces](https://github.com/activepieces/activepieces) 🔌 | Open-source Zapier alternative with MCP support. | 🟣 OSS + Cloud | 25.6k |
 
-**Jump to:** [Task queues & schedulers](#task-queues--schedulers) (34) · [AI workflow platforms](#ai-workflow-platforms) (30) · [Data pipeline orchestration](#data-pipeline-orchestration) (23) · [Visual & low-code builders](#visual--low-code-builders) (11) · [BPM & process engines](#bpm--process-engines) (8) · [Durable workflow engines](#durable-workflow-engines) (8) · [CI/CD & event automation](#cicd--event-automation) (7) · [n8n templates & tooling](#n8n-templates--tooling) (6) · [More tools](#more-tools) (21)
+**Jump to:** [Task queues & schedulers](#task-queues--schedulers) (34) · [AI workflow platforms](#ai-workflow-platforms) (30) · [Data pipeline orchestration](#data-pipeline-orchestration) (23) · [Visual & low-code builders](#visual--low-code-builders) (11) · [BPM & process engines](#bpm--process-engines) (8) · [Durable workflow engines](#durable-workflow-engines) (8) · [CI/CD & event automation](#cicd--event-automation) (6) · [n8n templates & tooling](#n8n-templates--tooling) (6) · [More tools](#more-tools) (21)
 
 ## Task queues & schedulers
 
@@ -167,7 +167,6 @@ Visual builders and workflow engines for agent pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [postiz-app](https://github.com/gitroomhq/postiz-app) | The ultimate agentic social media scheduling tool. | 🟣 OSS | 41.7k |
 | [aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AWS AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents. | 🟣 OSS | 6.1k |
 | [Y2A-Auto](https://github.com/fqscfqj/Y2A-Auto) | Automated tool for migrating YouTube videos to AcFun and Bilibili with AI translation and moderation. | 🟣 OSS | 5k |
 | [eko](https://github.com/FellouAI/eko) | Eko (Eko Keeps Operating) - Build Production-ready Agentic Workflow with Natural Language - eko.fellou.ai. | 🟣 OSS | 5k |

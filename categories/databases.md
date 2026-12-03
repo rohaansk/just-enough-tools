@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#databases--data-platforms) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=databases)
 
-*🔧 Tools Your Agent Can Call* · 136 tools
+*🔧 Tools Your Agent Can Call* · 135 tools
 
 Let the agent query real data instead of guessing. Use read-only roles.
 
@@ -17,7 +17,6 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [Vanna](https://github.com/vanna-ai/vanna) | Text-to-SQL with RAG over your schema. | 🟣 OSS | — |
 | [LangChain SQLDatabase Toolkit](https://python.langchain.com/docs/integrations/tools/sql_database) | Inspect schema and run SQL against any SQLAlchemy source. | 🟣 OSS | — |
 | [pandas](https://github.com/pandas-dev/pandas) | Load, reshape and aggregate tabular data in memory. | 🟣 OSS | — |
-| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 39.6k |
 
 **Jump to:** [Search engines](#search-engines) (24) · [Storage backends](#storage-backends) (20) · [Database & data servers](#database--data-servers) (16) · [BI & analytics](#bi--analytics) (10) · [Graph databases](#graph-databases) (8) · [Framework built-in tools](#framework-built-in-tools) (5) · [Database clients](#database-clients) (1) · [MCP server](#mcp-server) (32) · [More tools](#more-tools) (12)
 
@@ -55,7 +54,7 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [redis](https://github.com/redis/redis) | In-memory data store for cache and state. | 🟣 OSS | 77.5k |
-| [etcd](https://github.com/etcd-io/etcd) | Distributed key-value store for configuration. | 🟣 OSS | 52.6k |
+| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | A real-time analytics database management system for high-performance queries. | 🟣 OSS | 51k |
 | [surrealdb](https://github.com/surrealdb/surrealdb) | Multi-model cloud database in Rust. | 🟣 OSS | 33.3k |
 | [cockroach](https://github.com/cockroachdb/cockroach) | Distributed SQL database that scales. | 🟣 OSS | 32.6k |
 | [dragonfly](https://github.com/dragonflydb/dragonfly) | Drop-in Redis replacement built for scale. | 🟣 OSS | 31.9k |

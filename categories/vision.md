@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#vision--multimodal) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=vision)
 
-*🔧 Tools Your Agent Can Call* · 171 tools
+*🔧 Tools Your Agent Can Call* · 170 tools
 
 See and reason about images, screens and video.
 
@@ -16,7 +16,7 @@ See and reason about images, screens and video.
 | [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | Real-time detection, segmentation and tracking. | 🟣 OSS | 63.5k |
 | [OmniParser](https://github.com/microsoft/OmniParser) | Parse screenshots into structured elements for GUI agents. | 🟣 OSS | 25.6k |
 
-**Jump to:** [Detection, segmentation & tracking](#detection-segmentation--tracking) (44) · [Vision-language models](#vision-language-models) (34) · [Depth & 3D reconstruction](#depth--3d-reconstruction) (33) · [Vision libraries & backbones](#vision-libraries--backbones) (33) · [Video understanding & agents](#video-understanding--agents) (13) · [Face analysis](#face-analysis) (9)
+**Jump to:** [Detection, segmentation & tracking](#detection-segmentation--tracking) (43) · [Vision-language models](#vision-language-models) (34) · [Depth & 3D reconstruction](#depth--3d-reconstruction) (33) · [Vision libraries & backbones](#vision-libraries--backbones) (33) · [Video understanding & agents](#video-understanding--agents) (13) · [Face analysis](#face-analysis) (9)
 
 ## Detection, segmentation & tracking
 
@@ -24,7 +24,6 @@ See and reason about images, screens and video.
 |------|--------------|---------|---------:|
 | [yolov5](https://github.com/ultralytics/yolov5) | Object detection, instance segmentation and classification in PyTorch, with training and export. | 🟣 OSS | 58.3k |
 | [supervision](https://github.com/roboflow/supervision) | We write your reusable computer vision tools. | 🟣 OSS | 51.6k |
-| [frigate](https://github.com/blakeblackshear/frigate) | NVR with real-time local object detection for IP cameras. | 🟣 OSS | 37.5k |
 | [detectron2](https://github.com/facebookresearch/detectron2) | Platform for object detection, segmentation, and visual recognition tasks. | 🟣 OSS | 35k |
 | [sam2](https://github.com/facebookresearch/sam2) | Meta's promptable segmentation for images and video; a vision pipeline staple. | 🟣 OSS | 20.2k |
 | [PaddleDetection](https://github.com/PaddlePaddle/PaddleDetection) | PaddlePaddle toolkit for detection, segmentation, and tracking. | 🟣 OSS | 14.5k |

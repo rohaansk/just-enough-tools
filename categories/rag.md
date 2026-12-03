@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#rag--retrieval) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=rag)
 
-*🧱 Building Blocks* · 92 tools
+*🧱 Building Blocks* · 91 tools
 
 Indexing, retrieval and reranking pipelines.
 
@@ -17,7 +17,7 @@ Indexing, retrieval and reranking pipelines.
 | [Cohere Rerank](https://cohere.com/rerank) | Hosted reranking model to boost retrieval quality. | 🟡 Free tier | — |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | Simple, fast graph-enhanced RAG. | 🟣 OSS | 40.7k |
 
-**Jump to:** [RAG frameworks & techniques](#rag-frameworks--techniques) (41) · [Embeddings, rerankers & search](#embeddings-rerankers--search) (20) · [Graph RAG](#graph-rag) (13) · [RAG evaluation & benchmarks](#rag-evaluation--benchmarks) (9) · [Semantic caching](#semantic-caching) (1) · [More tools](#more-tools) (2)
+**Jump to:** [RAG frameworks & techniques](#rag-frameworks--techniques) (42) · [Embeddings, rerankers & search](#embeddings-rerankers--search) (20) · [Graph RAG](#graph-rag) (12) · [RAG evaluation & benchmarks](#rag-evaluation--benchmarks) (8) · [Semantic caching](#semantic-caching) (1) · [More tools](#more-tools) (2)
 
 ## RAG frameworks & techniques
 
@@ -26,6 +26,7 @@ Indexing, retrieval and reranking pipelines.
 | [Pathway](https://github.com/pathwaycom/pathway) | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. | 🟣 OSS | 62k |
 | [serviette](https://github.com/pathwaycom/serviette) | Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. | 🟣 OSS | 58.7k |
 | [Private GPT](https://github.com/zylon-ai/private-gpt) 🔌 | Complete API layer for private AI applications on local models: RAG, skills, tools, MCP. | 🟣 OSS | 57.6k |
+| [open-notebook](https://github.com/lfnovo/open-notebook) | An Open Source implementation of Notebook LM with more flexibility and features. | 🟣 OSS | 42k |
 | [PageIndex](https://github.com/VectifyAI/PageIndex) | PageIndex: Document Index for Vectorless, Reasoning-based RAG. | 🟣 OSS | 40.5k |
 | [quivr](https://github.com/The-Vibe-Company/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠 Focus on your product rather than the RAG. | 🟣 OSS | 39.7k |
 | [WeKnora](https://github.com/Tencent/WeKnora) | LLM knowledge platform that turns documents into queryable RAG and agent workflows. | 🟣 OSS | 37.5k |
@@ -94,7 +95,6 @@ Indexing, retrieval and reranking pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) | GitNexus: The Zero-Server Code Intelligence Engine. | 🟣 OSS | 48.6k |
 | [KAG](https://github.com/OpenSPG/KAG) | Logical-form-guided reasoning and retrieval framework over knowledge graphs. | 🟣 OSS | 9.2k |
 | [code-graph-rag](https://github.com/vitali87/code-graph-rag) | The ultimate RAG for your monorepo: query and edit multi-language codebases. | 🟣 OSS | 5.4k |
 | [llm-graph-builder](https://github.com/neo4j-labs/llm-graph-builder) | Builds Neo4j knowledge graphs from unstructured documents using LLMs. | 🟣 OSS | 5.3k |
@@ -112,7 +112,6 @@ Indexing, retrieval and reranking pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [open-notebook](https://github.com/lfnovo/open-notebook) | An Open Source implementation of Notebook LM with more flexibility and features. | 🟣 OSS | 42k |
 | [XERJ](https://github.com/xerj-org/xerj) 🔌 | Local-first search engine and MCP server for AI agents; one Rust binary indexes code and docs. | 🟣 OSS | 19.1k |
 | [auto-ontology](https://github.com/NVIDIA/auto-ontology) | Python framework for building semantic, graph-based reasoning layers over data for LLM and agent workflows. | 🟣 OSS | 13.1k |
 | [cocoindex](https://github.com/cocoindex-io/cocoindex) | Incremental engine for long-horizon agents. | 🟣 OSS | 11.9k |

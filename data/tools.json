@@ -3,8 +3,8 @@
   "name": "Agent-Reach",
   "url": "https://github.com/Panniantong/Agent-Reach",
   "description": "Agent internet capability layer connecting AI agents to live web services.",
-  "category": "assistants",
-  "subcategory": "Personal agents",
+  "category": "integrations",
+  "subcategory": "Tool integration platforms",
   "stars": 112172,
   "open_source": true,
   "pricing": "OSS",
@@ -6573,21 +6573,6 @@
   "featured": false
  },
  {
-  "name": "QtScrcpy",
-  "url": "https://github.com/barry-ran/QtScrcpy",
-  "description": "Android real-time display control software.",
-  "category": "browser",
-  "subcategory": "Mobile device automation",
-  "stars": 32879,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
   "name": "cua",
   "url": "https://github.com/trycua/cua",
   "description": "Open-source computer-use stack: drivers, cross-OS VM fleets, models, and benchmarks.",
@@ -10080,8 +10065,8 @@
   "name": "lazygit",
   "url": "https://github.com/jesseduffield/lazygit",
   "description": "Terminal UI for reviewing what your agent just did to git.",
-  "category": "coding-agents",
-  "subcategory": "Code review",
+  "category": "devtools",
+  "subcategory": "Git & commit tools",
   "stars": 83920,
   "open_source": true,
   "pricing": "OSS",
@@ -16086,8 +16071,8 @@
   "name": "ClickHouse",
   "url": "https://github.com/ClickHouse/ClickHouse",
   "description": "A real-time analytics database management system for high-performance queries.",
-  "category": "data",
-  "subcategory": "Data processing",
+  "category": "databases",
+  "subcategory": "Storage backends",
   "stars": 50960,
   "open_source": true,
   "pricing": "OSS",
@@ -17711,8 +17696,8 @@
   "name": "SearXNG",
   "url": "https://github.com/searxng/searxng",
   "description": "Self-hosted metasearch engine that aggregates 70+ search services.",
-  "category": "databases",
-  "subcategory": "Search engines",
+  "category": "search",
+  "subcategory": "",
   "stars": 39592,
   "open_source": true,
   "pricing": "OSS",
@@ -17775,21 +17760,6 @@
   "category": "databases",
   "subcategory": "Search engines",
   "stars": 59870,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
-  "name": "etcd",
-  "url": "https://github.com/etcd-io/etcd",
-  "description": "Distributed key-value store for configuration.",
-  "category": "databases",
-  "subcategory": "Storage backends",
-  "stars": 52615,
   "open_source": true,
   "pricing": "OSS",
   "tags": [],
@@ -20003,8 +19973,8 @@
   "name": "CodexBar",
   "url": "https://github.com/steipete/CodexBar",
   "description": "Menu-bar usage tracker for Codex and other coding agents.",
-  "category": "deploy",
-  "subcategory": "Self-hosting & PaaS",
+  "category": "coding-agents",
+  "subcategory": "Remote control & session monitoring",
   "stars": 23180,
   "open_source": true,
   "pricing": "OSS",
@@ -21598,21 +21568,6 @@
   "category": "devtools",
   "subcategory": "Git & commit tools",
   "stars": 7549,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
-  "name": "ts-jest",
-  "url": "https://github.com/kulshekhar/ts-jest",
-  "description": "A Jest transformer for testing TypeScript projects with source map support.",
-  "category": "devtools",
-  "subcategory": "Developer utilities",
-  "stars": 7073,
   "open_source": true,
   "pricing": "OSS",
   "tags": [],
@@ -30677,7 +30632,7 @@
   "url": "https://github.com/google-research/harness2",
   "description": "Framework that optimizes the prompts, tools, memory and orchestration around a model.",
   "category": "frameworks",
-  "subcategory": "Azure AI Foundry",
+  "subcategory": "Core frameworks",
   "stars": 24052,
   "open_source": true,
   "pricing": "OSS",
@@ -30692,7 +30647,7 @@
   "url": "https://github.com/deepseek-ai/dsh-superagent-prototype",
   "description": "Towards a more autonomous agent system: the DeepSeek Harness super-agent prototype.",
   "category": "frameworks",
-  "subcategory": "Azure AI Foundry",
+  "subcategory": "Core frameworks",
   "stars": 23415,
   "open_source": true,
   "pricing": "OSS",
@@ -38780,21 +38735,6 @@
   "featured": false
  },
  {
-  "name": "papers-we-love",
-  "url": "https://github.com/papers-we-love/papers-we-love",
-  "description": "Reading group for classic CS papers.",
-  "category": "learning",
-  "subcategory": "Research",
-  "stars": 111561,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
   "name": "LLMs-from-scratch",
   "url": "https://github.com/rasbt/LLMs-from-scratch",
   "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step.",
@@ -38927,21 +38867,6 @@
   "category": "learning",
   "subcategory": "Foundations",
   "stars": 70878,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
-  "name": "up",
-  "url": "https://github.com/byoungd/up",
-  "description": "Bilingual lifelong learning guide covering AI, learning, wealth, and life.",
-  "category": "learning",
-  "subcategory": "Foundations",
-  "stars": 70621,
   "open_source": true,
   "pricing": "OSS",
   "tags": [],
@@ -44919,21 +44844,6 @@
   "sources": [
    "tayyabimam1/awesome-ai-agent-stack",
    "aloth/awesome-ai-agents"
-  ],
-  "featured": false
- },
- {
-  "name": "Deep-Live-Cam",
-  "url": "https://github.com/hacksider/Deep-Live-Cam",
-  "description": "Real-time face swap for live video from a single image.",
-  "category": "media",
-  "subcategory": "Image editing, upscaling & restoration",
-  "stars": 98166,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
   ],
   "featured": false
  },
@@ -58724,7 +58634,7 @@
   "url": "https://github.com/microsoft/autogen",
   "description": "Conversational multi-agent systems.",
   "category": "multi-agent",
-  "subcategory": "",
+  "subcategory": "Multi-agent systems",
   "stars": 61869,
   "open_source": true,
   "pricing": "OSS",
@@ -62859,8 +62769,8 @@
   "name": "google-ads-meta-ads-mcp",
   "url": "https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp",
   "description": "Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2.",
-  "category": "productivity",
-  "subcategory": "Productivity, files & business servers",
+  "category": "finance",
+  "subcategory": "MCP server",
   "stars": 7955,
   "open_source": true,
   "pricing": "OSS",
@@ -62928,8 +62838,8 @@
   "name": "atilaahmettaner/tradingview-mcp",
   "url": "https://github.com/atilaahmettaner/tradingview-mcp",
   "description": "TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. St.",
-  "category": "productivity",
-  "subcategory": "Productivity, files & business servers",
+  "category": "finance",
+  "subcategory": "MCP server",
   "stars": 5295,
   "open_source": true,
   "pricing": "OSS",
@@ -64777,8 +64687,8 @@
   "name": "GitNexus",
   "url": "https://github.com/abhigyanpatwari/GitNexus",
   "description": "GitNexus: The Zero-Server Code Intelligence Engine.",
-  "category": "rag",
-  "subcategory": "Graph RAG",
+  "category": "memory",
+  "subcategory": "Knowledge & code graphs",
   "stars": 48591,
   "open_source": true,
   "pricing": "OSS",
@@ -64793,7 +64703,7 @@
   "url": "https://github.com/lfnovo/open-notebook",
   "description": "An Open Source implementation of Notebook LM with more flexibility and features.",
   "category": "rag",
-  "subcategory": "RAG evaluation & benchmarks",
+  "subcategory": "RAG frameworks & techniques",
   "stars": 42013,
   "open_source": true,
   "pricing": "OSS",
@@ -79194,21 +79104,6 @@
   "featured": false
  },
  {
-  "name": "strapi",
-  "url": "https://github.com/strapi/strapi",
-  "description": "Open-source headless CMS with REST and GraphQL.",
-  "category": "ui",
-  "subcategory": "Low-code & CMS",
-  "stars": 73498,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
   "name": "Anything LLM",
   "url": "https://github.com/Mintplex-Labs/anything-llm",
   "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience.",
@@ -82506,21 +82401,6 @@
   "category": "vision",
   "subcategory": "Detection, segmentation & tracking",
   "stars": 51639,
-  "open_source": true,
-  "pricing": "OSS",
-  "tags": [],
-  "sources": [
-   "tayyabimam1/awesome-ai-agent-stack"
-  ],
-  "featured": false
- },
- {
-  "name": "frigate",
-  "url": "https://github.com/blakeblackshear/frigate",
-  "description": "NVR with real-time local object detection for IP cameras.",
-  "category": "vision",
-  "subcategory": "Detection, segmentation & tracking",
-  "stars": 37496,
   "open_source": true,
   "pricing": "OSS",
   "tags": [],
@@ -89249,8 +89129,8 @@
   "name": "postiz-app",
   "url": "https://github.com/gitroomhq/postiz-app",
   "description": "The ultimate agentic social media scheduling tool.",
-  "category": "workflow",
-  "subcategory": "CI/CD & event automation",
+  "category": "business-agents",
+  "subcategory": "",
   "stars": 41718,
   "open_source": true,
   "pricing": "OSS",

@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#agent-uis--chat-interfaces) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=ui)
 
-*🧱 Building Blocks* · 185 tools
+*🧱 Building Blocks* · 184 tools
 
 Front-ends, chat UIs and generative UI kits.
 
@@ -17,7 +17,7 @@ Front-ends, chat UIs and generative UI kits.
 | [Chainlit](https://github.com/Chainlit/chainlit) | Build conversational AI apps in Python. | 🟣 OSS | — |
 | [Streamlit](https://github.com/streamlit/streamlit) | Data and AI apps in pure Python. | 🟣 OSS | 46.4k |
 
-**Jump to:** [Chat apps](#chat-apps) (35) · [Low-code & CMS](#low-code--cms) (25) · [Desktop & terminal clients](#desktop--terminal-clients) (23) · [Chat & agent UI components](#chat--agent-ui-components) (22) · [AI workspaces](#ai-workspaces) (18) · [Mobile clients](#mobile-clients) (11) · [Python app frameworks](#python-app-frameworks) (10) · [Component libraries & styling](#component-libraries--styling) (9) · [Starter templates](#starter-templates) (9) · [Web frameworks](#web-frameworks) (8) · [Character & roleplay](#character--roleplay) (7) · [Backend frameworks](#backend-frameworks) (1) · [More tools](#more-tools) (1)
+**Jump to:** [Chat apps](#chat-apps) (35) · [Low-code & CMS](#low-code--cms) (24) · [Desktop & terminal clients](#desktop--terminal-clients) (23) · [Chat & agent UI components](#chat--agent-ui-components) (22) · [AI workspaces](#ai-workspaces) (18) · [Mobile clients](#mobile-clients) (11) · [Python app frameworks](#python-app-frameworks) (10) · [Component libraries & styling](#component-libraries--styling) (9) · [Starter templates](#starter-templates) (9) · [Web frameworks](#web-frameworks) (8) · [Character & roleplay](#character--roleplay) (7) · [Backend frameworks](#backend-frameworks) (1) · [More tools](#more-tools) (1)
 
 ## Chat apps
 
@@ -64,7 +64,6 @@ Front-ends, chat UIs and generative UI kits.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [worldmonitor](https://github.com/koala73/worldmonitor) | Real-time global intelligence dashboard with AI-powered news aggregation and geopolitical monitoring. | 🟣 OSS | 90.7k |
-| [strapi](https://github.com/strapi/strapi) | Open-source headless CMS with REST and GraphQL. | 🟣 OSS | 73.5k |
 | [Ghost](https://github.com/TryGhost/Ghost) | Publishing platform for blogs and newsletters. | 🟣 OSS | 55.8k |
 | [JeecgBoot](https://github.com/jeecgboot/JeecgBoot) 🔌 | Enterprise Java low-code platform with AI-assisted code generation, knowledge base and MCP plugins. | 🟣 OSS | 48.5k |
 | [payload](https://github.com/payloadcms/payload) | TypeScript headless CMS and app framework. | 🟣 OSS | 45.8k |

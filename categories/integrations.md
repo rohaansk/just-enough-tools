@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#tool-platforms-mcp--skills) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=integrations)
 
-*🔧 Tools Your Agent Can Call* · 178 tools
+*🔧 Tools Your Agent Can Call* · 179 tools
 
 Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at once.
 
@@ -19,7 +19,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) 🔌 | The largest list of MCP servers (5,000+). | 🟢 Free | 97.8k |
 | [Toolhouse](https://toolhouse.ai) | Hosted tool infrastructure for agents. | 🟡 Free tier | — |
 
-**Jump to:** [Servers](#servers) (53) · [Protocol & SDKs](#protocol--sdks) (24) · [Tool integration platforms](#tool-integration-platforms) (14) · [MCP](#mcp) (13) · [Gateways, proxies & hosting](#gateways-proxies--hosting) (12) · [Agent protocols & interoperability](#agent-protocols--interoperability) (11) · [Clients & directories](#clients--directories) (9) · [Inspectors & dev tools](#inspectors--dev-tools) (4) · [MCP server](#mcp-server) (18) · [More tools](#more-tools) (12)
+**Jump to:** [Servers](#servers) (53) · [Protocol & SDKs](#protocol--sdks) (24) · [Tool integration platforms](#tool-integration-platforms) (15) · [MCP](#mcp) (13) · [Gateways, proxies & hosting](#gateways-proxies--hosting) (12) · [Agent protocols & interoperability](#agent-protocols--interoperability) (11) · [Clients & directories](#clients--directories) (9) · [Inspectors & dev tools](#inspectors--dev-tools) (4) · [MCP server](#mcp-server) (18) · [More tools](#more-tools) (12)
 
 ## Servers
 
@@ -112,6 +112,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent internet capability layer connecting AI agents to live web services. | 🟣 OSS | 112.2k |
 | [nango](https://github.com/NangoHQ/nango) | Integration platform that connects agents and products to 1,000 APIs with OAuth handling. | 🟣 OSS | 13.2k |
 | [treg](https://github.com/superdesigndev/treg) | Hub for agent tools and API credentials, OpenRouter-style. | 🟣 OSS | 8.1k |
 | [OpenConnector](https://github.com/oomol-lab/open-connector) 🔌 | Open-source auth gateway connecting 1500+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. | 🟣 OSS | 6.3k |

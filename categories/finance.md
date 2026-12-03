@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#finance-commerce--marketing) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=finance)
 
-*🔧 Tools Your Agent Can Call* · 113 tools
+*🔧 Tools Your Agent Can Call* · 115 tools
 
 Market data, payments, e-commerce, CRM and marketing APIs.
 
@@ -18,12 +18,14 @@ Market data, payments, e-commerce, CRM and marketing APIs.
 | [HubSpot MCP](https://developers.hubspot.com/mcp) | Official MCP server for CRM records. | 🟡 Free tier | — |
 | [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) 🔌 🎖️ | Official PayPal tools and MCP server for agent payments. | 🟣 OSS | — |
 
-**Jump to:** [MCP server](#mcp-server) (101) · [More tools](#more-tools) (5)
+**Jump to:** [MCP server](#mcp-server) (103) · [More tools](#more-tools) (5)
 
 ## MCP server
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) 🔌 | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2. | 🟣 OSS | 8k |
+| [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) 🔌 | TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. St. | 🟣 OSS | 5.3k |
 | [AbaPay](https://github.com/investorphem/AbaPay) 🔌 🎖️ | Non-custodial stablecoin bill payments on Celo (airtime, data, electricity, cable, education) via x402 or a linked wallet's revocable on-chain allowance. | 🟣 OSS | — |
 | [addressintel-mcp](https://github.com/RantumBits/addressintel-mcp) 🔌 🎖️ | Read-only SF Peninsula building permit and parcel buildability data: permit search, SB 9 lot-split eligibility, ADU feasibility and redevelopment leads. | 🟣 OSS | — |
 | [agent-kit](https://github.com/apiguru-app/agent-kit) 🔌 🎖️ | Live Amazon marketplace data across 20 countries: product details, reviews, keyword search, best-sellers, deals, offers/buy box/stock and seller profiles. Hosted keyless… | 🟣 OSS | — |

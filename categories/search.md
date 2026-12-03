@@ -2,7 +2,7 @@
 
 [← Back to the catalog](../README.md#web-search--research-apis) · [Search on the website](https://rohaansk.github.io/just-enough-tools/#cat=search)
 
-*🔧 Tools Your Agent Can Call* · 61 tools
+*🔧 Tools Your Agent Can Call* · 62 tools
 
 Give the agent facts it was not trained on: web search, academic search, and search over your own content.
 
@@ -10,6 +10,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 39.6k |
 | [Tavily](https://tavily.com) | Search API built for agents; returns cleaned page content, not just links. | 🟡 Free tier | — |
 | [Exa](https://exa.ai) | Embeddings-based search engine designed for LLM consumption; neural + keyword modes. | 🟡 Free tier | — |
 | [Brave Search API](https://brave.com/search/api) | Independent web index with a privacy-first API. | 🟡 Free tier | — |
