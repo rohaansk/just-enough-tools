@@ -19,10 +19,13 @@ if not TOKEN:
     sys.exit('Set GITHUB_TOKEN first.')
 
 tools = json.loads(PATH.read_text(encoding='utf-8'))
+# github.com pages that look like owner/repo but aren't repos (e.g. github.com/features/copilot)
+NOT_OWNERS = {'features', 'marketplace', 'apps', 'orgs', 'topics', 'collections', 'sponsors', 'enterprise',
+              'solutions', 'about', 'pricing', 'security', 'customer-stories', 'readme', 'site', 'settings', 'resources'}
 gh = {}
 for i, t in enumerate(tools):
     m = re.match(r'https://github\.com/([^/]+)/([^/#?]+)', t['url'])
-    if m:
+    if m and m.group(1).lower() not in NOT_OWNERS:
         gh[i] = (m.group(1), m.group(2).removesuffix('.git'))
 
 
