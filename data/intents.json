@@ -412,7 +412,9 @@
     "ci is failing",
     "workflow run",
     "release notes",
-    "github"
+    "github",
+    "prs",
+    "pull requests"
    ],
    "requires": [
     "shell"
@@ -632,7 +634,12 @@
     "crash reports",
     "datadog",
     "incident",
-    "monitoring service"
+    "monitoring service",
+    "each sentry error",
+    "every sentry error",
+    "this sentry error",
+    "the sentry error",
+    "latest sentry error"
    ]
   },
   {
@@ -876,7 +883,13 @@
     "stable diffusion",
     "edit this image",
     "remove background",
-    "upscale"
+    "upscale",
+    "generate a hero image",
+    "create a hero image",
+    "make a hero image",
+    "generate a banner",
+    "generate a cover image",
+    "generate product photos"
    ],
    "requires": [],
    "always_tool": true,
@@ -1035,7 +1048,11 @@
     "code interpreter",
     "isolate",
     "execute code for users",
-    "secure execution"
+    "secure execution",
+    "run code",
+    "run python",
+    "execute code",
+    "execute python"
    ],
    "requires": [
     "shell"
@@ -1137,7 +1154,11 @@
     "production",
     "feature",
     "customers",
-    "semantic search over"
+    "semantic search over",
+    "to my app",
+    "customer",
+    "chatbot",
+    "help center"
    ]
   },
   {
@@ -1152,7 +1173,8 @@
     "llm app",
     "agentic",
     "tool calling",
-    "function calling"
+    "function calling",
+    "chatbot"
    ],
    "requires": [
     "code"

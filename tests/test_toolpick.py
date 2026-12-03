@@ -163,5 +163,31 @@ class Search(unittest.TestCase):
         self.assertTrue(all('MCP' in (t.get('tags') or []) for t in res))
 
 
+class TaskRegressions(unittest.TestCase):
+    """Wrong verdicts found by dogfooding realistic prompts (one trigger + one non-trigger each)."""
+
+    def test_singular_sentry_error_lives_in_sentry(self):
+        self.assertTrue(verdicts('create Linear tickets for each Sentry error from this week')['errors'])
+        self.assertFalse(verdicts('set up sentry error tracking in my next.js app').get('errors', False))
+
+    def test_generating_a_hero_image_needs_an_image_model(self):
+        self.assertTrue(verdicts('generate a hero image for the landing page')['image-gen'])
+        self.assertNotIn('image-gen', verdicts('fix the hero image layout on mobile'))
+
+    def test_rag_as_an_app_feature_needs_a_rag_stack(self):
+        v = verdicts('add a RAG chatbot to my app that answers customer questions over our help center')
+        self.assertTrue(v['rag'])
+        self.assertFalse(v['build-agent'])                       # the framework itself is a library choice
+        self.assertFalse(verdicts('use rag over the docs folder in this repo to answer my question')['rag'])
+
+    def test_prs_means_github(self):
+        self.assertFalse(verdicts("post a summary of today's merged PRs to our Slack channel")['github'])
+        self.assertNotIn('github', verdicts('write a commit message for my staged changes'))
+
+    def test_running_code_for_an_llm_app_needs_a_sandbox(self):
+        self.assertTrue(verdicts('my app assistant needs to run python code for users', agent='llm-app')['sandbox'])
+        self.assertFalse(verdicts('run python to clean up this csv file').get('sandbox', False))
+
+
 if __name__ == '__main__':
     unittest.main()
