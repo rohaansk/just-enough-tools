@@ -10,15 +10,15 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-CONFIG = json.loads((ROOT / 'data' / 'config.json').read_text())
+CONFIG = json.loads((ROOT / 'data' / 'config.json').read_text(encoding='utf-8'))
 REPO = CONFIG['repo']  # e.g. "your-username/awesome-ai-agent-tools"
 OWNER, NAME = REPO.split('/')
 if OWNER.startswith('YOUR_'):
     print('WARNING: set "repo" in data/config.json to your-username/repo-name so site links work.')
 SITE = f'https://{OWNER.lower()}.github.io/{NAME}/'
 
-tools = json.loads((ROOT / 'data' / 'tools.json').read_text())
-meta = json.loads((ROOT / 'data' / 'categories.json').read_text())
+tools = json.loads((ROOT / 'data' / 'tools.json').read_text(encoding='utf-8'))
+meta = json.loads((ROOT / 'data' / 'categories.json').read_text(encoding='utf-8'))
 CATS = meta['categories']
 GROUPS = meta['groups']
 by_cat = collections.defaultdict(list)
@@ -248,7 +248,7 @@ lines += ['', 'Star counts are refreshed weekly via the GitHub API.', '',
           'The list content is licensed [CC BY 4.0](LICENSE) (it includes material adapted from CC BY 4.0 sources). '
           'Scripts in `scripts/` and the website in `docs/` are [MIT](LICENSE-CODE).', '',
           f'<sub>Last generated {TODAY} · {total:,} tools · {len(CATS)} categories</sub>', '']
-(ROOT / 'README.md').write_text('\n'.join(lines))
+(ROOT / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
 
 # --------------------------------------------------------------------------- category pages
 cdir = ROOT / 'categories'
@@ -272,7 +272,7 @@ for c in CATS:
     for s in order:
         lst = sorted(subs[s], key=lambda t: (-(t['stars'] or 0), t['name'].lower()))
         out += [f'## {s}', '', HEADER] + [row(t) for t in lst] + ['']
-    (cdir / f"{c['id']}.md").write_text('\n'.join(out))
+    (cdir / f"{c['id']}.md").write_text('\n'.join(out), encoding='utf-8')
 
 # --------------------------------------------------------------------------- website data
 docs = ROOT / 'docs'
@@ -280,7 +280,7 @@ docs.mkdir(exist_ok=True)
 slim = [{k: t[k] for k in ('name', 'url', 'description', 'category', 'subcategory', 'stars', 'pricing', 'tags', 'featured', 'archived') if k in t}
         for t in tools]
 (docs / 'tools.json').write_text(json.dumps({'generated': TODAY, 'repo': REPO, 'groups': GROUPS, 'categories': CATS, 'tools': slim},
-                                            ensure_ascii=False, separators=(',', ':')))
+                                            ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 # llms.txt: a short, LLM-friendly map of the repo (https://llmstxt.org)
 llms = [f'# {NAME}', '', f'> Catalog of {total:,} tools for AI agents in {len(CATS)} categories, plus a minimum-tool picker '
         '(scripts/toolpick.py) that says which tools a task or project actually needs.', '',
@@ -290,9 +290,9 @@ llms = [f'# {NAME}', '', f'> Catalog of {total:,} tools for AI agents in {len(CA
 for c in CATS:
     llms.append(f"- {c['title']} ({len(by_cat[c['id']])}): {c['blurb']}")
 (ROOT / 'docs').mkdir(exist_ok=True)
-(ROOT / 'docs' / 'llms.txt').write_text('\n'.join(llms) + '\n')
+(ROOT / 'docs' / 'llms.txt').write_text('\n'.join(llms) + '\n', encoding='utf-8')
 
 # picker knowledge base for the website's task box
-pick = {k: json.loads((ROOT / 'data' / f'{k}.json').read_text()) for k in ('intents', 'agents', 'mcp_install')}
-(docs / 'picker.json').write_text(json.dumps(pick, ensure_ascii=False, separators=(',', ':')))
+pick = {k: json.loads((ROOT / 'data' / f'{k}.json').read_text(encoding='utf-8')) for k in ('intents', 'agents', 'mcp_install')}
+(docs / 'picker.json').write_text(json.dumps(pick, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'Built README ({total} tools), {len(CATS)} category pages, docs/tools.json')

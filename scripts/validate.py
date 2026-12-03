@@ -6,8 +6,8 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-tools = json.loads((ROOT / 'data' / 'tools.json').read_text())
-cats = {c['id'] for c in json.loads((ROOT / 'data' / 'categories.json').read_text())['categories']}
+tools = json.loads((ROOT / 'data' / 'tools.json').read_text(encoding='utf-8'))
+cats = {c['id'] for c in json.loads((ROOT / 'data' / 'categories.json').read_text(encoding='utf-8'))['categories']}
 PRICING = {'', 'Free', 'Free tier', 'Paid', 'OSS', 'OSS + Cloud'}
 URL_OK = re.compile(r'^https?://[A-Za-z0-9.-]+(?::\d+)?(?:[/?#][^\s<>()"\']*)?$')
 

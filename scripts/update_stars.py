@@ -18,7 +18,7 @@ TOKEN = os.environ.get('GITHUB_TOKEN')
 if not TOKEN:
     sys.exit('Set GITHUB_TOKEN first.')
 
-tools = json.loads(PATH.read_text())
+tools = json.loads(PATH.read_text(encoding='utf-8'))
 gh = {}
 for i, t in enumerate(tools):
     m = re.match(r'https://github\.com/([^/]+)/([^/#?]+)', t['url'])
@@ -70,5 +70,5 @@ for start in range(0, len(items), 80):
         updated += 1
         archived += node['isArchived']
 
-PATH.write_text(json.dumps(tools, indent=1, ensure_ascii=False))
+PATH.write_text(json.dumps(tools, indent=1, ensure_ascii=False), encoding='utf-8')
 print(f'updated {updated}, archived {archived}, missing/renamed {missing}')

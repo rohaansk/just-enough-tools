@@ -446,7 +446,7 @@ def run_scan(kb, args):
                 servers[v['id']] = v['config']
         out = root / '.mcp.json.suggested'
         if servers:
-            out.write_text(json.dumps({'mcpServers': servers}, indent=2) + '\n')
+            out.write_text(json.dumps({'mcpServers': servers}, indent=2) + '\n', encoding='utf-8')
             r['wrote'] = str(out)
     if args.json:
         print(json.dumps(r, indent=2, ensure_ascii=False))
