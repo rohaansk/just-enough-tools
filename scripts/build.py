@@ -201,6 +201,22 @@ lines += [
     '[`data/signals.json`](data/signals.json) (project scan), [`data/agents.json`](data/agents.json) (built-ins per agent), '
     '[`data/mcp_install.json`](data/mcp_install.json) (verified configs).',
     '',
+]
+# Examples: real scans of open-source apps (examples/*.md), summarized from the files themselves
+ex_rows = []
+for f in sorted((ROOT / 'examples').glob('*.md')):
+    txt = f.read_text(encoding='utf-8')
+    rec = txt.split('## Recommended', 1)[-1].split('## Optional', 1)[0]
+    picks = re.findall(r'^\s+-> (.+?)  \(', rec, re.M)
+    covered = sorted(set(re.findall(r'Already configured in your MCP config \((\w[\w-]*)\)', txt)))
+    ex_rows.append(f"| [{txt.splitlines()[0][2:]}](examples/{f.name}) | {', '.join(picks) or 'nothing'}"
+                   f"{' (already has ' + ', '.join(covered) + ')' if covered else ''} |")
+if ex_rows:
+    lines += ['### Examples', '',
+              'Real scans of popular open-source apps with `--agent claude-code`. Each one says why, '
+              'and shows everything the picker decided you *don\'t* need.', '',
+              '| App | Worth adding |', '|---|---|'] + ex_rows + ['']
+lines += [
     '## 🧭 What do you need your agent to do?',
     '',
     '| I need my agent to… | Go to |',

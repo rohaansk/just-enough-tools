@@ -61,6 +61,19 @@ python3 scripts/toolpick.py scan ~/code/my-app --write-mcp  # writes .mcp.json.s
 
 The picker is plain Python with no dependencies. Its rules are data you can improve: [`data/intents.json`](data/intents.json) (tasks), [`data/signals.json`](data/signals.json) (project scan), [`data/agents.json`](data/agents.json) (built-ins per agent), [`data/mcp_install.json`](data/mcp_install.json) (verified configs).
 
+### Examples
+
+Real scans of popular open-source apps with `--agent claude-code`. Each one says why, and shows everything the picker decided you *don't* need.
+
+| App | Worth adding |
+|---|---|
+| [calcom/cal.com](examples/cal.com.md) | Chrome DevTools MCP, Sentry MCP (remote) |
+| [vercel/chatbot](examples/chatbot.md) | Chrome DevTools MCP |
+| [fastapi/full-stack-fastapi-template](examples/full-stack-fastapi-template.md) | Chrome DevTools MCP, Sentry MCP (remote) |
+| [langfuse/langfuse](examples/langfuse.md) | Chrome DevTools MCP, Sentry MCP (remote) |
+| [open-webui/open-webui](examples/open-webui.md) | Chrome DevTools MCP |
+| [twentyhq/twenty](examples/twenty.md) | Sentry MCP (remote) (already has context7, playwright, postgres) |
+
 ## 🧭 What do you need your agent to do?
 
 | I need my agent to… | Go to |
