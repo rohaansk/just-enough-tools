@@ -172,7 +172,7 @@ def search(kb, query, k=8, category=None, mcp_only=False, pricing=None):
 SKIP_DIRS = {'.git', 'node_modules', '.venv', 'venv', 'env', '__pycache__', 'dist', 'build', '.next', '.nuxt', 'target',
              'vendor', '.terraform', '.idea', 'coverage', '.cache', '.turbo', '.pytest_cache', 'site-packages'}
 ENV_EXAMPLES = ('.env.example', '.env.sample', '.env.template', '.env.dist', 'example.env', 'env.example')
-MAX_FILES = 40000
+MAX_FILES = 200_000     # big monorepos (e.g. twentyhq/twenty) have ~50k source files; this only guards against scanning ~/
 
 
 def _walk(root: Path):
@@ -269,6 +269,7 @@ def collect(root: Path):
         if name in ('CLAUDE.md', 'AGENTS.md', 'GEMINI.md', '.cursorrules') or rel.startswith('.cursor/rules/'):
             has_memory_file = True
     return dict(deps=deps, env_names=env_names, env_values=env_values, images=images, files=files, ext=ext,
+                truncated=len(files) >= MAX_FILES,
                 configured_mcp={c.lower() for c in configured_mcp}, has_memory_file=has_memory_file, root=root,
                 text_cache=text_cache)
 
@@ -322,12 +323,17 @@ def scan(kb, root, caps):
             continue
         it = kb.intent_by_id[sig['intent']]
         verdict, how = decide(it, caps)
-        mcps = [m for m in sig.get('mcp', []) if m in kb.mcp and m not in ctx['configured_mcp']
-                and kb.mcp[m]['name'].split()[0].lower() not in ctx['configured_mcp']]
+        options = [m for m in sig.get('mcp', []) if m in kb.mcp]
+        have = [m for m in options if m in ctx['configured_mcp'] or kb.mcp[m]['name'].split()[0].lower() in ctx['configured_mcp']]
+        # one configured option covers the whole signal: never suggest a second browser / database server
+        mcps = [] if have else options
+        how, why = sig.get('native_how') or how, sig.get('why', '')
+        if have:
+            how = why = f"Already configured: {kb.mcp[have[0]]['name']}."
         views = [mcp_view(kb, m) for m in mcps]
         item = dict(signal=sig['id'], label=sig['label'], evidence=ev[:4], intent=it['id'],
                     verdict=VERDICT['tool' if sig['level'] == 'high' and mcps else verdict],
-                    how=sig.get('native_how') or how, why=sig.get('why', ''), when=sig.get('when', ''),
+                    how=how, why=why, when=sig.get('when', ''),
                     mcp=views[:1], alternatives=views[1:])      # fewest tools: one pick, rest are alternatives
         detected.append(item)
         if sig['level'] == 'high' and mcps:
@@ -349,7 +355,8 @@ def scan(kb, root, caps):
     memory_tip = None if ctx['has_memory_file'] else (
         'No CLAUDE.md / AGENTS.md found. Create one with build, test and style commands: it is the cheapest '
         '"tool" there is and every agent reads it.')
-    return dict(root=str(root), files_scanned=len(ctx['files']), configured_mcp=sorted(ctx['configured_mcp']),
+    return dict(root=str(root), files_scanned=len(ctx['files']), truncated=ctx['truncated'],
+                configured_mcp=sorted(ctx['configured_mcp']),
                 recommended=high, optional=optional, already_covered=native, memory_tip=memory_tip,
                 stack=[d['label'] for d in detected])
 
@@ -456,6 +463,8 @@ def run_scan(kb, args):
         print(json.dumps(r, indent=2, ensure_ascii=False))
         return r
     print(f"\nScanned {r['files_scanned']} files in {r['root']}")
+    if r['truncated']:
+        print(f'WARNING: stopped at {MAX_FILES} files; scan a subfolder (e.g. one package) to see the rest.')
     print('Detected: ' + (', '.join(r['stack']) or 'nothing specific'))
     if r['configured_mcp']:
         print('Already configured MCP servers: ' + ', '.join(r['configured_mcp']))

@@ -163,6 +163,39 @@ class Search(unittest.TestCase):
         self.assertTrue(all('MCP' in (t.get('tags') or []) for t in res))
 
 
+class ScanRegressions(unittest.TestCase):
+    """Scanner bugs found by dogfooding real open-source apps (same fixture project as Scanner)."""
+    setUp, tearDown, scan = Scanner.setUp, Scanner.tearDown, Scanner.scan
+
+    def test_one_configured_browser_server_covers_the_frontend(self):      # twentyhq/twenty ships playwright MCP
+        (self.root / '.mcp.json').write_text(json.dumps({'mcpServers': {'playwright': {'command': 'npx'}}}))
+        res, _ = self.scan()
+        self.assertNotIn('frontend', [i['signal'] for i in res['recommended']])
+        covered = {i['signal']: i['how'] for i in res['already_covered']}
+        self.assertIn('Already configured: Playwright MCP', covered['frontend'])
+        (self.root / '.mcp.json').unlink()
+        res, _ = self.scan()
+        self.assertEqual([m['id'] for m in res['recommended'][0]['mcp']], ['chrome-devtools'])
+
+    def test_clickhouse_is_detected_and_native(self):                       # langfuse/langfuse
+        self.assertNotIn('ClickHouse', self.scan()[0]['stack'])
+        (self.root / 'worker').mkdir()
+        (self.root / 'worker' / 'package.json').write_text(json.dumps({'dependencies': {'@clickhouse/client': '1'}}))
+        res, _ = self.scan()
+        self.assertIn('ClickHouse', res['stack'])
+        self.assertIn('clickhouse', [i['signal'] for i in res['already_covered']])
+
+    def test_truncated_scan_is_reported(self):                              # twenty has ~48k files
+        res, _ = self.scan()
+        self.assertFalse(res['truncated'])
+        old, toolpick.MAX_FILES = toolpick.MAX_FILES, 2
+        try:
+            res, out = run(['scan', str(self.root)])
+        finally:
+            toolpick.MAX_FILES = old
+        self.assertIn('WARNING: stopped at 2 files', out)
+
+
 class TaskRegressions(unittest.TestCase):
     """Wrong verdicts found by dogfooding realistic prompts (one trigger + one non-trigger each)."""
 

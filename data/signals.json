@@ -171,6 +171,28 @@
    "native_how": "redis-cli in the shell covers inspection and debugging."
   },
   {
+   "id": "clickhouse",
+   "label": "ClickHouse",
+   "deps": [
+    "@clickhouse/client",
+    "@clickhouse/client-web",
+    "clickhouse-connect",
+    "clickhouse-driver",
+    "clickhouse-sqlalchemy",
+    "github.com/clickhouse/clickhouse-go/v2"
+   ],
+   "env": [
+    "CLICKHOUSE_"
+   ],
+   "images": [
+    "clickhouse"
+   ],
+   "intent": "sql",
+   "mcp": [],
+   "level": "native",
+   "native_how": "clickhouse-client in the shell (or curl to the HTTP interface on port 8123) with a read-only user."
+  },
+  {
    "id": "supabase",
    "label": "Supabase",
    "deps": [
