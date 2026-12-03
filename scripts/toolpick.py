@@ -329,7 +329,7 @@ def scan(kb, root, caps):
         mcps = [] if have else options
         how, why = sig.get('native_how') or how, sig.get('why', '')
         if have:
-            how = why = f"Already configured: {kb.mcp[have[0]]['name']}."
+            how = why = f"Already configured in your MCP config ({have[0]})."
         views = [mcp_view(kb, m) for m in mcps]
         item = dict(signal=sig['id'], label=sig['label'], evidence=ev[:4], intent=it['id'],
                     verdict=VERDICT['tool' if sig['level'] == 'high' and mcps else verdict],
@@ -533,6 +533,8 @@ def main(argv=None):
     p.add_argument('--limit', type=int, default=10)
     p.add_argument('--json', action='store_true')
     args = ap.parse_args(argv)
+    if hasattr(sys.stdout, 'reconfigure'):     # Windows pipes default to cp1252, which can't print many tool names
+        sys.stdout.reconfigure(encoding='utf-8')
     kb = KB()
     return {'task': run_task, 'scan': run_scan, 'search': run_search}[args.cmd](kb, args)
 

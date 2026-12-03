@@ -172,7 +172,7 @@ class ScanRegressions(unittest.TestCase):
         res, _ = self.scan()
         self.assertNotIn('frontend', [i['signal'] for i in res['recommended']])
         covered = {i['signal']: i['how'] for i in res['already_covered']}
-        self.assertIn('Already configured: Playwright MCP', covered['frontend'])
+        self.assertIn('Already configured in your MCP config (playwright)', covered['frontend'])
         (self.root / '.mcp.json').unlink()
         res, _ = self.scan()
         self.assertEqual([m['id'] for m in res['recommended'][0]['mcp']], ['chrome-devtools'])
@@ -194,6 +194,16 @@ class ScanRegressions(unittest.TestCase):
         finally:
             toolpick.MAX_FILES = old
         self.assertIn('WARNING: stopped at 2 files', out)
+
+
+class Output(unittest.TestCase):
+    def test_piped_output_survives_a_legacy_console_encoding(self):    # Windows pipes default to cp1252
+        import os, subprocess
+        env = dict(os.environ, PYTHONIOENCODING='cp1252', PYTHONUTF8='0')
+        out = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'toolpick.py'), 'search', 'learn-claude-code nano harness'],
+                             capture_output=True, env=env)
+        self.assertEqual(out.returncode, 0, out.stderr.decode(errors='replace'))
+        self.assertIn('「agent harness」', out.stdout.decode('utf-8'))
 
 
 class TaskRegressions(unittest.TestCase):
