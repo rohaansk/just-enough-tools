@@ -147,6 +147,7 @@ lines += [
     f'sorted into **{len(CATS)} categories** with a hand-picked **Start here** shortlist (with pricing) at the top of each. '
     'Then it goes one step further: a **picker** that tells you which of them you *don\'t* need.',
     '',
+] + (['![toolpick demo: a task and a project scan](docs/demo.gif)', ''] if (ROOT / 'docs' / 'demo.gif').exists() else []) + [
     f'### 🔎 [Search all {total:,} tools on the website →]({SITE})',
     '',
     'Filter by category, pricing and MCP support, or sort by GitHub stars. '
