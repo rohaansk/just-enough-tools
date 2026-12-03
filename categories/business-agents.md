@@ -12,9 +12,9 @@ Customer support, CRM, sales and back-office agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source omnichannel live chat and support desk. | 🟣 OSS | 40k |
+| [chatwoot](https://github.com/chatwoot/chatwoot) | Open-source omnichannel live chat and support desk. | 🟣 OSS | 40.9k |
 | [kirara-ai](https://github.com/lss233/kirara-ai) | Multimodal chatbot supporting multiple messaging platforms, web search, and workflows. | 🟣 OSS | 19.3k |
-| [LangBot](https://github.com/langbot-app/LangBot) | Platform for building agentic bots on Discord, Slack, Telegram, WeChat, DingTalk, QQ and more. | 🟣 OSS | 19k |
+| [LangBot](https://github.com/langbot-app/LangBot) | Platform for building agentic bots on Discord, Slack, Telegram, WeChat, DingTalk, QQ and more. | 🟣 OSS | 19.3k |
 | [hubot](https://github.com/hubotio/hubot) | A customizable life embetterment robot. | 🟣 OSS | 16.8k |
 | [chatgpttelegrambot](https://github.com/father-bot/chatgpt_telegram_bot) | Feature-rich ChatGPT Telegram bot frontend. | 🟣 OSS | 5.6k |
 | [builderbot](https://github.com/codigoencasa/builderbot) | A framework for building WhatsApp chatbots using AI. | 🟣 OSS | 3k |
@@ -26,15 +26,15 @@ Customer support, CRM, sales and back-office agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
+| [crisphive-mcp](https://github.com/crisphive/crisphive-mcp) 🔌 🎖️ | Field-service dispatch and technician scheduling: book jobs against live availability, quote and confirm, and reschedule around emergencies. | 🟣 OSS | 3 |
+| [mcp-bridge](https://github.com/asyntai/mcp-bridge) 🔌 🎖️ | Manage your website's Asyntai AI support agent: knowledge base, agent instructions, conversations and leads, live visitor replies and plan usage. | 🟣 OSS | 1 |
 | [callchatsyn-mcp](https://github.com/oneappsworld/callchatsyn-mcp) 🔌 🎖️ | Small-business customer service via CallChatSyn: answer customer questions from the business's own FAQs (English/Chinese), list open appointment times in its time zone… | 🟣 OSS | — |
-| [crisphive-mcp](https://github.com/crisphive/crisphive-mcp) 🔌 🎖️ | Field-service dispatch and technician scheduling: book jobs against live availability, quote and confirm, and reschedule around emergencies. | 🟣 OSS | — |
-| [mcp-bridge](https://github.com/asyntai/mcp-bridge) 🔌 🎖️ | Manage your website's Asyntai AI support agent: knowledge base, agent instructions, conversations and leads, live visitor replies and plan usage. | 🟣 OSS | — |
 
 ## More tools
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [postiz-app](https://github.com/gitroomhq/postiz-app) | The ultimate agentic social media scheduling tool. | 🟣 OSS | 41.7k |
+| [postiz-app](https://github.com/gitroomhq/postiz-app) | The ultimate agentic social media scheduling tool. | 🟣 OSS | 42.9k |
 | [Ada](https://www.ada.cx) | Autonomous resolution. Multi-channel. SOP Playbooks. | — | — |
 | [Apollo.io](https://www.apollo.io) | AI prospecting, sequences, scoring. 275M+ contacts. | — | — |
 | [Assembled](https://www.assembled.com) | Workforce-aware handoffs. End-to-end resolution. | — | — |
