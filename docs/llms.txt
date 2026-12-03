@@ -1,0 +1,44 @@
+# awesome-ai-agent-tools
+
+> Catalog of 5,874 tools for AI agents in 35 categories, plus a minimum-tool picker (scripts/toolpick.py) that says which tools a task or project actually needs.
+
+## Use
+- [Picker usage](https://github.com/YOUR_GITHUB_USERNAME/awesome-ai-agent-tools#-pick-the-fewest-tools-the-minimum-tool-picker): python3 scripts/toolpick.py task "<task>" | scan <path> | search "<keywords>"
+- [All tools as JSON](https://your_github_username.github.io/awesome-ai-agent-tools/tools.json): name, url, description, category, pricing, stars, tags
+
+## Categories
+- Web Search & Research APIs (61): Give the agent facts it was not trained on: web search, academic search, and search over your own content.
+- Web Scraping & Crawling (83): Turn pages and whole sites into clean text or structured data the model can read.
+- Browser Automation & Computer Use (188): Drive a real browser or desktop: click, type, navigate, screenshot.
+- Code Execution & Sandboxes (70): Run model-written code safely. Prefer an isolated sandbox over the host.
+- Databases & Data Platforms (136): Let the agent query real data instead of guessing. Use read-only roles.
+- Vector Databases (39): Store and search embeddings for retrieval and long-term memory.
+- Document Parsing & File Operations (138): Read PDFs, Office files and images; write outputs back to disk.
+- Productivity & Communication (115): Email, calendar, chat, docs, tickets: the systems teams already live in.
+- Developer Tools, Cloud & DevOps (133): Git hosting, cloud platforms, CI, monitoring and terminals.
+- Finance, Commerce & Marketing (113): Market data, payments, e-commerce, CRM and marketing APIs.
+- Image, Video & Creative Generation (403): Generate and edit images, video, music, 3D and design assets.
+- Voice, Speech & Audio (274): Speech-to-text, text-to-speech and real-time voice.
+- Vision & Multimodal (171): See and reason about images, screens and video.
+- Maps, Location & Travel (26): Geocoding, routing, weather and travel data.
+- Science, Health, Legal & Other Domains (29): Specialised data sources and tools for particular fields.
+- Tool Platforms, MCP & Skills (178): Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at once.
+- Agent Skills, Rules & Plugins (584): Packaged know-how an agent loads on demand: SKILL.md packs, CLAUDE.md/AGENTS.md rules, subagents and plugins.
+- Agent Frameworks & SDKs (205): Libraries for writing your own single agents.
+- Multi-Agent Orchestration (111): Coordinate teams of agents: roles, handoffs, graphs and swarms.
+- Memory & Context Engineering (136): Persistent memory, knowledge graphs and context management.
+- RAG & Retrieval (92): Indexing, retrieval and reranking pipelines.
+- Workflow Automation & Low-Code Builders (154): Visual builders and workflow engines for agent pipelines.
+- Models, Gateways & Inference (354): LLM APIs, routers, gateways, local runners and open models.
+- Guardrails, Safety & Structured Output (132): Validate inputs and outputs, enforce schemas and policies.
+- Evaluation, Observability & Testing (146): Trace, test, benchmark and monitor agents.
+- Deployment & Agent Infrastructure (102): Host, serve, scale and secure agents in production.
+- Agent UIs & Chat Interfaces (185): Front-ends, chat UIs and generative UI kits.
+- Datasets & Synthetic Data (101): Data for training, fine-tuning and evaluating agents.
+- Coding Agents (408): IDE, terminal and autonomous software-engineering agents.
+- Research Agents (44): Deep-research and analysis agents.
+- Personal Assistants & General Agents (199): General-purpose and personal agents.
+- Support, Sales & Business Agents (40): Customer support, CRM, sales and back-office agents.
+- Domain-Specific Agents (143): Agents for finance, health, security, science, games and more.
+- Learning Resources (370): Courses, cookbooks, tutorials and reference architectures.
+- Other Awesome Lists (211): More curated lists worth following.

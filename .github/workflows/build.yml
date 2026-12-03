@@ -1,0 +1,47 @@
+name: Build catalog
+
+on:
+  push:
+    branches: [main]
+    paths: ['data/**', 'scripts/**']
+  schedule:
+    - cron: '17 6 * * 1'   # Mondays: refresh stars
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # never run the write-enabled job from a fork
+    if: github.repository_owner == github.event.repository.owner.login && !github.event.repository.fork
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # actions pinned to full commit SHAs (supply-chain hardening); bump with Dependabot
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Validate data
+        run: python3 scripts/validate.py
+      - name: Test the tool picker
+        run: python3 -m unittest discover tests
+      - name: Refresh GitHub stars (scheduled / manual runs only)
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_stars.py
+      - name: Generate README, category pages and site data
+        run: python3 scripts/build.py
+      - name: Commit changes
+        run: |
+          git config user.name "catalog-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md categories docs/tools.json docs/picker.json docs/llms.txt data/tools.json
+          git diff --cached --quiet || git commit -m "chore: rebuild catalog"
+          git push

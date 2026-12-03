@@ -1,0 +1,597 @@
+{
+ "_note": "Project-scan rules. A signal fires when any listed dependency, env-var prefix (from .env.example-style files only), file pattern, docker image or text pattern is found. 'intent' links to intents.json for the native-vs-tool decision. 'level': high = worth adding for most projects like this, optional = only if the 'when' applies, native = covered by the agent already.",
+ "signals": [
+  {
+   "id": "frontend",
+   "label": "Web frontend (React / Next.js / Vue / Svelte / Angular / Vite)",
+   "deps": [
+    "react",
+    "next",
+    "vue",
+    "svelte",
+    "@sveltejs/kit",
+    "@angular/core",
+    "vite",
+    "nuxt",
+    "astro",
+    "solid-js",
+    "@remix-run/react"
+   ],
+   "intent": "browser",
+   "mcp": [
+    "chrome-devtools",
+    "playwright"
+   ],
+   "level": "high",
+   "why": "Lets the agent open your running app, click through it, read console errors and check layouts instead of guessing from code."
+  },
+  {
+   "id": "playwright-tests",
+   "label": "Playwright / Cypress tests already set up",
+   "deps": [
+    "@playwright/test",
+    "playwright",
+    "cypress",
+    "pytest-playwright"
+   ],
+   "intent": "browser",
+   "mcp": [],
+   "level": "native",
+   "why": "The agent can already write and run these tests in the shell."
+  },
+  {
+   "id": "postgres",
+   "label": "PostgreSQL",
+   "deps": [
+    "pg",
+    "postgres",
+    "psycopg",
+    "psycopg2",
+    "psycopg2-binary",
+    "asyncpg",
+    "@vercel/postgres",
+    "drizzle-orm",
+    "github.com/jackc/pgx/v5",
+    "github.com/lib/pq",
+    "sqlx"
+   ],
+   "images": [
+    "postgres",
+    "pgvector",
+    "timescale"
+   ],
+   "env_values": [
+    "postgres://",
+    "postgresql://"
+   ],
+   "text": [
+    [
+     "schema.prisma",
+     "provider\\s*=\\s*\"postgresql\""
+    ]
+   ],
+   "intent": "sql",
+   "mcp": [
+    "postgres"
+   ],
+   "level": "optional",
+   "when": "you want schema exploration with read-only guardrails instead of psql",
+   "native_how": "psql in the shell with a read-only connection string."
+  },
+  {
+   "id": "mysql",
+   "label": "MySQL / MariaDB",
+   "deps": [
+    "mysql",
+    "mysql2",
+    "pymysql",
+    "mysqlclient",
+    "github.com/go-sql-driver/mysql"
+   ],
+   "images": [
+    "mysql",
+    "mariadb"
+   ],
+   "env_values": [
+    "mysql://"
+   ],
+   "text": [
+    [
+     "schema.prisma",
+     "provider\\s*=\\s*\"mysql\""
+    ]
+   ],
+   "intent": "sql",
+   "mcp": [
+    "mysql"
+   ],
+   "level": "optional",
+   "when": "you want read-only schema tools instead of the mysql CLI",
+   "native_how": "The mysql CLI in the shell with a read-only user."
+  },
+  {
+   "id": "sqlite",
+   "label": "SQLite",
+   "deps": [
+    "better-sqlite3",
+    "sqlite3",
+    "aiosqlite",
+    "libsql",
+    "@libsql/client"
+   ],
+   "intent": "sql",
+   "mcp": [],
+   "level": "native",
+   "why": "sqlite3 in the shell covers it."
+  },
+  {
+   "id": "mongodb",
+   "label": "MongoDB",
+   "deps": [
+    "mongodb",
+    "mongoose",
+    "pymongo",
+    "motor",
+    "go.mongodb.org/mongo-driver"
+   ],
+   "images": [
+    "mongo"
+   ],
+   "env_values": [
+    "mongodb://",
+    "mongodb+srv://"
+   ],
+   "intent": "nosql",
+   "mcp": [
+    "mongodb"
+   ],
+   "level": "optional",
+   "when": "you want read-only query tools instead of mongosh",
+   "native_how": "mongosh in the shell covers queries."
+  },
+  {
+   "id": "redis",
+   "label": "Redis",
+   "deps": [
+    "redis",
+    "ioredis",
+    "@upstash/redis",
+    "github.com/redis/go-redis/v9"
+   ],
+   "images": [
+    "redis",
+    "valkey"
+   ],
+   "intent": "nosql",
+   "mcp": [
+    "redis"
+   ],
+   "level": "optional",
+   "when": "you debug cache contents often",
+   "native_how": "redis-cli in the shell covers inspection and debugging."
+  },
+  {
+   "id": "supabase",
+   "label": "Supabase",
+   "deps": [
+    "@supabase/supabase-js",
+    "@supabase/ssr",
+    "supabase"
+   ],
+   "env": [
+    "SUPABASE_",
+    "NEXT_PUBLIC_SUPABASE_"
+   ],
+   "files": [
+    "supabase/config.toml"
+   ],
+   "intent": "db-platform",
+   "mcp": [
+    "supabase"
+   ],
+   "level": "high",
+   "why": "Official remote MCP: tables, migrations, logs and edge functions with OAuth and no local setup."
+  },
+  {
+   "id": "neon",
+   "label": "Neon Postgres",
+   "deps": [
+    "@neondatabase/serverless"
+   ],
+   "env": [
+    "NEON_"
+   ],
+   "intent": "db-platform",
+   "mcp": [
+    "neon"
+   ],
+   "level": "optional",
+   "when": "you use database branches for previews or migrations"
+  },
+  {
+   "id": "stripe",
+   "label": "Stripe payments",
+   "deps": [
+    "stripe",
+    "@stripe/stripe-js",
+    "@stripe/react-stripe-js",
+    "github.com/stripe/stripe-go"
+   ],
+   "env": [
+    "STRIPE_"
+   ],
+   "intent": "payments",
+   "mcp": [
+    "stripe"
+   ],
+   "level": "optional",
+   "when": "you want the agent to look up test-mode customers, products or webhooks. Not needed for writing payment code"
+  },
+  {
+   "id": "sentry",
+   "label": "Sentry error tracking",
+   "deps": [
+    "@sentry/*",
+    "sentry-sdk",
+    "github.com/getsentry/sentry-go"
+   ],
+   "env": [
+    "SENTRY_"
+   ],
+   "intent": "errors",
+   "mcp": [
+    "sentry"
+   ],
+   "level": "high",
+   "why": "The agent can pull real production errors and stack traces and fix them, without you copy-pasting."
+  },
+  {
+   "id": "github",
+   "label": "GitHub (workflows / templates)",
+   "files": [
+    ".github/workflows/*",
+    ".github/*"
+   ],
+   "intent": "github",
+   "mcp": [
+    "github"
+   ],
+   "level": "native",
+   "why": "Use the gh CLI from the shell; add the MCP only if your agent has no shell."
+  },
+  {
+   "id": "aws",
+   "label": "AWS",
+   "deps": [
+    "aws-sdk",
+    "@aws-sdk/*",
+    "boto3",
+    "aws-cdk-lib",
+    "serverless",
+    "github.com/aws/aws-sdk-go-v2"
+   ],
+   "files": [
+    "serverless.yml",
+    "cdk.json",
+    "template.yaml",
+    "samconfig.toml"
+   ],
+   "text": [
+    [
+     "*.tf",
+     "provider\\s+\"aws\""
+    ]
+   ],
+   "intent": "cloud",
+   "mcp": [
+    "aws"
+   ],
+   "level": "optional",
+   "when": "you want AWS docs and guided operations without handing over full CLI credentials"
+  },
+  {
+   "id": "gcp",
+   "label": "Google Cloud",
+   "deps": [
+    "@google-cloud/*",
+    "google-cloud-*",
+    "firebase",
+    "firebase-admin"
+   ],
+   "files": [
+    "firebase.json",
+    "app.yaml"
+   ],
+   "text": [
+    [
+     "*.tf",
+     "provider\\s+\"google\""
+    ]
+   ],
+   "intent": "cloud",
+   "mcp": [],
+   "level": "native",
+   "why": "gcloud / firebase CLIs from the shell cover it."
+  },
+  {
+   "id": "cloudflare",
+   "label": "Cloudflare Workers",
+   "deps": [
+    "wrangler",
+    "@cloudflare/workers-types",
+    "hono"
+   ],
+   "files": [
+    "wrangler.toml",
+    "wrangler.json",
+    "wrangler.jsonc"
+   ],
+   "intent": "cloud",
+   "mcp": [
+    "cloudflare-docs"
+   ],
+   "level": "optional",
+   "when": "you want up-to-date Workers docs inside the agent; wrangler covers deployments"
+  },
+  {
+   "id": "kubernetes",
+   "label": "Kubernetes / Helm",
+   "files": [
+    "Chart.yaml",
+    "k8s/*",
+    "kubernetes/*",
+    "helm/*",
+    "kustomization.yaml"
+   ],
+   "intent": "cloud",
+   "mcp": [],
+   "level": "native",
+   "why": "kubectl and helm from the shell."
+  },
+  {
+   "id": "docker",
+   "label": "Docker",
+   "files": [
+    "Dockerfile",
+    "docker-compose.yml",
+    "docker-compose.yaml",
+    "compose.yml",
+    "compose.yaml"
+   ],
+   "intent": "cloud",
+   "mcp": [],
+   "level": "native",
+   "why": "docker CLI from the shell."
+  },
+  {
+   "id": "vercel",
+   "label": "Vercel",
+   "deps": [
+    "@vercel/*",
+    "vercel"
+   ],
+   "files": [
+    "vercel.json"
+   ],
+   "intent": "cloud",
+   "mcp": [],
+   "level": "native",
+   "why": "vercel CLI from the shell."
+  },
+  {
+   "id": "slack",
+   "label": "Slack integration",
+   "deps": [
+    "@slack/web-api",
+    "@slack/bolt",
+    "slack_sdk",
+    "slack-sdk",
+    "slack-bolt",
+    "slack_bolt"
+   ],
+   "env": [
+    "SLACK_"
+   ],
+   "intent": "chat-notify",
+   "mcp": [
+    "slack"
+   ],
+   "level": "optional",
+   "when": "the agent should read channels or threads; webhooks via curl cover notifications"
+  },
+  {
+   "id": "notion",
+   "label": "Notion",
+   "deps": [
+    "@notionhq/client",
+    "notion-client"
+   ],
+   "env": [
+    "NOTION_"
+   ],
+   "intent": "pm",
+   "mcp": [
+    "notion"
+   ],
+   "level": "optional",
+   "when": "your specs or docs live in Notion"
+  },
+  {
+   "id": "linear",
+   "label": "Linear",
+   "deps": [
+    "@linear/sdk"
+   ],
+   "env": [
+    "LINEAR_"
+   ],
+   "intent": "pm",
+   "mcp": [
+    "linear"
+   ],
+   "level": "optional",
+   "when": "your tickets live in Linear"
+  },
+  {
+   "id": "atlassian",
+   "label": "Jira / Confluence",
+   "deps": [
+    "jira",
+    "jira.js",
+    "atlassian-python-api",
+    "jira-client"
+   ],
+   "env": [
+    "JIRA_",
+    "CONFLUENCE_",
+    "ATLASSIAN_"
+   ],
+   "intent": "pm",
+   "mcp": [
+    "atlassian"
+   ],
+   "level": "optional",
+   "when": "your tickets live in Jira"
+  },
+  {
+   "id": "llm-sdk",
+   "label": "LLM SDKs / agent frameworks",
+   "deps": [
+    "openai",
+    "@anthropic-ai/sdk",
+    "anthropic",
+    "langchain*",
+    "@langchain/*",
+    "llama-index*",
+    "llama_index*",
+    "@ai-sdk/*",
+    "ai",
+    "google-genai",
+    "@google/genai",
+    "mistralai",
+    "groq",
+    "crewai",
+    "pydantic-ai",
+    "autogen*",
+    "ag2",
+    "smolagents",
+    "@mastra/*",
+    "dspy",
+    "litellm"
+   ],
+   "intent": "llm-observability",
+   "mcp": [
+    "context7"
+   ],
+   "level": "optional",
+   "when": "your agent writes code against outdated SDK APIs (these change monthly); also consider tracing with Langfuse or Phoenix"
+  },
+  {
+   "id": "vector-db",
+   "label": "Vector database client",
+   "deps": [
+    "@pinecone-database/pinecone",
+    "pinecone",
+    "pinecone-client",
+    "qdrant-client",
+    "@qdrant/js-client-rest",
+    "chromadb",
+    "weaviate-client",
+    "pgvector",
+    "lancedb",
+    "pymilvus"
+   ],
+   "intent": "rag",
+   "mcp": [],
+   "level": "native",
+   "why": "You already chose a vector store. The agent works with it through your code; no extra tool needed."
+  },
+  {
+   "id": "email-sdk",
+   "label": "Email sending (Resend / SendGrid / Nodemailer / Postmark)",
+   "deps": [
+    "resend",
+    "@sendgrid/mail",
+    "sendgrid",
+    "nodemailer",
+    "postmark"
+   ],
+   "intent": "email",
+   "mcp": [],
+   "level": "native",
+   "why": "Writing and testing email code needs no tool; the agent can call your send function in a script."
+  },
+  {
+   "id": "voice-sdk",
+   "label": "Voice / speech SDKs",
+   "deps": [
+    "elevenlabs",
+    "@elevenlabs/elevenlabs-js",
+    "deepgram-sdk",
+    "@deepgram/sdk",
+    "assemblyai",
+    "livekit-agents",
+    "@livekit/*",
+    "pipecat-ai",
+    "twilio"
+   ],
+   "intent": "voice-agent",
+   "mcp": [
+    "elevenlabs"
+   ],
+   "level": "optional",
+   "when": "you want the agent to generate or audition voices while it works"
+  },
+  {
+   "id": "pdf-docs",
+   "label": "Many PDF / Office documents in the repo",
+   "ext_min": {
+    "pdf": 5,
+    "docx": 3,
+    "pptx": 3
+   },
+   "intent": "documents",
+   "mcp": [],
+   "level": "native",
+   "why": "Claude-style agents read PDFs directly; for batches use MarkItDown or Docling as a library."
+  },
+  {
+   "id": "data",
+   "label": "Data files or notebooks",
+   "ext_min": {
+    "csv": 3,
+    "ipynb": 1,
+    "parquet": 1,
+    "xlsx": 2
+   },
+   "intent": "data-files",
+   "mcp": [],
+   "level": "native",
+   "why": "The agent analyzes them with pandas / DuckDB in the shell."
+  },
+  {
+   "id": "fast-docs",
+   "label": "Fast-moving frameworks",
+   "deps": [
+    "next",
+    "@sveltejs/kit",
+    "nuxt",
+    "astro",
+    "@tanstack/react-query",
+    "tailwindcss",
+    "langchain",
+    "@langchain/core",
+    "ai",
+    "prisma",
+    "@prisma/client",
+    "drizzle-orm"
+   ],
+   "intent": "lib-docs",
+   "mcp": [
+    "context7"
+   ],
+   "level": "optional",
+   "when": "the agent keeps using outdated APIs; otherwise it can read docs with web fetch"
+  }
+ ]
+}

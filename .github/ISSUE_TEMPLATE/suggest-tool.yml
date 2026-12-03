@@ -1,0 +1,77 @@
+name: Suggest a tool
+description: Propose a tool, API, MCP server or agent for the catalog
+title: "Add: "
+labels: [suggestion]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link (official site, docs or GitHub repo)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do for an agent? (one sentence)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Web Search & Research APIs
+        - Web Scraping & Crawling
+        - Browser Automation & Computer Use
+        - Code Execution & Sandboxes
+        - Databases & Data Platforms
+        - Vector Databases
+        - Document Parsing & File Operations
+        - Productivity & Communication
+        - Developer Tools, Cloud & DevOps
+        - Finance, Commerce & Marketing
+        - Image, Video & Creative Generation
+        - Voice, Speech & Audio
+        - Vision & Multimodal
+        - Maps, Location & Travel
+        - Science, Health, Legal & Other Domains
+        - Tool Platforms, MCP & Skills
+        - Agent Skills, Rules & Plugins
+        - Agent Frameworks & SDKs
+        - Multi-Agent Orchestration
+        - Memory & Context Engineering
+        - RAG & Retrieval
+        - Workflow Automation & Low-Code Builders
+        - Models, Gateways & Inference
+        - Guardrails, Safety & Structured Output
+        - Evaluation, Observability & Testing
+        - Deployment & Agent Infrastructure
+        - Agent UIs & Chat Interfaces
+        - Datasets & Synthetic Data
+        - Coding Agents
+        - Research Agents
+        - Personal Assistants & General Agents
+        - Support, Sales & Business Agents
+        - Domain-Specific Agents
+        - Learning Resources
+        - Other Awesome Lists
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options: [Free, Free tier, Paid, OSS, OSS + Cloud]
+  - type: checkboxes
+    id: mcp
+    attributes:
+      label: Extras
+      options:
+        - label: Ships an MCP server
+        - label: I am affiliated with this tool

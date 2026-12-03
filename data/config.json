@@ -1,0 +1,15 @@
+{
+  "repo": "YOUR_GITHUB_USERNAME/awesome-ai-agent-tools",
+  "sources": [
+    {"name": "tayyabimam1/awesome-ai-agent-stack", "license": "CC BY 4.0, descriptions adapted"},
+    {"name": "punkpeye/awesome-mcp-servers", "license": "MIT, descriptions adapted"},
+    {"name": "jim-schwoebel/awesome_ai_agents", "license": "Apache-2.0, descriptions adapted"},
+    {"name": "kaushikb11/awesome-llm-agents", "license": "CC0, descriptions adapted"},
+    {"name": "caramaschiHG/awesome-ai-agents-2026", "license": "CC0, descriptions adapted"},
+    {"name": "ARUNAGIRINATHAN-K/ai-agent-registry", "license": "CC0, descriptions adapted"},
+    {"name": "aloth/awesome-ai-agents", "license": "CC0, descriptions adapted"},
+    {"name": "GetStream/ai-agent-tools-catalog", "license": "inspiration and category design; links only"},
+    {"name": "e2b-dev/awesome-ai-agents", "license": "CC BY-NC-SA 4.0; links only, no text reused"},
+    {"name": "kyrolabs/awesome-agents", "license": "links only, no text reused"}
+  ]
+}

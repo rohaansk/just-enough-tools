@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome AI Agent Tools: search 6,000+ tools for AI agents</title>
+<meta name="description" content="A searchable, categorized catalog of tools for AI agents: search APIs, scrapers, browsers, sandboxes, MCP servers, frameworks, memory, evals and more.">
+<style>
+  :root {
+    --bg: #fbfaf7; --panel: #ffffff; --ink: #1b1b1f; --muted: #6b6b76; --line: #e7e4dd;
+    --accent: #3d5afe; --accent-soft: #eef1ff; --feat: #b26a00; --feat-soft: #fff4e0;
+    --radius: 10px; --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111114; --panel: #18181c; --ink: #ececf1; --muted: #9a9aa6; --line: #2a2a31;
+            --accent: #8c9eff; --accent-soft: #1e2236; --feat: #ffb74d; --feat-soft: #2b2114; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+         background: var(--bg); color: var(--ink); }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { padding: 40px 24px 20px; max-width: 1240px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0; max-width: 760px; }
+  .layout { display: grid; grid-template-columns: 260px 1fr; gap: 28px; max-width: 1240px; margin: 0 auto; padding: 0 24px 60px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } aside { position: static !important; max-height: none !important; } }
+  aside { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; padding-right: 4px; }
+  .group-title { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 18px 0 6px; }
+  .cat { display: flex; justify-content: space-between; gap: 8px; width: 100%; text-align: left; border: 0; background: none;
+         color: var(--ink); padding: 5px 8px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 14px; }
+  .cat:hover { background: var(--accent-soft); }
+  .cat.active { background: var(--accent); color: #fff; }
+  .cat .n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; }
+  .cat.active .n { color: #ffffffcc; }
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 12px 0 10px; border-bottom: 1px solid var(--line); }
+  .search { width: 100%; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid var(--line); border-radius: var(--radius);
+            background: var(--panel); color: var(--ink); outline: none; }
+  .search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+  .chip { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px; padding: 4px 11px;
+          font: inherit; font-size: 13px; cursor: pointer; }
+  .chip.on { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  select { font: inherit; font-size: 13px; padding: 4px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+  .count { margin-left: auto; color: var(--muted); font-size: 13px; }
+  .cat-head { margin: 22px 0 4px; }
+  .cat-head h2 { margin: 0; font-size: 22px; }
+  .cat-head p { margin: 2px 0 0; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; margin-top: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 15px 12px;
+          display: flex; flex-direction: column; gap: 6px; min-height: 132px; }
+  .card.feat { border-color: var(--feat); box-shadow: inset 3px 0 0 var(--feat); }
+  .card .top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+  .card .name { font-weight: 650; font-size: 15px; word-break: break-word; }
+  .stars { font-size: 12px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .desc { color: var(--ink); opacity: .85; font-size: 13.5px; flex: 1; }
+  .meta { display: flex; flex-wrap: wrap; gap: 5px; }
+  .tag { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+  .tag.p { background: transparent; border: 1px solid var(--line); color: var(--muted); }
+  .tag.f { background: var(--feat-soft); color: var(--feat); }
+  .more { display: block; margin: 20px auto 0; }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+
+  .picker { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; }
+  .picker h2 { font-size: 16px; margin: 0 0 4px; }
+  .picker p.hint { margin: 0 0 10px; color: var(--muted); font-size: 13px; }
+  .picker textarea { width: 100%; min-height: 56px; font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); resize: vertical; }
+  .picker .go { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 7px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+  .verdict { border-top: 1px solid var(--line); padding: 10px 0 4px; }
+  .verdict .v { font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; margin-left: 6px; }
+  .v.ok { background: #e3f6e8; color: #1c7a3a; } .v.add { background: var(--feat-soft); color: var(--feat); }
+  @media (prefers-color-scheme: dark) { .v.ok { background: #16301e; color: #7bd897; } }
+  .verdict ul { margin: 6px 0 0; padding-left: 18px; font-size: 13.5px; }
+  .verdict .how { font-size: 13.5px; margin-top: 4px; }
+  pre.cfg { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; font: 12px/1.45 var(--mono); overflow: auto; position: relative; }
+  .copy { position: absolute; top: 6px; right: 6px; font-size: 11px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 30px; }
+  kbd { font-family: var(--mono); font-size: 11px; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🛠️ Awesome AI Agent Tools</h1>
+  <p class="sub"><span id="total">6,000+</span> tools your agent can plug into, sorted into categories.
+     Hand-picked <b>Start here</b> picks are outlined. <a id="repo-link" href="../">View on GitHub →</a></p>
+</header>
+<div class="layout">
+  <aside id="nav" aria-label="Categories"></aside>
+  <main>
+    <section class="picker" aria-label="Tool picker">
+      <h2>🎯 Describe your task: get the fewest tools you need</h2>
+      <p class="hint">Rule: if your agent can already do it (code, files, shell, web search/fetch, vision), you get <b>no tool</b>. Runs in your browser; nothing is sent anywhere.</p>
+      <textarea id="task" placeholder="e.g. scrape 500 product pages from a JS-heavy site, store them in Postgres, then post a summary to Slack"></textarea>
+      <div class="row">
+        <label for="agent" style="font-size:13px;color:var(--muted)">My agent:</label>
+        <select id="agent"></select>
+        <button type="button" class="go" id="go">Pick tools</button>
+      </div>
+      <div id="pick-out"></div>
+    </section>
+    <div class="controls">
+      <input id="q" class="search" type="search" placeholder="Search tools: “pdf parsing”, “postgres mcp”, “voice agent”…  (press / to focus)" autocomplete="off">
+      <div class="row">
+        <button type="button" aria-pressed="false" class="chip" data-f="featured">★ Start here</button>
+        <button type="button" aria-pressed="false" class="chip" data-f="mcp">🔌 MCP</button>
+        <button type="button" aria-pressed="false" class="chip" data-p="Free">Free</button>
+        <button type="button" aria-pressed="false" class="chip" data-p="Free tier">Free tier</button>
+        <button type="button" aria-pressed="false" class="chip" data-p="Paid">Paid</button>
+        <button type="button" aria-pressed="false" class="chip" data-p="OSS">Open source</button>
+        <select id="sort" aria-label="Sort">
+          <option value="relevance">Sort: relevance</option>
+          <option value="stars">Sort: GitHub stars</option>
+          <option value="name">Sort: name</option>
+        </select>
+        <span class="count" id="count"></span>
+      </div>
+    </div>
+    <div id="head" class="cat-head"></div>
+    <div id="grid" class="grid"></div>
+    <button id="more" class="chip more" hidden>Show more</button>
+  </main>
+</div>
+<footer>Data: <a href="tools.json">tools.json</a> · Generated <span id="gen"></span> · Contributions welcome</footer>
+
+<script>
+const PAGE = 60;
+const state = { cat: 'all', q: '', featured: false, mcp: false, prices: new Set(), sort: 'relevance', shown: PAGE };
+let DATA = null, CATS = {}, GROUPS = [];
+
+const $ = s => document.querySelector(s);
+const fmt = n => !n ? '' : n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'k' : String(n);
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
+const esc = s => (s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+function readHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  state.cat = h.get('cat') || 'all';
+  state.q = h.get('q') || '';
+  $('#q').value = state.q;
+}
+function writeHash() {
+  const h = new URLSearchParams();
+  if (state.cat !== 'all') h.set('cat', state.cat);
+  if (state.q) h.set('q', state.q);
+  history.replaceState(null, '', h.toString() ? '#' + h : location.pathname);
+}
+
+function score(t, terms) {
+  if (!terms.length) return 1;
+  const name = t.name.toLowerCase(), hay = t._hay;
+  let s = 0;
+  for (const w of terms) {
+    if (!hay.includes(w)) return 0;
+    s += name === w ? 50 : name.startsWith(w) ? 25 : name.includes(w) ? 12 : 3;
+  }
+  return s + (t.featured ? 8 : 0) + Math.log10((t.stars || 0) + 1);
+}
+
+function filtered() {
+  const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  let out = [];
+  for (const t of DATA.tools) {
+    if (state.cat !== 'all' && t.category !== state.cat) continue;
+    if (state.featured && !t.featured) continue;
+    if (state.mcp && !(t.tags || []).includes('MCP')) continue;
+    if (state.prices.size) {
+      const p = t.pricing || '';
+      const ok = [...state.prices].some(x => x === 'OSS' ? p.startsWith('OSS') : p === x);
+      if (!ok) continue;
+    }
+    const s = score(t, terms);
+    if (!s) continue;
+    out.push([s, t]);
+  }
+  const by = {
+    relevance: (a, b) => terms.length ? b[0] - a[0] : (b[1].featured - a[1].featured) || ((b[1].stars || 0) - (a[1].stars || 0)),
+    stars: (a, b) => (b[1].stars || 0) - (a[1].stars || 0),
+    name: (a, b) => a[1].name.localeCompare(b[1].name),
+  }[state.sort];
+  return out.sort(by).map(x => x[1]);
+}
+
+function card(t) {
+  const c = CATS[t.category];
+  const tags = [];
+  if (t.featured) tags.push('<span class="tag f">★ Start here</span>');
+  if (t.pricing) tags.push(`<span class="tag p">${esc(t.pricing)}</span>`);
+  if ((t.tags || []).includes('MCP')) tags.push('<span class="tag">🔌 MCP</span>');
+  if ((t.tags || []).includes('Official')) tags.push('<span class="tag">🎖️ Official</span>');
+  if (t.archived) tags.push('<span class="tag p">🗄️ Archived</span>');
+  if (state.cat === 'all' && c) tags.push(`<span class="tag p">${esc(c.title)}</span>`);
+  else if (t.subcategory) tags.push(`<span class="tag p">${esc(t.subcategory)}</span>`);
+  return `<div class="card${t.featured ? ' feat' : ''}">
+    <div class="top"><a class="name" href="${esc(safeUrl(t.url))}" target="_blank" rel="noopener noreferrer">${esc(t.name)}</a>
+    <span class="stars">${t.stars ? '⭐ ' + fmt(t.stars) : ''}</span></div>
+    <div class="desc">${esc(t.description)}</div>
+    <div class="meta">${tags.join('')}</div></div>`;
+}
+
+function render() {
+  const list = filtered();
+  $('#count').textContent = `${list.length.toLocaleString()} tools`;
+  const c = CATS[state.cat];
+  $('#head').innerHTML = c ? `<h2>${esc(c.title)}</h2><p>${esc(c.blurb)}</p>` : '';
+  $('#grid').innerHTML = list.length ? list.slice(0, state.shown).map(card).join('')
+    : '<div class="empty">No tools match. Try fewer words or clear a filter.</div>';
+  $('#more').hidden = list.length <= state.shown;
+  $('#more').textContent = `Show more (${(list.length - state.shown).toLocaleString()} left)`;
+  document.querySelectorAll('.cat').forEach(b => b.classList.toggle('active', b.dataset.cat === state.cat));
+  writeHash();
+}
+
+function nav() {
+  const counts = {};
+  DATA.tools.forEach(t => counts[t.category] = (counts[t.category] || 0) + 1);
+  let html = `<button class="cat" data-cat="all"><span>All tools</span><span class="n">${DATA.tools.length.toLocaleString()}</span></button>`;
+  for (const g of GROUPS) {
+    html += `<div class="group-title">${esc(g.title)}</div>`;
+    for (const c of DATA.categories.filter(c => c.group === g.id))
+      html += `<button class="cat" data-cat="${c.id}"><span>${esc(c.title)}</span><span class="n">${counts[c.id] || 0}</span></button>`;
+  }
+  $('#nav').innerHTML = html;
+  $('#nav').addEventListener('click', e => {
+    const b = e.target.closest('.cat'); if (!b) return;
+    state.cat = b.dataset.cat; state.shown = PAGE; render(); window.scrollTo({ top: 0 });
+  });
+}
+
+let timer;
+$('#q').addEventListener('input', e => { clearTimeout(timer); timer = setTimeout(() => { state.q = e.target.value.trim(); state.shown = PAGE; render(); }, 120); });
+$('#sort').addEventListener('change', e => { state.sort = e.target.value; render(); });
+$('#more').addEventListener('click', () => { state.shown += PAGE; render(); });
+document.querySelectorAll('.chip[data-f], .chip[data-p]').forEach(b => b.addEventListener('click', () => {
+  b.classList.toggle('on');
+  b.setAttribute('aria-pressed', b.classList.contains('on'));
+  if (b.dataset.f) state[b.dataset.f] = b.classList.contains('on');
+  else b.classList.contains('on') ? state.prices.add(b.dataset.p) : state.prices.delete(b.dataset.p);
+  state.shown = PAGE; render();
+}));
+document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); } });
+window.addEventListener('hashchange', () => { readHash(); render(); });
+
+
+// ---------------- tool picker (same rules as scripts/toolpick.py) ----------------
+let PICK = null;
+const norm = s => ' ' + (s || '').toLowerCase().replace(/[^a-z0-9:\/.+#@-]+/g, ' ') + ' ';
+function matchIntents(text) {
+  const t = norm(text), low = (text || '').toLowerCase(), out = [];
+  for (const it of PICK.intents.intents) {
+    let score = 0;
+    for (const kw of it.keywords) {
+      const k = kw.toLowerCase();
+      const found = (k === 'http://' || k === 'https://') ? low.includes(k) : t.includes(' ' + norm(k).trim() + ' ');
+      if (found) score += 1 + 0.6 * (k.split(' ').length - 1);
+    }
+    if (score) out.push([score, it]);
+  }
+  out.sort((a, b) => b[0] - a[0]);
+  if (!out.length) return [];
+  const best = out[0][0];
+  return out.filter(x => x[0] >= Math.max(1, best * 0.35)).slice(0, 4).map(x => x[1]);
+}
+function decideIntent(it, caps, text) {
+  if (it.always_tool) return ['tool', it.how || ''];
+  const t = norm(text);
+  const esc = (it.escalate_keywords || []).find(k => t.includes(' ' + norm(k).trim()));
+  if (esc) return ['tool', `A native option exists, but your task mentions "${esc}", which is where a dedicated tool pays off.`];
+  const has = r => (r || []).every(c => caps.has(c));
+  if (has(it.requires)) return [it.native_kind || 'none', it.how];
+  if (it.fallback_requires && has(it.fallback_requires)) return [it.native_kind || 'none', it.fallback_how || it.how];
+  return ['tool', 'Your agent lacks: ' + (it.requires || []).filter(c => !caps.has(c)).join(', ') + '.'];
+}
+const LABEL = { none: 'No tool needed', cli: 'No tool needed · use a CLI', library: 'No tool needed · use a library', tool: 'Add a tool' };
+function runPicker() {
+  const text = $('#task').value.trim(); if (!text || !DATA) return;
+  const agent = PICK.agents[$('#agent').value], caps = new Set(agent.caps);
+  const steps = matchIntents(text);
+  const byName = {}; DATA.tools.forEach(t => byName[t.name.toLowerCase()] = t);
+  let html = '', chosen = {};
+  if (!steps.length) html = '<div class="verdict">No rule matched. Try the search below, and check first whether your agent can do it with its shell or web access.</div>';
+  for (const it of steps) {
+    const [v, how] = decideIntent(it, caps, text);
+    const tool = v === 'tool';
+    html += `<div class="verdict"><b>${esc(it.title)}</b><span class="v ${tool ? 'add' : 'ok'}">${LABEL[v]}</span>`;
+    if (how) html += `<div class="how">${esc(how)}</div>`;
+    const picks = it.picks.map(p => byName[p.toLowerCase()]).filter(Boolean).slice(0, tool ? 4 : 3);
+    if (tool) {
+      if (it.escalate) html += `<div class="how"><i>${esc(it.escalate)}</i></div>`;
+      html += '<ul>' + picks.map(p => `<li><a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener noreferrer">${esc(p.name)}</a> <span style="color:var(--muted)">${esc(p.pricing || '')}</span>: ${esc(p.description)}</li>`).join('') + '</ul>';
+      const m = it.mcp.find(id => PICK.mcp_install[id]); if (m) chosen[m] = PICK.mcp_install[m].config;
+    } else if (picks.length && it.escalate) {
+      html += `<div class="how" style="color:var(--muted)">Only if: ${esc(it.escalate)} (${picks.map(p => esc(p.name)).join(', ')})</div>`;
+    }
+    html += '</div>';
+  }
+  if (Object.keys(chosen).length) {
+    const cfg = JSON.stringify({ mcpServers: chosen }, null, 2);
+    html += `<div class="verdict"><b>Suggested .mcp.json</b> <span style="color:var(--muted);font-size:13px">(first choice per step)</span><pre class="cfg"><button type="button" class="chip copy" id="copycfg">Copy</button>${esc(cfg)}</pre></div>`;
+  } else if (steps.length) {
+    html += '<div class="verdict"><b>✅ Your agent can do all of this without new tools.</b></div>';
+  }
+  $('#pick-out').innerHTML = html;
+  const c = $('#copycfg'); if (c) c.onclick = () => { navigator.clipboard?.writeText(JSON.stringify({ mcpServers: chosen }, null, 2)); c.textContent = 'Copied'; };
+}
+fetch('picker.json').then(r => r.json()).then(p => {
+  PICK = p;
+  $('#agent').innerHTML = Object.entries(p.agents).filter(([k]) => !k.startsWith('_')).map(([k, a]) => `<option value="${k}">${esc(a.name)}</option>`).join('');
+  $('#go').addEventListener('click', runPicker);
+  $('#task').addEventListener('keydown', e => { if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) runPicker(); });
+});
+
+fetch('tools.json').then(r => r.json()).then(d => {
+  DATA = d; GROUPS = d.groups;
+  d.categories.forEach(c => CATS[c.id] = c);
+  d.tools.forEach(t => t._hay = (t.name + ' ' + t.description + ' ' + (t.subcategory || '') + ' ' + (CATS[t.category]?.title || '') + ' ' + (t.tags || []).join(' ')).toLowerCase());
+  $('#total').textContent = d.tools.length.toLocaleString();
+  $('#gen').textContent = d.generated;
+  if (d.repo) $('#repo-link').href = 'https://github.com/' + d.repo;
+  nav(); readHash(); render();
+});
+</script>
+</body>
+</html>

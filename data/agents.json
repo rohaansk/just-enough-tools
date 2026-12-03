@@ -1,0 +1,9 @@
+{
+  "_note": "What each coding agent can already do with no extra tools. Built-ins change between versions: if yours differs, pass --has / --lacks to the picker.",
+  "claude-code": {"name": "Claude Code", "caps": ["text", "code", "files", "shell", "web_search", "web_fetch", "vision", "pdf"]},
+  "codex": {"name": "OpenAI Codex CLI", "caps": ["text", "code", "files", "shell", "web_search", "vision"]},
+  "cursor": {"name": "Cursor agent", "caps": ["text", "code", "files", "shell", "web_search", "vision"]},
+  "gemini-cli": {"name": "Gemini CLI", "caps": ["text", "code", "files", "shell", "web_search", "web_fetch", "vision", "pdf"]},
+  "copilot": {"name": "GitHub Copilot agent", "caps": ["text", "code", "files", "shell", "vision"]},
+  "llm-app": {"name": "An LLM inside your own app (API only)", "caps": ["text", "code", "vision"]}
+}

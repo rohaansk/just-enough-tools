@@ -1,0 +1,8 @@
+---
+description: Use the minimum-tool picker before suggesting MCP servers or plugins
+alwaysApply: false
+---
+Before recommending or installing any MCP server, plugin or API, run
+`python3 scripts/toolpick.py task "<task>" --agent cursor` (or `scan <path>` for a whole project)
+from the awesome-ai-agent-tools repo. Only suggest tools it marks ADD A TOOL. Never edit MCP configs
+without explicit approval, and never read real .env files.
