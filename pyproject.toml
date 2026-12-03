@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "just-enough-tools"
+version = "0.1.0"
+description = "The AI agent tool catalog that tells you what you don't need: a minimum-tool picker for coding agents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-CODE"]
+keywords = ["ai-agents", "mcp", "model-context-protocol", "claude-code", "cursor", "codex", "llm-tools"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://rohaansk.github.io/just-enough-tools/"
+Repository = "https://github.com/rohaansk/just-enough-tools"
+
+[project.scripts]
+toolpick = "toolpick:cli"
+
+# The wheel is one package, built from files that already live in the repo (no committed copies):
+# scripts/toolpick.py becomes toolpick/__init__.py and the picker's rule files become toolpick/data/.
+[tool.hatch.build.targets.wheel]
+bypass-selection = true
+
+[tool.hatch.build.targets.wheel.force-include]
+"scripts/toolpick.py" = "toolpick/__init__.py"
+"data/tools.json" = "toolpick/data/tools.json"
+"data/intents.json" = "toolpick/data/intents.json"
+"data/agents.json" = "toolpick/data/agents.json"
+"data/mcp_install.json" = "toolpick/data/mcp_install.json"
+"data/signals.json" = "toolpick/data/signals.json"
+
+
+[tool.hatch.build.targets.sdist]
+include = ["scripts/toolpick.py", "data/*.json", "tests/", "README.md", "LICENSE", "LICENSE-CODE", "pyproject.toml"]

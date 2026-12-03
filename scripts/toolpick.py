@@ -27,7 +27,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / 'data'
+if __package__:      # installed with pip/pipx: the wheel bundles data/*.json as toolpick/data/
+    from importlib.resources import files
+    DATA = files(__package__) / 'data'
+else:                # run from a git clone: python3 scripts/toolpick.py
+    DATA = ROOT / 'data'
 CAPS = ['text', 'code', 'files', 'shell', 'web_search', 'web_fetch', 'vision', 'pdf']
 VERDICT = {
     'none': 'NO TOOL NEEDED',
@@ -522,6 +526,11 @@ def main(argv=None):
     args = ap.parse_args(argv)
     kb = KB()
     return {'task': run_task, 'scan': run_scan, 'search': run_search}[args.cmd](kb, args)
+
+
+def cli():
+    """Console-script entry point: main() returns the result dict, which sys.exit() would print as an error."""
+    main()
 
 
 if __name__ == '__main__':

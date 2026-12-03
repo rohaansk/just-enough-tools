@@ -21,6 +21,18 @@ Filter by category, pricing and MCP support, or sort by GitHub stars. Prefer the
 
 **Rule: if your coding agent can already do it, you get no tool.** Every extra MCP server costs context, adds a credential to leak, and makes tool selection worse. Describe a task, or point the picker at a project, and it tells you, step by step, what your agent can already do and what is worth adding. Configs come from each server's official README.
 
+### Install
+
+No clone needed. Python 3.9+ and [pipx](https://pipx.pypa.io/) are all it takes, and the picker has no dependencies:
+
+```bash
+pipx run --spec git+https://github.com/rohaansk/just-enough-tools toolpick scan .     # works right away, always uses main
+pipx install just-enough-tools                                                 # after the first PyPI release
+toolpick task "refactor auth and write tests"
+```
+
+Or from a clone, with the same commands:
+
 ```bash
 git clone https://github.com/rohaansk/just-enough-tools && cd just-enough-tools
 python3 scripts/toolpick.py task "scrape 500 pages from a JS-heavy site, load them into Postgres, post a summary to Slack"
