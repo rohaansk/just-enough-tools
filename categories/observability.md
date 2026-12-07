@@ -10,12 +10,12 @@ Trace, test, benchmark and monitor agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Langfuse](https://github.com/langfuse/langfuse) | Open-source tracing, evals and prompt management. | 🟣 OSS + Cloud | 38.1k |
+| [Langfuse](https://github.com/langfuse/langfuse) | Open-source tracing, evals and prompt management. | 🟣 OSS + Cloud | 38.3k |
 | [LangSmith](https://www.langchain.com/langsmith) | Tracing and evaluation from the LangChain team. | 🟡 Free tier | — |
-| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OpenTelemetry-based tracing and evaluation. | 🟣 OSS + Cloud | 12.5k |
+| [Arize Phoenix](https://github.com/Arize-ai/phoenix) | OpenTelemetry-based tracing and evaluation. | 🟣 OSS + Cloud | 12.6k |
 | [Braintrust](https://www.braintrust.dev) | Evals, logging and prompt playground. | 🟡 Free tier | — |
-| [Promptfoo](https://github.com/promptfoo/promptfoo) | Test and red-team prompts, agents and RAG. | 🟣 OSS | 27.9k |
-| [DeepEval](https://github.com/confident-ai/deepeval) | Pytest-style evaluation framework for LLM apps. | 🟣 OSS | 19.9k |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | Test and red-team prompts, agents and RAG. | 🟣 OSS | 28.1k |
+| [DeepEval](https://github.com/confident-ai/deepeval) | Pytest-style evaluation framework for LLM apps. | 🟣 OSS | 20k |
 | [AgentOps](https://github.com/AgentOps-AI/agentops) | Session replays and cost tracking for agents. | 🟣 OSS + Cloud | 6k |
 
 **Jump to:** [Evaluation](#evaluation) (45) · [Benchmarks](#benchmarks) (30) · [Tracing & observability](#tracing--observability) (30) · [Benchmarks & environments](#benchmarks--environments) (6) · [Usage metering & cost tracking](#usage-metering--cost-tracking) (3) · [Prompt playgrounds & versioning](#prompt-playgrounds--versioning) (2) · [MCP server](#mcp-server) (16) · [More tools](#more-tools) (7)
@@ -24,10 +24,10 @@ Trace, test, benchmark and monitor agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [evals](https://github.com/openai/evals) | OpenAI's eval framework and registry. | 🟣 OSS | 19.8k |
-| [ragas](https://github.com/vibrantlabsai/ragas) | Evaluation metrics for RAG pipelines. | 🟣 OSS | 16.5k |
+| [evals](https://github.com/openai/evals) | OpenAI's eval framework and registry. | 🟣 OSS | 19.9k |
+| [ragas](https://github.com/vibrantlabsai/ragas) | Evaluation metrics for RAG pipelines. | 🟣 OSS | 16.6k |
 | [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) | Standard framework for few-shot LLM evaluation. | 🟣 OSS | 14.6k |
-| [Bisheng](https://github.com/dataelement/bisheng) | Open-source LLM application DevOps platform with evaluation. | 🟣 OSS | 12.5k |
+| [Bisheng](https://github.com/dataelement/bisheng) | Open-source LLM application DevOps platform with evaluation. | 🟣 OSS | 12.6k |
 | [greatexpectations](https://github.com/fivetran/great_expectations) | Data validation framework for testing eval datasets and pipeline data quality. | 🟣 OSS | 12k |
 | [promptflow](https://github.com/microsoft/promptflow) | Microsoft's toolkit for building, tracing, and evaluating LLM flows and agents. | 🟣 OSS | 11.3k |
 | [opencompass](https://github.com/open-compass/opencompass) | OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI. | 🟣 OSS | 7.7k |
@@ -37,24 +37,24 @@ Trace, test, benchmark and monitor agents.
 | [agenta](https://github.com/Agenta-AI/agenta) | LLMOps: prompt playground, management, evals and observability. | 🟣 OSS | 5k |
 | [simple-evals](https://github.com/openai/simple-evals) | Simple evaluation framework with benchmarks for language models. | 🟣 OSS | 4.7k |
 | [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) | Evaluation toolkit covering 220+ multimodal models and 80+ benchmarks. | 🟣 OSS | 4.5k |
+| [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | Runs 20 Claude Code testers on 20 phones in parallel, hunting UI and accessibility bugs. | 🟣 OSS | 4k |
 | [evalscope](https://github.com/modelscope/evalscope) | Framework for evaluating and benchmarking the performance of LLMs, VLMs and AIGC models. | 🟣 OSS | 3.8k |
 | [trulens](https://github.com/truera/trulens) | Evaluation and tracking for LLM experiments and AI agents. | 🟣 OSS | 3.7k |
-| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) | LLM evaluation framework from the UK AI Security Institute with 200+ agentic benchmarks. | 🟣 OSS | 3.4k |
+| [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) | LLM evaluation framework from the UK AI Security Institute with 200+ agentic benchmarks. | 🟣 OSS | 3.5k |
 | [llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier) | Framework that gives fine-grained feedback on agent outputs without extra training. | 🟣 OSS | 3.4k |
-| [mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) | Runs 20 Claude Code testers on 20 phones in parallel, hunting UI and accessibility bugs. | 🟣 OSS | 3.2k |
 | [helm](https://github.com/stanford-crfm/helm) | A framework for the holistic evaluation of foundation models and LLMs. | 🟣 OSS | 3k |
 | [vibium](https://github.com/VibiumDev/vibium) | A verification and evaluation layer for testing coding agents. | 🟣 OSS | 3k |
 | [QuantHarness](https://github.com/Y-Research-SBU/QuantHarness) | An evaluation harness for quantitative reasoning and mathematical capabilities of LLMs. | 🟣 OSS | 2.9k |
 | [lighteval](https://github.com/huggingface/lighteval) | Toolkit for evaluating LLMs across multiple backends. | 🟣 OSS | 2.6k |
 | [evaluate](https://github.com/huggingface/evaluate) | Library for evaluating machine learning models and datasets. | 🟣 OSS | 2.5k |
 | [torchmetrics](https://github.com/Lightning-AI/torchmetrics) | Machine learning metrics for distributed, scalable PyTorch applications. | 🟣 OSS | 2.5k |
-| [EvalAI](https://github.com/Cloud-CV/EvalAI) | Open-source platform for hosting AI challenges and benchmarking models. | 🟣 OSS | 2k |
+| [EvalAI](https://github.com/Cloud-CV/EvalAI) | Open-source platform for hosting AI challenges and benchmarking models. | 🟣 OSS | 2.1k |
 | [Llm-Eval-Survey](https://github.com/MLGroupJLU/LLM-eval-survey) | A comprehensive survey paper on the evaluation methods for large language models. | 🟣 OSS | 1.6k |
 | [meow-llm-detector](https://github.com/chen-006/meow-llm-detector) | Detects if an AI model is real. | 🟣 OSS | 1.5k |
 | [skill-up](https://github.com/alibaba/skill-up) | Evaluate and evolve agent skills and environments. | 🟣 OSS | 1.5k |
 | [evo](https://github.com/evo-hq/evo) | Turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark, then runs tree search with parallel su. | 🟣 OSS | 1.5k |
-| [frontier-evals](https://github.com/openai/frontier-evals) | Benchmark suite for evaluating AI models. | 🟣 OSS | 1.3k |
-| [Sentry](https://github.com/nuglifeleoji/Sentry) | A study on recovering LLM agent failures at test time. | 🟣 OSS | 1.3k |
+| [Sentry](https://github.com/nuglifeleoji/Sentry) | A study on recovering LLM agent failures at test time. | 🟣 OSS | 1.4k |
+| [frontier-evals](https://github.com/openai/frontier-evals) | Benchmark suite for evaluating AI models. | 🟣 OSS | 1.4k |
 | [prompty](https://github.com/microsoft/prompty) | Prompt asset format for creating, managing, and evaluating prompts. | 🟣 OSS | 1.3k |
 | [intellagent](https://github.com/plurai-ai/intellagent) | Diagnose AI agents through synthetic interactions. | 🟣 OSS | 1.3k |
 | [codex-candy-eval](https://github.com/haowang02/codex-candy-eval) | Codex intelligence testing suite. | 🟣 OSS | 1.3k |
@@ -65,10 +65,10 @@ Trace, test, benchmark and monitor agents.
 | [OpenJudge](https://github.com/agentscope-ai/OpenJudge) | Unified framework for holistic evaluation and quality rewards of AI agents. | 🟣 OSS | 1.1k |
 | [workshop](https://github.com/raindrop-ai/workshop) | Lets coding agents write and run agent evals. | 🟣 OSS | 1.1k |
 | [Tracely-ai](https://github.com/Jwuthri/Tracely-ai) | Trace-native CI/CD for AI agents with automated regression testing. | 🟣 OSS | 1.1k |
-| [judgeval](https://github.com/JudgmentLabs/judgeval) | Continuous improvement stack for AI agent evaluation. | 🟣 OSS | 1.1k |
 | [cybergym](https://github.com/sunblaze-ucb/cybergym) | Cybersecurity evaluation framework for assessing AI agents on real-world vulnerability analysis tasks. | 🟣 OSS | 1.1k |
+| [judgeval](https://github.com/JudgmentLabs/judgeval) | Continuous improvement stack for AI agent evaluation. | 🟣 OSS | 1.1k |
 | [scenario](https://github.com/langwatch/scenario) | Testing framework for simulating and evaluating agentic codebases. | 🟣 OSS | 1k |
-| [agent-qa](https://github.com/vostride/agent-qa) | Open-source self-improving QA agent for software teams. | 🟣 OSS | 830 |
+| [agent-qa](https://github.com/vostride/agent-qa) | Open-source self-improving QA agent for software teams. | 🟣 OSS | 833 |
 
 ## Benchmarks
 
@@ -87,8 +87,8 @@ Trace, test, benchmark and monitor agents.
 | [AssetOpsBench](https://github.com/IBM/AssetOpsBench) | AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for In. | 🟣 OSS | 2.6k |
 | [needle-in-a-haystack](https://github.com/gkamradt/needle-in-a-haystack) | Benchmark measuring LLM retrieval accuracy across context lengths. | 🟣 OSS | 2.4k |
 | [OmniDocBench](https://github.com/opendatalab/OmniDocBench) | Benchmark for evaluating document parsing systems (CVPR 2025). | 🟣 OSS | 2.2k |
-| [livenerf](https://github.com/ninjahawk/livenerf) | Benchmark for tracking model capability after release. | 🟣 OSS | 2k |
-| [skillsbench](https://github.com/benchflow-ai/skillsbench) | Benchmark for evaluating how well skills work and how effective agents are at using them. | 🟣 OSS | 1.9k |
+| [livenerf](https://github.com/ninjahawk/livenerf) | Benchmark for tracking model capability after release. | 🟣 OSS | 2.1k |
+| [skillsbench](https://github.com/benchflow-ai/skillsbench) | Benchmark for evaluating how well skills work and how effective agents are at using them. | 🟣 OSS | 2k |
 | [deep-swe](https://github.com/datacurve-ai/deep-swe) | Benchmark measuring frontier coding agents on original, long-horizon engineering tasks. | 🟣 OSS | 1.9k |
 | [bullshit-benchmark](https://github.com/petergpt/bullshit-benchmark) | Benchmark measuring whether AI models challenge nonsensical prompts instead of confidently answering them. | 🟣 OSS | 1.9k |
 | [VBench](https://github.com/Vchitect/VBench) | Benchmark suite for evaluating video generation models. | 🟣 OSS | 1.9k |
@@ -96,8 +96,8 @@ Trace, test, benchmark and monitor agents.
 | [NVIDIA/RULER](https://github.com/NVIDIA/RULER) | Benchmark that measures the effective context size of long-context language models. | 🟣 OSS | 1.6k |
 | [tau-bench](https://github.com/sierra-research/tau-bench) | Benchmark for tool-augmented AI agents. | 🟣 OSS | 1.5k |
 | [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) | Benchmark for browser-use AI agents. | 🟣 OSS | 1.4k |
-| [pinchbench/skill](https://github.com/pinchbench/skill) | A benchmarking system for evaluating LLM models as OpenClaw coding agents. | 🟣 OSS | 1.4k |
 | [Gym](https://github.com/NVIDIA-NeMo/Gym) | Reinforcement learning environments for evaluating and improving models and agents. | 🟣 OSS | 1.4k |
+| [pinchbench/skill](https://github.com/pinchbench/skill) | A benchmarking system for evaluating LLM models as OpenClaw coding agents. | 🟣 OSS | 1.4k |
 | [LiveBench](https://github.com/LiveBench/LiveBench) | A challenging, contamination-free benchmark for evaluating LLMs. | 🟣 OSS | 1.4k |
 | [ExploitGym](https://github.com/sunblaze-ucb/exploitgym) | Benchmark for evaluating AI agents on real-world exploit development. | 🟣 OSS | 1.3k |
 | [CommerceAgentBench](https://github.com/Accio-org/CommerceAgentBench) | Benchmark for long-horizon agents in e-commerce environments. | 🟣 OSS | 1.3k |
@@ -109,7 +109,7 @@ Trace, test, benchmark and monitor agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [grafana](https://github.com/grafana/grafana) | Dashboards and alerting for metrics, logs and traces. | 🟣 OSS | 78.4k |
+| [grafana](https://github.com/grafana/grafana) | Dashboards and alerting for metrics, logs and traces. | 🟣 OSS | 78.5k |
 | [signoz](https://github.com/SigNoz/signoz) | Open-source APM and observability with OpenTelemetry. | 🟣 OSS | 32.8k |
 | [opik](https://github.com/comet-ml/opik) | Open-source LLM evaluation and observability platform. | 🟣 OSS | 23.6k |
 | [jaeger](https://github.com/jaegertracing/jaeger) | CNCF distributed tracing platform; the standard trace backend for production systems. | 🟣 OSS | 23.5k |
@@ -120,11 +120,11 @@ Trace, test, benchmark and monitor agents.
 | [evidently](https://github.com/evidentlyai/evidently) | Evidently is ​​an open-source ML and LLM observability framework. Evaluate, test, and monitor. | 🟣 OSS | 8.1k |
 | [openllmetry](https://github.com/traceloop/openllmetry) | OpenTelemetry instrumentation for every major LLM library. | 🟣 OSS | 7.6k |
 | [hertzbeat](https://github.com/apache/hertzbeat) | An AI-powered open source real-time observability system. | 🟣 OSS | 7.5k |
-| [mission-control](https://github.com/builderz-labs/mission-control) | Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runti. | 🟣 OSS | 6.5k |
+| [mission-control](https://github.com/builderz-labs/mission-control) | Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runti. | 🟣 OSS | 6.6k |
 | [Helicone](https://github.com/Helicone/helicone) | Open-source LLM observability platform plus AI gateway with caching and cost tracking. | 🟣 OSS | 6.3k |
 | [Latitude](https://github.com/latitude-dev/latitude-llm) | Observability platform for AI agents and LLM apps. | 🟣 OSS | 4.8k |
 | [Logfire](https://github.com/pydantic/logfire) | OpenTelemetry-native observability for AI applications. | 🟣 OSS | 4.6k |
-| [Laminar](https://github.com/lmnr-ai/lmnr) | LLM observability and evaluation platform (Laminar). | 🟣 OSS | 3.5k |
+| [Laminar](https://github.com/lmnr-ai/lmnr) | LLM observability and evaluation platform (Laminar). | 🟣 OSS | 3.6k |
 | [tensorwatch](https://github.com/microsoft/tensorwatch) | Debugging, monitoring and visualization tool for Python machine learning. | 🟣 OSS | 3.5k |
 | [claude-tap](https://github.com/liaohch3/claude-tap) | Captures coding-agent API traffic from Claude Code, Codex CLI and others in a local trace viewer. | 🟣 OSS | 3.4k |
 | [pezzo](https://github.com/pezzolabs/pezzo) | Prompt management and LLM observability toolkit. | 🟣 OSS | 3.3k |
@@ -133,9 +133,9 @@ Trace, test, benchmark and monitor agents.
 | [Future AGI](https://github.com/future-agi/future-agi) | AI evaluation and observability platform. | 🟣 OSS | 2.3k |
 | [agent-flow](https://github.com/patoles/agent-flow) | Real-time visualization of Claude Code agent orchestration — see your agents think, branch, and coordinate as they work. | 🟣 OSS | 1.8k |
 | [nullhub](https://github.com/nullclaw/nullhub) | Management console for the Null ecosystem — install, configure, and monitor AI agents, orchestration workflows, task pipelines, and system h. | 🟣 OSS | 1.6k |
-| [traceroot](https://github.com/traceroot-ai/traceroot) | Observability for self-improving AI agents. | 🟣 OSS | 1.5k |
+| [traceroot](https://github.com/traceroot-ai/traceroot) | Observability for self-improving AI agents. | 🟣 OSS | 1.6k |
 | [superlog](https://github.com/superloglabs/superlog) | Open-source observability platform with AI agents that diagnose and fix software issues. | 🟣 OSS | 1.5k |
-| [openinference](https://github.com/Arize-ai/openinference) | OpenTelemetry instrumentation for AI applications. | 🟣 OSS | 1.3k |
+| [openinference](https://github.com/Arize-ai/openinference) | OpenTelemetry instrumentation for AI applications. | 🟣 OSS | 1.4k |
 | [zoetrope](https://github.com/furkankly/zoetrope) | Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser. | 🟣 OSS | 1.2k |
 | [relay-pulse](https://github.com/prehisle/relay-pulse) | Enterprise LLM relay service availability monitoring with real-time tracking and dashboard. | 🟣 OSS | 1.1k |
 | [agenttrail](https://github.com/sodiumsun/agenttrail) | Local observability tool for monitoring AI coding agents. | 🟣 OSS | 1.1k |
@@ -171,10 +171,10 @@ Trace, test, benchmark and monitor agents.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [netdata#Netdata](https://github.com/netdata/netdata) 🔌 🎖️ | Discovery, exploration, reporting and root cause analysis over Netdata metrics, logs, systems, containers, processes and network connections. | 🟣 OSS | 81.8k |
-| [mcp-victoriametrics](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics) 🔌 🎖️ | Integration with VictoriaMetrics instance APIs and documentation for monitoring, observability and debugging tasks. | 🟣 OSS | 248 |
-| [logfire-mcp](https://github.com/pydantic/logfire-mcp) 🔌 🎖️ | Access OpenTelemetry traces and metrics through Logfire. | 🟣 OSS | 162 |
-| [solidping](https://github.com/fclairamb/solidping) 🔌 🎖️ | Uptime monitoring over MCP. List and create checks, read incidents and results, manage maintenance windows and status pages. Self-hosted single Go binary, 40 check… | 🟣 OSS | 75 |
-| [metoro-mcp-server](https://github.com/metoro-io/metoro-mcp-server) 🔌 🎖️ | Query and interact with Kubernetes environments monitored by Metoro. | 🟣 OSS | 51 |
+| [mcp-victoriametrics](https://github.com/VictoriaMetrics-Community/mcp-victoriametrics) 🔌 🎖️ | Integration with VictoriaMetrics instance APIs and documentation for monitoring, observability and debugging tasks. | 🟣 OSS | 251 |
+| [logfire-mcp](https://github.com/pydantic/logfire-mcp) 🔌 🎖️ | Access OpenTelemetry traces and metrics through Logfire. | 🟣 OSS | 161 |
+| [solidping](https://github.com/fclairamb/solidping) 🔌 🎖️ | Uptime monitoring over MCP. List and create checks, read incidents and results, manage maintenance windows and status pages. Self-hosted single Go binary, 40 check… | 🟣 OSS | 79 |
+| [metoro-mcp-server](https://github.com/metoro-io/metoro-mcp-server) 🔌 🎖️ | Query and interact with Kubernetes environments monitored by Metoro. | 🟣 OSS | 50 |
 | [staygreen](https://github.com/phuryn/staygreen) 🔌 🎖️ | Uptime and incident monitoring for apps built with coding agents: read status, uptime, response times, incident evidence and SSL/domain expiry; scan an app; set up its… | 🟣 OSS | 34 |
 | [Spanlens](https://github.com/spanlens/Spanlens) 🔌 🎖️ | Read-only access to Spanlens LLM observability: request logs, costs, agent traces, anomalies, model savings and per-user analytics. | 🟣 OSS | 13 |
 | [edgedelta-mcp-server](https://github.com/edgedelta/edgedelta-mcp-server) 🔌 🎖️ | Interact with Edge Delta anomalies, query logs, patterns and events, find root causes and optimize pipelines. | 🟣 OSS | 10 |

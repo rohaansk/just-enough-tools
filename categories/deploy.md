@@ -41,19 +41,19 @@ Host, serve, scale and secure agents in production.
 | [LitServe](https://github.com/Lightning-AI/LitServe) | Minimal Python framework for building custom AI inference servers with control over batching and scaling. | 🟣 OSS | 4k |
 | [vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community hardware plugin running vLLM on Huawei Ascend NPUs. | 🟣 OSS | 3.2k |
 | [leptonai](https://github.com/leptonai/leptonai) | A Pythonic framework to simplify AI service building. | 🟣 OSS | 2.8k |
-| [production-stack](https://github.com/vllm-project/production-stack) | Reference system for Kubernetes-native, cluster-wide vLLM deployment. | 🟣 OSS | 2.7k |
+| [production-stack](https://github.com/vllm-project/production-stack) | Reference system for Kubernetes-native, cluster-wide vLLM deployment. | 🟣 OSS | 2.8k |
 | [deepdetect](https://github.com/jolibrain/deepdetect) | Deep learning server and CLI for Torch and TensorRT models. | 🟣 OSS | 2.5k |
 | [sonar](https://github.com/dphnAI/sonar) | Large-scale LLM inference engine, successor of the Aphrodite Engine fork. | 🟣 OSS | 1.9k |
 | [nndeploy](https://github.com/nndeploy/nndeploy) | High-performance framework for deploying AI models such as LLMs and diffusion models. | 🟣 OSS | 1.9k |
 | [rtp-llm](https://github.com/alibaba/rtp-llm) | Alibaba's high-performance LLM inference engine. | 🟣 OSS | 1.4k |
-| [truss](https://github.com/basetenlabs/truss) | The simplest way to package and serve AI/ML models in production. | 🟣 OSS | 1.2k |
+| [truss](https://github.com/basetenlabs/truss) | The simplest way to package and serve AI/ML models in production. | 🟣 OSS | 1.3k |
 
 ## MLOps platforms & pipelines
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Airflow](https://github.com/apache/airflow) | The de-facto platform for orchestrating ML and data pipelines in production. | 🟣 OSS | 47.8k |
-| [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | 🟣 OSS | 44.4k |
+| [Airflow](https://github.com/apache/airflow) | The de-facto platform for orchestrating ML and data pipelines in production. | 🟣 OSS | 47.9k |
+| [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | 🟣 OSS | 44.5k |
 | [Argo-Workflows](https://github.com/argoproj/argo-workflows) | Kubernetes-native workflow engine for orchestrating ML and agent pipelines. | 🟣 OSS | 17.1k |
 | [kubeflow](https://github.com/kubeflow/kubeflow) | Machine Learning Toolkit for Kubernetes. | 🟣 OSS | 16k |
 | [skypilot](https://github.com/skypilot-org/skypilot) | Multi-cloud AI compute orchestration for training and serving. | 🟣 OSS | 10.9k |
@@ -61,7 +61,7 @@ Host, serve, scale and secure agents in production.
 | [reef](https://github.com/Human-Agent-Society/reef) | Serves agent traffic, records feedback, and publishes versioned weight or harness updates. | 🟣 OSS | 7.6k |
 | [rainbond](https://github.com/goodrain/rainbond) | An open-source container platform for deploying and managing applications and AI services. | 🟣 OSS | 6.3k |
 | [gpustack](https://github.com/gpustack/gpustack) | GPU cluster manager for vLLM/SGLang serving and on-demand GPU instances. | 🟣 OSS | 6.2k |
-| [zenml](https://github.com/zenml-io/zenml) | ZenML : One AI Platform from Pipelines to Agents. https://zenml.io. | 🟣 OSS | 5.6k |
+| [zenml](https://github.com/zenml-io/zenml) | ZenML : One AI Platform from Pipelines to Agents. https://zenml.io. | 🟣 OSS | 5.7k |
 | [pipelines](https://github.com/kubeflow/pipelines) | Portable, scalable machine learning workflows on Kubernetes. | 🟣 OSS | 4.3k |
 | [cml](https://github.com/iterative/cml) | CI/CD tool for machine learning projects. | 🟣 OSS | 4.2k |
 | [huggingfacehub](https://github.com/huggingface/huggingface_hub) | Official CLI and Python client for the Hugging Face model Hub. | 🟣 OSS | 4.1k |
@@ -80,15 +80,15 @@ Host, serve, scale and secure agents in production.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [sealos](https://github.com/labring/sealos) | Kubernetes-based cloud platform that deploys projects from GitHub or an AI coding agent. | 🟣 OSS | 18.4k |
-| [floorplan](https://github.com/haydenschmitty/floorplan) | See how your app actually fits together: an interactive, plain-English map of your codebase, drawn by Claude or Codex. | 🟣 OSS | 7.5k |
-| [vapi-network](https://github.com/vAPI-Network/vapi-network) | Buyer-controlled client for x402 API payments in USDC on Base, so agents can pay for APIs. | 🟣 OSS | 6.1k |
+| [floorplan](https://github.com/haydenschmitty/floorplan) | See how your app actually fits together: an interactive, plain-English map of your codebase, drawn by Claude or Codex. | 🟣 OSS | 7.7k |
+| [vapi-network](https://github.com/vAPI-Network/vapi-network) | Buyer-controlled client for x402 API payments in USDC on Base, so agents can pay for APIs. | 🟣 OSS | 6.3k |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 🟣 OSS | 5.3k |
+| [claude-swap](https://github.com/realiti4/claude-swap) | Switch between multiple Claude Code accounts, with automatic rate-limit rotation, usage dashboard, and parallel sessions. | 🟣 OSS | 5.2k |
 | [peon-ping](https://github.com/PeonPing/peon-ping) | Warcraft III Peon voice notifications for Claude Code, Codex, IDEs and any AI agent, so you can stop babysitting your terminal. | 🟣 OSS | 5.1k |
-| [claude-swap](https://github.com/realiti4/claude-swap) | Switch between multiple Claude Code accounts, with automatic rate-limit rotation, usage dashboard, and parallel sessions. | 🟣 OSS | 5.1k |
 | [cli-printing-press](https://github.com/mvanhorn/cli-printing-press) | Finds every API's hidden identity, absorbs competing tools' features, then builds the GOAT CLI, designed for AI agents first. | 🟣 OSS | 5.1k |
-| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 🟣 OSS | 4.9k |
+| [gortex](https://github.com/zzet/gortex) | High-performance code-intelligence engine for AI agents and IDEs, supporting 257 languages across multiple repositories. | 🟣 OSS | 2.9k |
 | [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | A lightweight, cross-platform IDE for the AI era, with on-demand tools and services. | 🟣 OSS | 2.8k |
-| [gortex](https://github.com/zzet/gortex) | High-performance code-intelligence engine for AI agents and IDEs, supporting 257 languages across multiple repositories. | 🟣 OSS | 2.8k |
-| [unigit-ecosystem](https://github.com/adtexterry-lgtm/unigit-ecosystem) | UNIGIT public brand and ecosystem hub: AI should work for everyone. | 🟣 OSS | 1.8k |
+| [unigit-ecosystem](https://github.com/adtexterry-lgtm/unigit-ecosystem) | UNIGIT public brand and ecosystem hub: AI should work for everyone. | 🟣 OSS | 1.7k |
 | [uniterm](https://github.com/ys-ll/uniterm) | All-in-one terminal covering 30+ protocols (SSH, RDP, SFTP, databases, Kubernetes) with a built-in AI assistant. | 🟣 OSS | 1.4k |
 | [pgschema](https://github.com/pgplex/pgschema) | Terraform-style, declarative Postgres schema migration. Agent friendly. | 🟣 OSS | 1.1k |
 
@@ -116,7 +116,7 @@ Host, serve, scale and secure agents in production.
 | [julep](https://github.com/julep-ai/julep) | Durable, composable AI agents with crash-and-resume flows. | 🟣 OSS | 6.6k |
 | [inngest](https://github.com/inngest/inngest) | Event-driven durable functions with first-class AI step support. | 🟣 OSS | 6.1k |
 | [restate](https://github.com/restatedev/restate) | Resilient applications with durable workflows that tolerate any failure. | 🟣 OSS | 4.8k |
-| [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) | Platform to build, run, and manage AI agents at scale with durable execution. | 🟣 OSS | 1.9k |
+| [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) | Platform to build, run, and manage AI agents at scale with durable execution. | 🟣 OSS | 2k |
 | [rivet-dev/agents](https://github.com/rivet-dev/agents) | Runs each agent as a durable process whose memory survives restarts. | 🟣 OSS | 1.7k |
 | [chidori](https://github.com/ThousandBirdsInc/chidori) | Agent framework where every run is durable, replayable and resumable. | 🟣 OSS | 1.4k |
 | [sre](https://github.com/SmythOS/sre) | Cloud-native runtime environment for building, running and managing intelligent agents. | 🟣 OSS | 1.3k |
@@ -126,8 +126,8 @@ Host, serve, scale and secure agents in production.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of. | 🟣 OSS | 29.1k |
-| [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a. | 🟣 OSS | 23.9k |
-| [optuna](https://github.com/optuna/optuna) | Automatic hyperparameter optimization framework for ML. | 🟣 OSS | 15.1k |
+| [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a. | 🟣 OSS | 24k |
+| [optuna](https://github.com/optuna/optuna) | Automatic hyperparameter optimization framework for ML. | 🟣 OSS | 15.2k |
 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | 🟣 OSS | 11.4k |
 | [clearml](https://github.com/clearml/clearml) | ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data. | 🟣 OSS | 7k |
 | [aim](https://github.com/aimhubio/aim) | Self-hostable experiment tracker built for high-volume run comparison. | 🟣 OSS | 6.3k |
@@ -148,7 +148,7 @@ Host, serve, scale and secure agents in production.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [argo-cd](https://github.com/argoproj/argo-cd) | GitOps continuous delivery for Kubernetes; how agents ship to clusters. | 🟣 OSS | 24.7k |
+| [argo-cd](https://github.com/argoproj/argo-cd) | GitOps continuous delivery for Kubernetes; how agents ship to clusters. | 🟣 OSS | 24.8k |
 | [Moltworker](https://github.com/cloudflare/moltworker) | Run OpenClaw/Moltbot agents on Cloudflare Workers. | 🟣 OSS | 9.9k |
 
 ## More tools

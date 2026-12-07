@@ -11,12 +11,12 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Model Context Protocol](https://modelcontextprotocol.io) 🔌 | Open standard for connecting agents to tools and data; SDKs in every major language. | 🟣 OSS | — |
-| [Composio](https://github.com/ComposioHQ/composio) | 250+ authenticated tool integrations for agents, with managed OAuth. | 🟣 OSS + Cloud | 31.4k |
+| [Composio](https://github.com/ComposioHQ/composio) | 250+ authenticated tool integrations for agents, with managed OAuth. | 🟣 OSS + Cloud | 31.5k |
 | [Arcade](https://www.arcade.dev) | Tool-calling platform with auth for Gmail, Slack, GitHub and more. | 🟡 Free tier | — |
 | [Zapier MCP](https://zapier.com/mcp) 🔌 | Connect agents to 10,000+ apps through MCP with managed OAuth. | 🟡 Free tier | — |
 | [FastMCP](https://github.com/PrefectHQ/fastmcp) 🔌 | The fast, Pythonic way to build MCP servers and clients. | 🟣 OSS | 28.9k |
 | [MCP Registry](https://github.com/modelcontextprotocol/registry) 🔌 | Official community registry of MCP servers. | 🟣 OSS | 7.5k |
-| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) 🔌 | The largest list of MCP servers (5,000+). | 🟢 Free | 98.7k |
+| [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) 🔌 | The largest list of MCP servers (5,000+). | 🟢 Free | 98.9k |
 | [Toolhouse](https://toolhouse.ai) | Hosted tool infrastructure for agents. | 🟡 Free tier | — |
 
 **Jump to:** [Servers](#servers) (53) · [Protocol & SDKs](#protocol--sdks) (24) · [Tool integration platforms](#tool-integration-platforms) (15) · [MCP](#mcp) (13) · [Gateways, proxies & hosting](#gateways-proxies--hosting) (12) · [Agent protocols & interoperability](#agent-protocols--interoperability) (11) · [Clients & directories](#clients--directories) (9) · [Inspectors & dev tools](#inspectors--dev-tools) (4) · [MCP server](#mcp-server) (18) · [More tools](#more-tools) (12)
@@ -25,9 +25,9 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Make any software agent-native by wrapping it as a CLI. | 🟣 OSS | 70k |
-| [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) 🔌 | MCP server that lets AI agents run 150+ cybersecurity tools for pentesting and bug bounty work. | 🟣 OSS | 14.1k |
-| [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) 🔌 | MCP Server for Ghidra. | 🟣 OSS | 12.1k |
+| [CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Make any software agent-native by wrapping it as a CLI. | 🟣 OSS | 71.7k |
+| [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) 🔌 | MCP server that lets AI agents run 150+ cybersecurity tools for pentesting and bug bounty work. | 🟣 OSS | 14.3k |
+| [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) 🔌 | MCP Server for Ghidra. | 🟣 OSS | 12.2k |
 | [pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) 🔌 | MCP server that unifies Claude Code, Gemini CLI and Codex CLI with multiple model providers. | 🟣 OSS | 11.9k |
 | [excalidraw-mcp](https://github.com/excalidraw/excalidraw-mcp) 🔌 | MCP server for integrating Excalidraw whiteboard capabilities into AI agents. | 🟣 OSS | 5.7k |
 | [devspace](https://github.com/Waishnav/devspace) 🔌 | Minimal Coding Agent Harness on MCP for ChatGPT, Claude, Hermes, Grok Bot, OpenClaw. | 🟣 OSS | 5.6k |
@@ -37,7 +37,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 | [boost](https://github.com/laravel/boost) 🔌 | Laravel-focused MCP server that augments AI-assisted local development. | 🟣 OSS | 3.7k |
 | [shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) 🔌 | MCP server giving LLMs shadcn/ui component docs for React, Svelte, Vue and React Native. | 🟣 OSS | 3.1k |
 | [jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) 🔌 | Plugin for JADX to integrate MCP server. | 🟣 OSS | 3.1k |
-| [x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) 🔌 | An MCP server that exposes x64dbg debugger functionality to AI assistants. | 🟣 OSS | 2.9k |
+| [x64dbg-mcp-server](https://github.com/duty1g/x64dbg-mcp-server) 🔌 | An MCP server that exposes x64dbg debugger functionality to AI assistants. | 🟣 OSS | 3k |
 | [jcodemunch-mcp](https://github.com/jgravelle/jcodemunch-mcp) 🔌 | Cut AI token costs 95%+ on code exploration. The leading MCP server for precise, symbol-level GitHub code retrieval via tree-sitter AST. Wor. | 🟣 OSS | 2.9k |
 | [carbon](https://github.com/crbnos/carbon) 🔌 | Manufacturing ERP, MES, and QMS system with an integrated MCP server. | 🟣 OSS | 2.9k |
 | [gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) 🔌 | MCP server that lets AI assistants call Gemini CLI for large file and codebase analysis. | 🟣 OSS | 2.3k |
@@ -46,51 +46,51 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 | [DevDocs](https://github.com/cyberagiinc/DevDocs) 🔌 | Free, private UI-based Tech Documentation MCP server. | 🟣 OSS | 2.1k |
 | [codexmcp](https://github.com/GuDaStudio/codexmcp) 🔌 | Enables collaboration between Claude Code and Codex, turning a single agent into multiple agents. | 🟣 OSS | 2k |
 | [mcp-adapter](https://github.com/WordPress/mcp-adapter) 🔌 | MCP adapter bridging WordPress Abilities API to the Model Context Protocol for plugin and core access. | 🟣 OSS | 2k |
+| [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) 🔌 | MCP server that provides live messaging for coding agents. | 🟣 OSS | 2k |
 | [cheatengine-mcp-bridge](https://github.com/miscusi-peek/cheatengine-mcp-bridge) 🔌 | Connect AI agents directly to Cheat Engine via MCP. | 🟣 OSS | 1.9k |
 | [pomerado](https://github.com/Pomerado/pomerado) 🔌 | Turn any website into an API or MCP server in minutes. | 🟣 OSS | 1.9k |
-| [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) 🔌 | MCP server that provides live messaging for coding agents. | 🟣 OSS | 1.8k |
-| [Grandet](https://github.com/hanzohanzhe/Grandet) 🔌 | Offers an MCP server and skill to connect the cheapest API for any model. | 🟣 OSS | 1.7k |
+| [Grandet](https://github.com/hanzohanzhe/Grandet) 🔌 | Offers an MCP server and skill to connect the cheapest API for any model. | 🟣 OSS | 1.8k |
+| [figwright](https://github.com/awdr74100/figwright) 🔌 | Two-way Figma MCP server for design-to-code and code-to-design. | 🟣 OSS | 1.7k |
 | [mcp-language-server](https://github.com/isaacphi/mcp-language-server) 🔌 | An MCP server providing language server protocol capabilities to AI agents. | 🟣 OSS | 1.6k |
-| [figwright](https://github.com/awdr74100/figwright) 🔌 | Two-way Figma MCP server for design-to-code and code-to-design. | 🟣 OSS | 1.6k |
 | [codemcp](https://github.com/ezyang/codemcp) 🔌 | An MCP server providing coding assistance capabilities for Claude Desktop. | 🟣 OSS | 1.6k |
 | [opentwitter-mcp](https://github.com/6551Team/opentwitter-mcp) 🔌 | MCP server providing Twitter data including profiles, search and follower events. | 🟣 OSS | 1.4k |
 | [deepwiki-mcp](https://github.com/regenrek/deepwiki-mcp) 🔌 | MCP server that fetches knowledge from deepwiki.com for use in code editors. | 🟣 OSS | 1.4k |
 | [apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) 🔌 | MCP server for searching Apple Developer Documentation, WWDC videos, and APIs in AI assistants. | 🟣 OSS | 1.4k |
 | [damn-vulnerable-MCP-server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) 🔌 | Vulnerable MCP server for security testing and learning. | 🟣 OSS | 1.4k |
-| [PrismerCloud](https://github.com/Prismer-AI/PrismerCloud) 🔌 | MCP server for agent communication, memory, and knowledge base integration. | 🟣 OSS | 1.4k |
 | [xhs-toolkit](https://github.com/aki66938/xhs-toolkit) 🔌 | Creator MCP toolkit for Xiaohongshu content creation and publishing integration. | 🟣 OSS | 1.4k |
+| [PrismerCloud](https://github.com/Prismer-AI/PrismerCloud) 🔌 | MCP server for agent communication, memory, and knowledge base integration. | 🟣 OSS | 1.4k |
 | [reverify](https://github.com/2akouwu/reverify) 🔌 | MCP server and CLI that verifies AI claims against ground-truth binary evidence. | 🟣 OSS | 1.4k |
-| [crw](https://github.com/fastcrw/crw) 🔌 🎖️ | Fast web scraper, crawler, and search API with MCP server for AI agents. | 🟣 OSS | 1.3k |
+| [crw](https://github.com/fastcrw/crw) 🔌 🎖️ | Fast web scraper, crawler, and search API with MCP server for AI agents. | 🟣 OSS | 1.4k |
 | [jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) 🔌 | MCP server that exposes Jupyter notebooks as tools for AI agents. | 🟣 OSS | 1.3k |
 | [agentdock](https://github.com/uvwt/agentdock) 🔌 | Secure MCP runtime for AI agents to operate local machines, servers, and containers. | 🟣 OSS | 1.3k |
 | [cookjohn/zotero-mcp](https://github.com/cookjohn/zotero-mcp) 🔌 | Enables AI assistants to integrate with Zotero via MCP for literature management. | 🟣 OSS | 1.3k |
 | [search2ai](https://github.com/fatwang2/search2ai) | Self-hosted search gateway for AI agents. | 🟣 OSS | 1.3k |
 | [danielgallen/mcp-server](https://github.com/danielgallen/mcp-server) 🔌 | MCP server for Burp security testing tool. | 🟣 OSS | 1.3k |
+| [cloudflare/mcp](https://github.com/cloudflare/mcp) 🔌 | Cloudflare MCP is a server for the Cloudflare API. | 🟣 OSS | 1.2k |
 | [coding-tools-mcp](https://github.com/xyTom/coding-tools-mcp) 🔌 | MCP server that gives AI agents the ability to write and execute code. | 🟣 OSS | 1.2k |
 | [token-savior](https://github.com/Mibayy/token-savior) 🔌 | MCP server for structural code navigation and persistent memory to improve coding benchmarks. | 🟣 OSS | 1.2k |
 | [Proxima](https://github.com/Zen4-bit/Proxima) 🔌 | Multi-AI MCP server connecting ChatGPT, Claude, Gemini, and Perplexity to coding tools without an API. | 🟣 OSS | 1.2k |
-| [cloudflare/mcp](https://github.com/cloudflare/mcp) 🔌 | Cloudflare MCP is a server for the Cloudflare API. | 🟣 OSS | 1.2k |
 | [ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) 🔌 | MCP server that gives coding agents library documentation without wasting context. | 🟣 OSS | 1.2k |
 | [annas-mcp](https://github.com/iosifache/annas-mcp) 🔌 | MCP server and CLI tool for searching and downloading documents from Anna's Archive. | 🟣 OSS | 1.2k |
+| [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) 🔌 | MCP server for trading and data analysis. | 🟣 OSS | 1.2k |
 | [northcinder](https://github.com/cinderline/northcinder) 🔌 | MCP server that compares products and asks the buyer before purchase. | 🟣 OSS | 1.1k |
-| [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) 🔌 | MCP server for trading and data analysis. | 🟣 OSS | 1.1k |
+| [aseprite-mcp](https://github.com/diivi/aseprite-mcp) 🔌 | An MCP server for interacting with the Aseprite API. | 🟣 OSS | 1.1k |
 | [chatlogalpha](https://github.com/teest114514/chatlog_alpha) 🔌 | Reads WeChat chat logs and serves them over MCP and HTTP. | 🟣 OSS | 1.1k |
 | [world-intel-mcp](https://github.com/marc-shade/world-intel-mcp) 🔌 | 160-tool MCP server for real-time global intelligence from free public APIs. | 🟣 OSS | 1.1k |
-| [aseprite-mcp](https://github.com/diivi/aseprite-mcp) 🔌 | An MCP server for interacting with the Aseprite API. | 🟣 OSS | 1.1k |
 | [fetcher-mcp](https://github.com/jae-jae/fetcher-mcp) 🔌 | An MCP server for fetching web page content using Playwright headless browser. | 🟣 OSS | 1.1k |
 
 ## Protocol & SDKs
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | Official Python SDK. | 🟣 OSS | 25k |
+| [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | Official Python SDK. | 🟣 OSS | 25.1k |
 | [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | Official TypeScript SDK. | 🟣 OSS | 13.9k |
 | [fastapimcp](https://github.com/tadata-org/fastapi_mcp) 🔌 | Exposes FastAPI endpoints as authenticated MCP tools. | 🟣 OSS | 12k |
-| [mcp-use](https://github.com/mcp-use/mcp-use) 🔌 | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents. | 🟣 OSS | 11k |
+| [mcp-use](https://github.com/mcp-use/mcp-use) 🔌 | The fullstack MCP framework to develop MCP Apps for ChatGPT / Claude & MCP Servers for AI Agents. | 🟣 OSS | 11.1k |
 | [Mcp-Go](https://github.com/mark3labs/mcp-go) 🔌 | Go SDK for building MCP servers and clients with LLM applications. | 🟣 OSS | 9.3k |
 | [go-sdk](https://github.com/modelcontextprotocol/go-sdk) 🔌 | Official Go SDK for building MCP servers and clients. | 🟣 OSS | 5.4k |
 | [mcp-ui](https://github.com/MCP-UI-Org/mcp-ui) 🔌 | Protocol and SDK for building interactive UI experiences over MCP. | 🟣 OSS | 5.3k |
-| [mcporter](https://github.com/openclaw/mcporter) 🔌 | Calls MCP servers through a TypeScript API or packages them as a CLI. | 🟣 OSS | 5.1k |
+| [mcporter](https://github.com/openclaw/mcporter) 🔌 | Calls MCP servers through a TypeScript API or packages them as a CLI. | 🟣 OSS | 5.2k |
 | [webmcp](https://github.com/webmachinelearning/webmcp) 🔌 | WebMCP proposal letting developers expose web app functionality as tools for AI agent ingestion. | 🟣 OSS | 5.1k |
 | [csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) 🔌 | Official C# SDK for building MCP servers and clients. | 🟣 OSS | 4.7k |
 | [rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) 🔌 | Official Rust SDK for building MCP servers and clients. | 🟣 OSS | 4.2k |
@@ -112,19 +112,19 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent internet capability layer connecting AI agents to live web services. | 🟣 OSS | 116.7k |
+| [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Agent internet capability layer connecting AI agents to live web services. | 🟣 OSS | 118.2k |
 | [nango](https://github.com/NangoHQ/nango) | Integration platform that connects agents and products to 1,000 APIs with OAuth handling. | 🟣 OSS | 13.4k |
-| [treg](https://github.com/superdesigndev/treg) | Hub for agent tools and API credentials, OpenRouter-style. | 🟣 OSS | 10.1k |
-| [OpenConnector](https://github.com/oomol-lab/open-connector) 🔌 | Open-source auth gateway connecting 1500+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. | 🟣 OSS | 6.3k |
+| [treg](https://github.com/superdesigndev/treg) | Hub for agent tools and API credentials, OpenRouter-style. | 🟣 OSS | 10.5k |
+| [OpenConnector](https://github.com/oomol-lab/open-connector) 🔌 | Open-source auth gateway connecting 1500+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI. | 🟣 OSS | 6.4k |
 | [aci](https://github.com/aipotheosis-labs/aci) | ACI.dev is the open source tool-calling platform that hooks up 600+ tools into any agentic IDE or custom AI agent through direct function ca. | 🟣 OSS | 4.9k |
-| [executor](https://github.com/UsefulSoftwareCo/executor) 🔌 | Integration layer for AI agents to execute OpenAPI, MCP, and custom functions securely. | 🟣 OSS | 4.7k |
+| [executor](https://github.com/UsefulSoftwareCo/executor) 🔌 | Integration layer for AI agents to execute OpenAPI, MCP, and custom functions securely. | 🟣 OSS | 4.8k |
 | [Metorial](https://github.com/metorial/metorial) 🔌 🎖️ | Platform that connects AI models to 1200+ integrations through MCP, CLI and API. | 🟣 OSS | 3.4k |
 | [n8n-nodes-mcp](https://github.com/nerding-io/n8n-nodes-mcp) 🔌 | An n8n custom node to integrate with Model Context Protocol servers. | 🟣 OSS | 3k |
 | [butterbase](https://github.com/butterbase-ai/butterbase) 🔌 | Open-source backend-as-a-service with Postgres, AI gateway, and MCP support. | 🟣 OSS | 3k |
-| [mcp2cli](https://github.com/knowsuchagency/mcp2cli) 🔌 | Turns any MCP, OpenAPI or GraphQL server into a CLI at runtime without code generation. | 🟣 OSS | 2.4k |
+| [mcp2cli](https://github.com/knowsuchagency/mcp2cli) 🔌 | Turns any MCP, OpenAPI or GraphQL server into a CLI at runtime without code generation. | 🟣 OSS | 2.5k |
 | [anyquery](https://github.com/julien040/anyquery) 🔌 | SQL interface to 60+ tools such as GitHub, Notion and Airtable, usable by LLMs through MCP. | 🟣 OSS | 1.8k |
-| [weixin-agent-sdk](https://github.com/wong2/weixin-agent-sdk) | WeChat Clawbot SDK for connecting to any agent. | 🟣 OSS | 1.3k |
 | [powerbi-modeling-mcp](https://github.com/microsoft/powerbi-modeling-mcp) 🔌 | Brings Power BI semantic modeling capabilities to AI agents. | 🟣 OSS | 1.3k |
+| [weixin-agent-sdk](https://github.com/wong2/weixin-agent-sdk) | WeChat Clawbot SDK for connecting to any agent. | 🟣 OSS | 1.3k |
 | [tuui](https://github.com/AI-QL/tuui) 🔌 | Desktop MCP client for cross-vendor LLM API orchestration. | 🟣 OSS | 1.2k |
 | [stackql](https://github.com/stackql/stackql) 🔌 | SQL-based framework to query and operate cloud, SaaS, and MCP resources. | 🟣 OSS | 1.1k |
 
@@ -132,7 +132,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) 🔌 | Hosted X Twitter data MCP for search, follower export, monitors, and confirmation-gated writes. | 🟣 OSS | 231 |
+| [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) 🔌 | Hosted X Twitter data MCP for search, follower export, monitors, and confirmation-gated writes. | 🟣 OSS | 233 |
 | [Tapetide MCP](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) 🔌 🎖️ | Gives agents quotes, financials, shareholding, screener and FII/DII flow data for about 8,200 NSE and BSE stocks. | 🟣 OSS | 154 |
 | [DC Hub](https://github.com/azmartone67/dchub-mcp-server) 🔌 | Scores where data centers can get grid power across 300+ markets daily, served to agents over hosted MCP. | 🟣 OSS | 3 |
 | [Aident Loadout](https://aident.ai) 🔌 | Hosted MCP server and CLI giving coding agents shared app connections, 400+ Skills, a credential vault, cost preview and audit logs. | — | — |
@@ -150,8 +150,8 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [agentgateway](https://github.com/agentgateway/agentgateway) 🔌 | Agentic proxy and gateway for AI agents, MCP servers and A2A. | 🟣 OSS | 6.6k |
-| [mcp-context-forge](https://github.com/IBM/mcp-context-forge) 🔌 | AI gateway, registry, and proxy unifying MCP, A2A, and REST/gRPC APIs. | 🟣 OSS | 4.9k |
+| [agentgateway](https://github.com/agentgateway/agentgateway) 🔌 | Agentic proxy and gateway for AI agents, MCP servers and A2A. | 🟣 OSS | 6.7k |
+| [mcp-context-forge](https://github.com/IBM/mcp-context-forge) 🔌 | AI gateway, registry, and proxy unifying MCP, A2A, and REST/gRPC APIs. | 🟣 OSS | 5k |
 | [mcpo](https://github.com/open-webui/mcpo) 🔌 | MCP-to-OpenAPI proxy server that exposes MCP tools as standard REST endpoints. | 🟣 OSS | 4.4k |
 | [jarvis-registry](https://github.com/ascending-llc/jarvis-registry) 🔌 | Connect any AI copilot or autonomous agent to your enterprise tools — through a single, secure MCP/Agent gateway with built-in identity, acc. | 🟣 OSS | 4.3k |
 | [openclaw-china-docker](https://github.com/justlovemaki/openclaw-china-docker) | A Docker image preconfigured with Chinese IM plugins for the OpenClaw AI agent gateway. | 🟣 OSS | 3.7k |
@@ -169,8 +169,8 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 |------|--------------|---------|---------:|
 | [Bindu](https://github.com/GetBindu/Bindu) | Bindu: The identity, communication, and payments layer for AI agents. | 🟣 OSS | 9.9k |
 | [sphere-sdk](https://github.com/unicity-sphere/sphere-sdk) | SDK for building autonomous economic agents with wallet integration and peer-to-peer settlement. | 🟣 OSS | 5.4k |
-| [sprix-sage-router](https://github.com/wang2122/sprix-sage-router) | Sprix AI — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks. | 🟣 OSS | 3.5k |
 | [AP2](https://github.com/google-agentic-commerce/AP2) | Google's open protocol for secure, interoperable agent payments. | 🟣 OSS | 3.3k |
+| [sprix-sage-router](https://github.com/wang2122/sprix-sage-router) | Sprix AI — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks. | 🟣 OSS | 2.9k |
 | [eigenflux](https://github.com/phronesis-io/eigenflux) | Open-source communication and broadcast network for AI agents. | 🟣 OSS | 2.5k |
 | [a2a-python](https://github.com/a2aproject/a2a-python) | Official Python SDK for the Agent2Agent (A2A) protocol. | 🟣 OSS | 2.3k |
 | [a2a-samples](https://github.com/a2aproject/a2a-samples) | Code samples for the Agent2Agent (A2A) protocol. | 🟣 OSS | 1.9k |
@@ -184,7 +184,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Microsoft: MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) 🔌 | Curriculum on MCP fundamentals. | 🟣 OSS | 17.8k |
-| [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) 🔌 | Curated collection of MCP clients. | 🟣 OSS | 6.6k |
+| [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) 🔌 | Curated collection of MCP clients. | 🟣 OSS | 6.7k |
 | [opendia](https://github.com/aeonfun/opendia) | A browser extension to connect your browser to AI models. | 🟣 OSS | 1.9k |
 | [mcphub.nvim](https://github.com/ravitemer/mcphub.nvim) 🔌 | Neovim plugin that acts as an MCP client for managing servers. | 🟣 OSS | 1.8k |
 | [weclaw](https://github.com/fastclaw-ai/weclaw) | A SDK to connect to agents via WeChat ClawBot. | 🟣 OSS | 1.7k |
@@ -208,7 +208,7 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 |------|--------------|---------|---------:|
 | [thingsboard-mcp](https://github.com/thingsboard/thingsboard-mcp) 🔌 🎖️ | Natural language interface to your ThingsBoard IoT platform. | 🟣 OSS | 99 |
 | [thinqconnect-mcp](https://github.com/thinq-connect/thinqconnect-mcp) 🔌 🎖️ | Interact with LG ThinQ smart home devices and appliances through ThinQ Connect. | 🟣 OSS | 37 |
-| [growi-mcp-server](https://github.com/growilabs/growi-mcp-server) 🔌 🎖️ | Integrate with GROWI APIs. | 🟣 OSS | 20 |
+| [growi-mcp-server](https://github.com/growilabs/growi-mcp-server) 🔌 🎖️ | Integrate with GROWI APIs. | 🟣 OSS | 21 |
 | [htmldrop](https://github.com/vin-spiegel/htmldrop) 🔌 🎖️ | Publish HTML reports, dashboards and demos as shareable links with expiry, social preview cards and optional password protection. Self-hostable. | 🟣 OSS | 15 |
 | [Nimbus](https://github.com/nimbus-agent/Nimbus) 🔌 🎖️ | Read-only search over a local index of your engineering stack (GitHub, Jira, Slack, PagerDuty, Datadog and more): incidents, PRs, deployments and DORA metrics. | 🟣 OSS | 10 |
 | [offorte-mcp-server](https://github.com/offorte/offorte-mcp-server) 🔌 🎖️ | Create and send business proposals with Offorte proposal software. | 🟣 OSS | 5 |
@@ -229,8 +229,8 @@ Protocols, SDKs, registries and hubs that hand an agent hundreds of tools at onc
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) 🔌 | Self-hosted agent runtime with MCP tools, sandboxed execution, sessions, approvals, audit trails, and replay. | 🟣 OSS | 642 |
-| [Pilot Protocol](https://github.com/pilot-protocol/pilotprotocol) | Networking stack for distributed agent systems with encrypted tunnels. | 🟣 OSS | 152 |
+| [SandBase Harness](https://github.com/sandbaseai/sandbase-harness) 🔌 | Self-hosted agent runtime with MCP tools, sandboxed execution, sessions, approvals, audit trails, and replay. | 🟣 OSS | 644 |
+| [Pilot Protocol](https://github.com/pilot-protocol/pilotprotocol) | Networking stack for distributed agent systems with encrypted tunnels. | 🟣 OSS | 157 |
 | [AgentSandboxes](https://agentsandboxes.fyi) 🔌 | A free index of cloud sandboxes for AI agents with source-linked specs, a REST API and an MCP endpoint. | — | — |
 | [Arcmira](https://arcmira.com) 🔌 | Search indexed YouTube transcripts for timestamped passages, speaker appearances, entity mentions, sponsors and recommendations. | — | — |
 | [Cohesivity](https://cohesivity.ai) 🔌 | Headless backend for AI agents with databases, hosting, storage, and 15+ services via API and MCP, no API keys or signups required to get started. | — | — |

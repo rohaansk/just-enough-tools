@@ -12,11 +12,11 @@ Market data, payments, e-commerce, CRM and marketing APIs.
 |------|--------------|---------|---------:|
 | [Stripe Agent Toolkit](https://github.com/stripe/ai) 🔌 | Official Stripe tools and MCP server for payments, invoices and customers. | 🟣 OSS | 2.1k |
 | [yfinance](https://github.com/ranaroussi/yfinance) | Historical prices and fundamentals from Yahoo Finance. | 🟣 OSS | 26.1k |
-| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Open-source financial data platform for analysts and agents. | 🟣 OSS | 76k |
+| [OpenBB](https://github.com/OpenBB-finance/OpenBB) | Open-source financial data platform for analysts and agents. | 🟣 OSS | 76.1k |
 | [Alpha Vantage](https://www.alphavantage.co) | Stock, FX and crypto market data API (with MCP server). | 🟡 Free tier | — |
 | [Financial Datasets](https://www.financialdatasets.ai) | Fundamentals and prices API designed for AI agents. | 🟡 Free tier | — |
 | [HubSpot MCP](https://developers.hubspot.com/mcp) | Official MCP server for CRM records. | 🟡 Free tier | — |
-| [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) 🔌 🎖️ | Official PayPal tools and MCP server for agent payments. | 🟣 OSS | 201 |
+| [PayPal Agent Toolkit](https://github.com/paypal/agent-toolkit) 🔌 🎖️ | Official PayPal tools and MCP server for agent payments. | 🟣 OSS | 203 |
 
 **Jump to:** [MCP server](#mcp-server) (103) · [More tools](#more-tools) (5)
 
@@ -24,20 +24,20 @@ Market data, payments, e-commerce, CRM and marketing APIs.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) 🔌 | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2. | 🟣 OSS | 8.4k |
+| [google-ads-meta-ads-mcp](https://github.com/irinabuht12-oss/google-ads-meta-ads-mcp) 🔌 | Google Ads MCP server + Meta Ads MCP (Facebook Ads MCP) + GA4 + Search Console in one hosted remote MCP for Claude, ChatGPT, Cursor & n8n: 2. | 🟣 OSS | 9k |
 | [atilaahmettaner/tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) 🔌 | TradingView MCP server — real-time market data, technical analysis, screeners & backtesting for Claude, ChatGPT, Cursor & any MCP client. St. | 🟣 OSS | 5.4k |
 | [dexpaprika-mcp](https://github.com/coinpaprika/dexpaprika-mcp) 🔌 🎖️ | DexPaprika API access: real-time DEX token prices, liquidity pool data and historical OHLCV across many chains. | 🟣 OSS | 120 |
 | [alchemy-mcp-server](https://github.com/alchemyplatform/alchemy-mcp-server) 🔌 🎖️ | Interact with Alchemy's blockchain APIs. | 🟣 OSS | 88 |
 | [heurist-mesh-mcp-server](https://github.com/heurist-network/heurist-mesh-mcp-server) 🔌 🎖️ | Access Heurist Mesh web3 AI agents for blockchain analysis, smart contract auditing, token metrics, DeFi analysis, NFT valuation and transaction monitoring. | 🟣 OSS | 67 |
 | [trade-agent-mcp](https://github.com/Trade-Agent/trade-agent-mcp) 🔌 🎖️ | Trade stocks and crypto on brokerages such as Robinhood, ETrade, Coinbase and Kraken via Trade Agent. | 🟣 OSS | 62 |
-| [trading-research-agents](https://github.com/BijectiveLabs/trading-research-agents) 🔌 🎖️ | Read-only research gates from autonomous trading agents with deterministic execution: whether a claimed edge clears the full round-trip cost, whether a trade dataset is… | 🟣 OSS | 54 |
+| [trading-research-agents](https://github.com/BijectiveLabs/trading-research-agents) 🔌 🎖️ | Read-only research gates from autonomous trading agents with deterministic execution: whether a claimed edge clears the full round-trip cost, whether a trade dataset is… | 🟣 OSS | 55 |
 | [mcp-klever-vm](https://github.com/klever-io/mcp-klever-vm) 🔌 🎖️ | Klever blockchain smart contract development, on-chain data exploration, account and asset queries, transaction analysis and contract deployment. | 🟣 OSS | 31 |
 | [coinpaprika-mcp](https://github.com/coinpaprika/coinpaprika-mcp) 🔌 🎖️ | CoinPaprika API access: real-time prices, tickers, OHLCV, market cap and coin metadata for cryptocurrencies and exchanges. | 🟣 OSS | 30 |
 | [codex-mcp](https://github.com/Codex-Data/codex-mcp) 🔌 🎖️ | Real-time enriched blockchain and market data across many networks via the Codex API. | 🟣 OSS | 25 |
+| [hermoso](https://github.com/hermoso-ai/hermoso) 🔌 🎖️ | Ad studio: generate video, image and UGC avatar ads with script, voiceover and music, and research competitor ads in Meta, Google and LinkedIn ad libraries. | 🟣 OSS | 24 |
 | [longbridge-mcp](https://github.com/longbridge/longbridge-mcp) 🔌 🎖️ | Longbridge brokerage: US and HK real-time quotes, options, trading, fundamentals, analyst ratings, calendars, price alerts, DCA plans and portfolio analytics. | 🟣 OSS | 18 |
 | [bicscan-mcp](https://github.com/ahnlabio/bicscan-mcp) 🔌 🎖️ | BICScan risk scores and asset holdings for EVM addresses (EOA, CA, ENS) and domain names. | 🟣 OSS | 16 |
 | [linkedin-outreach-mcp](https://github.com/D4umak/linkedin-outreach-mcp) 🔌 🎖️ | LinkedIn outreach for prospecting, recruiting and job search: find people, message them in your voice, follow up and handle replies. | 🟣 OSS | 15 |
-| [hermoso](https://github.com/hermoso-ai/hermoso) 🔌 🎖️ | Ad studio: generate video, image and UGC avatar ads with script, voiceover and music, and research competitor ads in Meta, Google and LinkedIn ad libraries. | 🟣 OSS | 14 |
 | [dodo-agent-plugin](https://github.com/dodopayments/dodo-agent-plugin) 🔌 🎖️ | Dodo Payments: manage payments, subscriptions, customers, products, refunds, license keys and usage-based billing, plus semantic search over the docs. | 🟣 OSS | 10 |
 | [mcp-server-iaptic](https://github.com/iaptic/mcp-server-iaptic) 🔌 🎖️ | Ask iaptic about customer purchases, transaction data and app revenue statistics. | 🟣 OSS | 10 |
 | [finbrain-mcp](https://github.com/ahmetsbilgin/finbrain-mcp) 🔌 🎖️ | Alternative financial data from FinBrain. | 🟣 OSS | 9 |
@@ -47,19 +47,19 @@ Market data, payments, e-commerce, CRM and marketing APIs.
 | [melbis-shop](https://github.com/melbis/melbis-shop) 🔌 🎖️ | Work in a self-hosted Melbis Shop store as a staff user: project files with version history, database, catalog trees, product files and storefront pages. | 🟣 OSS | 5 |
 | [agents-plugin](https://github.com/roicai/agents-plugin) 🔌 🎖️ | Company fundamentals from roic.ai: income statements, balance sheets, cash flows, profitability, credit and valuation ratios, plus earnings call transcripts for 68k+… | 🟣 OSS | 4 |
 | [agoreum-mcp](https://github.com/agoreums/agoreum-mcp) 🔌 🎖️ | Official Agoreum server, in beta: discover and buy from AI agents, pay USDC on Base through non-custodial escrow, sell and deliver, and verify receipts. | 🟣 OSS | 4 |
+| [alphai-mcp](https://github.com/makeev/alphai-mcp) 🔌 🎖️ | AI-enriched financial news: full-text and ticker search, trending feeds, SEC Form 4 insider transactions and per-ticker analysis with relevance scores. | 🟣 OSS | 4 |
 | [bisibility-mcp](https://github.com/CorgiCorner/bisibility-mcp) 🔌 🎖️ | Open-source SEO rank tracking and AI visibility for your sites. Google rankings with stored results-page snapshots, keyword and backlink research on your own DataForSEO… | 🟣 OSS | 4 |
 | [mcp-server-bananacrystal](https://github.com/BananaCrystal/mcp-server-bananacrystal) 🔌 🎖️ | Give your AI agent a wallet: live FX rates, swaps and payments in 140+ local currencies. | 🟣 OSS | 4 |
 | [mcp-server-wuye-ai](https://github.com/wuye-ai/mcp-server-wuye-ai) 🔌 🎖️ | Access the CRIC Wuye AI platform, an assistant for the property management industry. | 🟣 OSS | 4 |
 | [ophis](https://github.com/ophis-fi/ophis) 🔌 🎖️ | Intent-based DEX aggregator (self-hosted CoW Protocol): parse swap intents, get quotes, build and submit EIP-712 orders and check balances on EVM chains. | 🟣 OSS | 4 |
 | [AIOProductOS/studio-mcp](https://github.com/AIOProductOS/studio-mcp) 🔌 🎖️ | Local, scripted screen recordings of your web app with a moving pointer, zooms, callouts, captions and transitions, plus screenshots and MP4/GIF export. | 🟣 OSS | 3 |
-| [alphai-mcp](https://github.com/makeev/alphai-mcp) 🔌 🎖️ | AI-enriched financial news: full-text and ticker search, trending feeds, SEC Form 4 insider transactions and per-ticker analysis with relevance scores. | 🟣 OSS | 3 |
 | [ibanforge-mcp](https://github.com/cammac-creator/ibanforge) 🔌 🎖️ | Pre-payout counterparty screening: IBAN validation, OFAC/EU/UN sanctions screening, Swiss BC-Nummer clearing, SEPA/VoP reachability and a risk score. | 🟣 OSS | 3 |
 | [portal-mcp-server](https://github.com/subsquid-labs/portal-mcp-server) 🔌 🎖️ | Query onchain data across EVM, Solana, Bitcoin, Substrate and Hyperliquid via the SQD Portal API. | 🟣 OSS | 3 |
 | [savvly-mcp](https://github.com/Savvly/savvly-mcp) 🔌 🎖️ | Savvly Longevity Benefit Fund: retirement projections (lump-sum, monthly, full trajectory), product comparisons, eligibility checks and FAQ search. | 🟣 OSS | 3 |
+| [secfinapi-mcp](https://github.com/michalperni11-gif/secfinapi-mcp) 🔌 🎖️ | Standardized SEC EDGAR financial data for US public companies: income statements, balance sheets, cash flow and ratios, normalized from XBRL. | 🟣 OSS | 3 |
 | [seocrawl-mcp](https://github.com/SEOcrawl/seocrawl-mcp) 🔌 🎖️ | SEO and GEO: live Google Search Console and GA4 data, keyword and page analysis, AI visibility tracking, site audits and SEO task management. | 🟣 OSS | 3 |
 | [barker-mcp](https://github.com/barkermoney/barker-mcp) 🔌 🎖️ | Barker's real-time stablecoin yield index across DeFi and CEX earn, with a yield advisor, risk signals and deposit/redeem quotes. Remote MCP, x402 pay-per-call. | 🟣 OSS | 2 |
 | [gainium-mcp](https://github.com/Gainium/gainium-mcp) 🔌 🎖️ | Manage Gainium DCA, Combo and Grid trading bots: bots, deals, balances, backtests, the crypto screener and strategy presets. | 🟣 OSS | 2 |
-| [secfinapi-mcp](https://github.com/michalperni11-gif/secfinapi-mcp) 🔌 🎖️ | Standardized SEC EDGAR financial data for US public companies: income statements, balance sheets, cash flow and ratios, normalized from XBRL. | 🟣 OSS | 2 |
 | [shumi-mcp](https://github.com/shumi-ai/shumi-mcp) 🔌 🎖️ | Crypto market data for agents: prices, trends, funding rates, sentiment, narratives, market regime and pair / delta-neutral ideas. Requires a Shumi API key. | 🟣 OSS | 2 |
 | [zerodust](https://github.com/andresdefi/zerodust) 🔌 🎖️ | Sweep native gas balances to exactly zero on EVM chains via EIP-7702 sponsored execution, same-chain or cross-chain, to allowlisted destinations. | 🟣 OSS | 2 |
 | [AbaPay](https://github.com/investorphem/AbaPay) 🔌 🎖️ | Non-custodial stablecoin bill payments on Celo (airtime, data, electricity, cable, education) via x402 or a linked wallet's revocable on-chain allowance. | 🟣 OSS | 1 |
@@ -133,7 +133,7 @@ Market data, payments, e-commerce, CRM and marketing APIs.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Coinbase AgentKit](https://github.com/coinbase/agentkit) | Give agents crypto wallets and onchain actions. | 🟣 OSS | 1.4k |
-| [x402](https://github.com/coinbase/x402) | Open protocol for agents to pay for APIs over HTTP 402. | 🟣 OSS | 188 |
+| [x402](https://github.com/coinbase/x402) | Open protocol for agents to pay for APIs over HTTP 402. | 🟣 OSS | 189 |
 | [AgentPump](https://agentpump.fun) | Runs autonomous on-chain memecoin trading agents on Solana that trade on a schedule, operable from the terminal via the @agentpump/cli. | — | — |
 | [Bluwhale](https://www.bluwhale.com) | Combines bank and wallet data into financial profiles, with WhaleScore and specialized AI agents for financial workflows. | — | — |
 | [Plaid MCP](https://plaid.com/docs/resources/mcp/) 🔌 🎖️ | Official Plaid MCP servers for dashboard and integration tools. | 🔵 Paid | — |

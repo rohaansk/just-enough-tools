@@ -14,10 +14,10 @@ Speech-to-text, text-to-speech and real-time voice.
 | [Deepgram](https://deepgram.com) | Real-time speech-to-text and TTS APIs. | 🟡 Free tier | — |
 | [AssemblyAI](https://www.assemblyai.com) | Speech-to-text with speaker labels and audio intelligence. | 🟡 Free tier | — |
 | [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime) | Low-latency speech-to-speech with tool calling. | 🔵 Paid | — |
-| [LiveKit Agents](https://github.com/livekit/agents) | Framework for real-time voice and video agents. | 🟣 OSS + Cloud | 15.4k |
+| [LiveKit Agents](https://github.com/livekit/agents) | Framework for real-time voice and video agents. | 🟣 OSS + Cloud | 15.5k |
 | [Pipecat](https://github.com/pipecat-ai/pipecat) | Open-source framework for voice and multimodal conversational agents. | 🟣 OSS | 17.6k |
 | [Vapi](https://vapi.ai) | Hosted platform for phone and web voice agents. | 🔵 Paid | — |
-| [Whisper](https://github.com/openai/whisper) | Open-source speech recognition model. | 🟣 OSS | 114k |
+| [Whisper](https://github.com/openai/whisper) | Open-source speech recognition model. | 🟣 OSS | 114.4k |
 | [Cartesia](https://cartesia.ai) | Real-time text-to-speech models and voice agents. | 🟡 Free tier | — |
 
 **Jump to:** [Speech-to-text](#speech-to-text) (91) · [Text-to-speech & voice cloning](#text-to-speech--voice-cloning) (79) · [Audio processing & analysis](#audio-processing--analysis) (30) · [Voice agents](#voice-agents) (25) · [Telephony & SIP](#telephony--sip) (18) · [MCP server](#mcp-server) (2) · [More tools](#more-tools) (20)
@@ -26,15 +26,15 @@ Speech-to-text, text-to-speech and real-time voice.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Port of OpenAI's Whisper model in C/C++. | 🟣 OSS | 55.8k |
-| [Handy](https://github.com/cjpais/Handy) | Offline, extensible speech-to-text desktop app. | 🟣 OSS | 41.2k |
-| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Faster Whisper transcription with CTranslate2. | 🟣 OSS | 27.2k |
-| [whisperX](https://github.com/m-bain/whisperX) | WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization). | 🟣 OSS | 26.4k |
-| [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | Offline audio transcription and translation on a personal computer, powered by OpenAI's Whisper. | 🟣 OSS | 23.3k |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Port of OpenAI's Whisper model in C/C++. | 🟣 OSS | 56k |
+| [Handy](https://github.com/cjpais/Handy) | Offline, extensible speech-to-text desktop app. | 🟣 OSS | 41.7k |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Faster Whisper transcription with CTranslate2. | 🟣 OSS | 27.3k |
+| [whisperX](https://github.com/m-bain/whisperX) | WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization). | 🟣 OSS | 26.6k |
+| [chidiwilliams/buzz](https://github.com/chidiwilliams/buzz) | Offline audio transcription and translation on a personal computer, powered by OpenAI's Whisper. | 🟣 OSS | 23.4k |
 | [FunASR](https://github.com/modelscope/FunASR) | Alibaba's industrial-grade speech recognition toolkit for production ASR. | 🟣 OSS | 21.2k |
 | [Speech](https://github.com/NVIDIA-NeMo/Speech) | NVIDIA's toolkit for building production ASR, TTS, and conversational AI. | 🟣 OSS | 18.8k |
 | [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) | LLM-based tool that transcribes, segments, corrects and translates video subtitles. | 🟣 OSS | 16.7k |
-| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Offline ASR, TTS, diarization, VAD and enhancement via ONNX Runtime. | 🟣 OSS | 16.4k |
+| [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Offline ASR, TTS, diarization, VAD and enhancement via ONNX Runtime. | 🟣 OSS | 16.5k |
 | [vosk-api](https://github.com/alphacep/vosk-api) | Offline speech recognition for mobile, Raspberry Pi and servers. | 🟣 OSS | 15.3k |
 | [PaddleSpeech](https://github.com/PaddlePaddle/PaddleSpeech) | Speech toolkit: streaming ASR/TTS, punctuation, speaker verification. | 🟣 OSS | 12.7k |
 | [speechbrain](https://github.com/speechbrain/speechbrain) | PyTorch toolkit for ASR, diarization and speech processing. | 🟣 OSS | 12k |
@@ -44,7 +44,7 @@ Speech-to-text, text-to-speech and real-time voice.
 | [RealtimeSTT](https://github.com/KoljaB/RealtimeSTT) | Low-latency speech-to-text with VAD and wake-word activation. | 🟣 OSS | 10.3k |
 | [espnet](https://github.com/espnet/espnet) | End-to-end speech processing toolkit for ASR, TTS and translation. | 🟣 OSS | 10k |
 | [SenseVoice](https://github.com/QwenAudio/SenseVoice) | Multilingual ASR with language ID, emotion and audio-event detection. | 🟣 OSS | 9.9k |
-| [hex](https://github.com/anomalyco/hex) | Local voice dictation app for macOS, Windows, and Linux. | 🟣 OSS | 9.5k |
+| [hex](https://github.com/anomalyco/hex) | Local voice dictation app for macOS, Windows, and Linux. | 🟣 OSS | 9.9k |
 | [speechrecognition](https://github.com/Uberi/speech_recognition) | Python speech recognition module supporting several online and offline engines and APIs. | 🟣 OSS | 9k |
 | [ASRTSpeechRecognition](https://github.com/nl8590687/ASRT_SpeechRecognition) | A deep-learning-based Chinese speech recognition system. | 🟣 OSS | 8.4k |
 | [mlx-audio](https://github.com/Neywa-Labs/mlx-audio) | Text-to-speech, speech-to-text and speech-to-speech library built on Apple MLX. | 🟣 OSS | 8.4k |
@@ -54,11 +54,11 @@ Speech-to-text, text-to-speech and real-time voice.
 | [annyang](https://github.com/TalAter/annyang) | Speech recognition library for adding voice commands to websites. | 🟣 OSS | 6.8k |
 | [Funclip](https://github.com/modelscope/FunClip) | FunASR-based video transcription, subtitle generation and LLM-assisted clipping with a Gradio UI. | 🟣 OSS | 6.7k |
 | [argmax-oss-swift](https://github.com/argmaxinc/argmax-oss-swift) | On-device speech AI for Apple Silicon (WhisperKit). | 🟣 OSS | 6.5k |
-| [SmartSub](https://github.com/buxuku/SmartSub) | Desktop app that generates, translates and dubs video subtitles with local Whisper and FunASR. | 🟣 OSS | 6.2k |
+| [SmartSub](https://github.com/buxuku/SmartSub) | Desktop app that generates, translates and dubs video subtitles with local Whisper and FunASR. | 🟣 OSS | 6.3k |
 | [whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization) | Whisper-based speech recognition with speaker diarization. | 🟣 OSS | 5.7k |
 | [wenet](https://github.com/wenet-e2e/wenet) | Production-first, production-ready end-to-end speech recognition toolkit. | 🟣 OSS | 5.3k |
 | [stt](https://github.com/jianchang512/stt) | Offline local tool for speech-to-text transcription of audio and video files. | 🟣 OSS | 4.9k |
-| [auto-subs](https://github.com/tmoroney/auto-subs) | On-device subtitle generation that connects to DaVinci Resolve, Premiere and After Effects. | 🟣 OSS | 4.6k |
+| [auto-subs](https://github.com/tmoroney/auto-subs) | On-device subtitle generation that connects to DaVinci Resolve, Premiere and After Effects. | 🟣 OSS | 4.7k |
 | [WhisperLive](https://github.com/collabora/WhisperLive) | A nearly-live implementation of OpenAI Whisper. | 🟣 OSS | 4.4k |
 | [pocketsphinx](https://github.com/cmusphinx/pocketsphinx) | Small speech recognizer library with Python bindings. | 🟣 OSS | 4.4k |
 | [LiveCaptions-Translator](https://github.com/SakiRinn/LiveCaptions-Translator) | Real-time audio and speech translation tool based on Windows LiveCaptions. | 🟣 OSS | 4.2k |
@@ -70,8 +70,8 @@ Speech-to-text, text-to-speech and real-time voice.
 | [whisper-asr-webservice](https://github.com/ahmetoner/whisper-asr-webservice) | Whisper ASR exposed as a webservice API. | 🟣 OSS | 3.4k |
 | [FluidAudio](https://github.com/FluidInference/FluidAudio) | CoreML speech-to-text, text-to-speech and diarization models for Apple apps. | 🟣 OSS | 3.4k |
 | [ghost-pepper](https://github.com/matthartman/ghost-pepper) | Private on-device voice models for speech-to-text and meeting transcription on macOS. | 🟣 OSS | 3.2k |
-| [OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) | MacOS dictation app built on Whisper and Parakeet speech models. | 🟣 OSS | 3.2k |
 | [freeflow](https://github.com/zachlatta/freeflow) | Free, fast dictation app; an open alternative to Wispr Flow. | 🟣 OSS | 3.2k |
+| [OpenSuperWhisper](https://github.com/Starmel/OpenSuperWhisper) | MacOS dictation app built on Whisper and Parakeet speech models. | 🟣 OSS | 3.2k |
 | [Scriberr](https://github.com/rishikanthc/Scriberr) | Self-hosted AI audio transcription. | 🟣 OSS | 3.2k |
 | [anysub](https://github.com/pluja/anysub) | Turn audio and video into subtitles with an easy-to-use web UI. | 🟣 OSS | 3.1k |
 | [faster-whisper-GUI](https://github.com/CheshireCC/faster-whisper-GUI) | PySide6 desktop GUI for faster-whisper transcription. | 🟣 OSS | 3k |
@@ -92,8 +92,8 @@ Speech-to-text, text-to-speech and real-time voice.
 | [obs-localvocal](https://github.com/royshil/obs-localvocal) | OBS plugin for local speech recognition and live captioning with Whisper. | 🟣 OSS | 1.7k |
 | [amical](https://github.com/amicalhq/amical) | Open-source, local-first AI dictation app that works offline. | 🟣 OSS | 1.7k |
 | [esp-sr](https://github.com/espressif/esp-sr) | Speech recognition software. | 🟣 OSS | 1.6k |
+| [subgen](https://github.com/McCloudS/subgen) | Automatically generate subtitles from media using OpenAI Whisper. | 🟣 OSS | 1.6k |
 | [hibiki](https://github.com/kyutai-labs/hibiki) | Simultaneous speech translation that adapts its flow as you speak. | 🟣 OSS | 1.5k |
-| [subgen](https://github.com/McCloudS/subgen) | Automatically generate subtitles from media using OpenAI Whisper. | 🟣 OSS | 1.5k |
 | [icefall](https://github.com/k2-fsa/icefall) | Recipes and training pipelines for next-gen Kaldi speech models. | 🟣 OSS | 1.5k |
 | [Step-Audio2](https://github.com/stepfun-ai/Step-Audio2) | End-to-end multimodal model for audio understanding and conversation. | 🟣 OSS | 1.5k |
 | [writeout.ai](https://github.com/beyondcode/writeout.ai) | Web app for transcribing and translating audio files for free. | 🟣 OSS | 1.5k |
@@ -109,9 +109,9 @@ Speech-to-text, text-to-speech and real-time voice.
 | [Mega-ASR](https://github.com/xzf-thu/Mega-ASR) | Foundation ASR model for robust speech recognition in real-world acoustic conditions. | 🟣 OSS | 1.2k |
 | [Whisperboard](https://github.com/Saik0s/Whisperboard) | Open-source iOS app for high-quality voice transcription. | 🟣 OSS | 1.1k |
 | [vocalinux](https://github.com/VocaHQ/vocalinux) | Offline voice dictation software for Linux using speech-to-text engines. | 🟣 OSS | 1.1k |
+| [vocotype-cli](https://github.com/233stone/vocotype-cli) | A local privacy-safe voice input tool that converts speech to text and inputs it automatically. | 🟣 OSS | 1k |
 | [voquill](https://github.com/voquill/voquill) | Open source voice dictation using Whisper. | 🟣 OSS | 1k |
 | [pykaldi](https://github.com/pykaldi/pykaldi) | Python wrapper for the Kaldi speech recognition toolkit. | 🟣 OSS | 1k |
-| [vocotype-cli](https://github.com/233stone/vocotype-cli) | A local privacy-safe voice input tool that converts speech to text and inputs it automatically. | 🟣 OSS | 1k |
 | [sherpa](https://github.com/k2-fsa/sherpa) | Speech-to-text server framework built on next-gen Kaldi. | 🟣 OSS | 1k |
 | [whisper-flow](https://github.com/dimastatz/whisper-flow) | Real-time transcription framework using OpenAI Whisper. | 🟣 OSS | 1k |
 | [tada](https://github.com/HumeAI/tada) | Open source speech language model for speech understanding and generation tasks. | 🟣 OSS | 1k |
@@ -123,27 +123,27 @@ Speech-to-text, text-to-speech and real-time voice.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | Fully-local ElevenLabs alternative: cloning, dubbing, dictation, audiobooks. | 🟣 OSS | 121.8k |
-| [voicebox](https://github.com/jamiepine/voicebox) | The open-source AI voice studio. Clone, dictate, create. | 🟣 OSS | 61.7k |
+| [voicebox](https://github.com/jamiepine/voicebox) | The open-source AI voice studio. Clone, dictate, create. | 🟣 OSS | 62k |
 | [Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | Clone a voice in five seconds to generate arbitrary speech in real-time. | 🟣 OSS | 60.3k |
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | Open-Source Frontier Voice AI. | 🟣 OSS | 57.7k |
-| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | Tokenizer-free multilingual text-to-speech model with voice design and cloning. | 🟣 OSS | 43.5k |
+| [VoxCPM](https://github.com/OpenBMB/VoxCPM) | Tokenizer-free multilingual text-to-speech model with voice design and cloning. | 🟣 OSS | 43.7k |
 | [ChatTTS](https://github.com/2noise/ChatTTS) | A generative speech model for daily dialogue. | 🟣 OSS | 40.1k |
-| [Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | Train a voice conversion model on 10 minutes of audio via web UI. | 🟣 OSS | 39.4k |
+| [Retrieval-based-Voice-Conversion-WebUI](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | Train a voice conversion model on 10 minutes of audio via web UI. | 🟣 OSS | 39.5k |
 | [MockingBird](https://github.com/babysor/MockingBird) | Voice cloning tool to generate real-time speech from short audio samples. | 🟣 OSS | 36.9k |
-| [fish-speech](https://github.com/fishaudio/fish-speech) | State-of-the-art open-source text-to-speech with rapid voice cloning. | 🟣 OSS | 34k |
-| [chatterbox](https://github.com/resemble-ai/chatterbox) | SOTA open-source TTS with zero-shot voice cloning and emotion control. | 🟣 OSS | 28.4k |
-| [index-tts](https://github.com/index-tts/index-tts) | An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System. | 🟣 OSS | 25.4k |
-| [CosyVoice](https://github.com/QwenAudio/CosyVoice) | Multilingual voice generation with full inference, training and deployment stack. | 🟣 OSS | 24.6k |
-| [voice-changer](https://github.com/w-okada/voice-changer) | App that changes your voice in real time while you speak. | 🟣 OSS | 21.5k |
-| [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Convert ebooks to audiobooks with TTS and voice cloning. | 🟣 OSS | 20.7k |
-| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | High-quality voice-cloning TTS supporting 600+ languages. | 🟣 OSS | 17.7k |
+| [fish-speech](https://github.com/fishaudio/fish-speech) | State-of-the-art open-source text-to-speech with rapid voice cloning. | 🟣 OSS | 34.1k |
+| [chatterbox](https://github.com/resemble-ai/chatterbox) | SOTA open-source TTS with zero-shot voice cloning and emotion control. | 🟣 OSS | 28.6k |
+| [index-tts](https://github.com/index-tts/index-tts) | An Industrial-Level Controllable and Efficient Zero-Shot Text-To-Speech System. | 🟣 OSS | 25.5k |
+| [CosyVoice](https://github.com/QwenAudio/CosyVoice) | Multilingual voice generation with full inference, training and deployment stack. | 🟣 OSS | 24.7k |
+| [voice-changer](https://github.com/w-okada/voice-changer) | App that changes your voice in real time while you speak. | 🟣 OSS | 21.6k |
+| [ebook2audiobook](https://github.com/DrewThomasson/ebook2audiobook) | Convert ebooks to audiobooks with TTS and voice cloning. | 🟣 OSS | 20.8k |
+| [OmniVoice](https://github.com/k2-fsa/OmniVoice) | High-quality voice-cloning TTS supporting 600+ languages. | 🟣 OSS | 17.9k |
 | [KittenTTS](https://github.com/KittenML/KittenTTS) | State-of-the-art TTS under 25MB for CPU and edge devices. | 🟣 OSS | 17.2k |
 | [F5-TTS](https://github.com/SWivid/F5-TTS) | Flow-matching TTS with faithful zero-shot voice cloning from short samples. | 🟣 OSS | 15.7k |
-| [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Streaming TTS with voice cloning and natural-language voice design. | 🟣 OSS | 14.8k |
+| [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) | Streaming TTS with voice cloning and natural-language voice design. | 🟣 OSS | 15k |
 | [edge-tts](https://github.com/rany2/edge-tts) | Use Microsoft Edge neural TTS voices from Python with no API key. | 🟣 OSS | 12.7k |
 | [pocket-tts](https://github.com/kyutai-labs/pocket-tts) | Small text-to-speech model designed to run on a CPU. | 🟣 OSS | 10.5k |
 | [so-vits-svc-fork](https://github.com/voicepaw/so-vits-svc-fork) | Fork of so-vits-svc for voice conversion with real-time support and an improved interface. | 🟣 OSS | 9.3k |
-| [audiblez](https://github.com/santinic/audiblez) | Generate audiobooks from e-books using text-to-speech models. | 🟣 OSS | 8.9k |
+| [audiblez](https://github.com/santinic/audiblez) | Generate audiobooks from e-books using text-to-speech models. | 🟣 OSS | 9k |
 | [Bert-VITS2](https://github.com/fishaudio/Bert-VITS2) | VITS2 text-to-speech backbone using a multilingual BERT. | 🟣 OSS | 8.8k |
 | [VoiceCraft](https://github.com/jasonppy/VoiceCraft) | Zero-shot speech editing and text-to-speech for in-the-wild audio. | 🟣 OSS | 8.6k |
 | [EmotiVoice](https://github.com/netease-youdao/EmotiVoice) | Multi-voice, prompt-controlled text-to-speech engine. | 🟣 OSS | 8.5k |
@@ -159,12 +159,12 @@ Speech-to-text, text-to-speech and real-time voice.
 | [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) | Dockerized OpenAI-compatible API for Kokoro-82M text-to-speech on CPU, AMD and NVIDIA GPUs. | 🟣 OSS | 5.8k |
 | [LuxTTS](https://github.com/ysharma3501/LuxTTS) | Text-to-speech voice cloning model that runs at 150x realtime. | 🟣 OSS | 5.6k |
 | [DiffSinger](https://github.com/MoonInTheRiver/DiffSinger) | Singing voice synthesis and text-to-speech via a shallow diffusion mechanism (AAAI 2022). | 🟣 OSS | 4.9k |
-| [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | 100M-parameter multilingual TTS model for real-time CPU inference. | 🟣 OSS | 4.7k |
+| [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | 100M-parameter multilingual TTS model for real-time CPU inference. | 🟣 OSS | 4.8k |
 | [WhisperSpeech](https://github.com/WhisperSpeech/WhisperSpeech) | Open-source text-to-speech system built by inverting Whisper. | 🟣 OSS | 4.7k |
 | [tts-server-android](https://github.com/jing332/tts-server-android) | Android system text-to-speech app with custom HTTP requests and support for other local TTS engines. | 🟣 OSS | 4.6k |
 | [MOSS-TTS](https://github.com/OpenMOSS/MOSS-TTS) | Open-source model family for long-form speech and dialogue synthesis. | 🟣 OSS | 4.4k |
 | [RealtimeTTS](https://github.com/KoljaB/RealtimeTTS) | Convert text to speech in realtime with low latency. | 🟣 OSS | 4.1k |
-| [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | Vietnamese text-to-speech with instant voice cloning and real-time CPU inference. | 🟣 OSS | 3.7k |
+| [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) | Vietnamese text-to-speech with instant voice cloning and real-time CPU inference. | 🟣 OSS | 3.8k |
 | [TTS-WebUI](https://github.com/rsxdalv/TTS-WebUI) | WebUI for various TTS models. | 🟣 OSS | 3.3k |
 | [MisoTTS](https://github.com/MisoLabsAI/MisoTTS) | Emotive 8-billion-parameter text-to-speech model. | 🟣 OSS | 3.2k |
 | [GPA](https://github.com/AutoArk/GPA) | One small model that handles speech recognition, text-to-speech and voice conversion. | 🟣 OSS | 3.1k |
@@ -175,8 +175,8 @@ Speech-to-text, text-to-speech and real-time voice.
 | [gTTS](https://github.com/pndurette/gTTS) | Python library and CLI tool to interface with Google Translate's text-to-speech API. | 🟣 OSS | 2.6k |
 | [ChatTTScolab](https://github.com/6drf21e/ChatTTS_colab) | One-click ChatTTS deployment with streaming output, voice selection and multi-role long audio. | 🟣 OSS | 2.6k |
 | [pyttsx3](https://github.com/nateshmbhat/pyttsx3) | Offline text-to-speech library for Python. | 🟣 OSS | 2.5k |
+| [yovoice](https://github.com/leemysw/yovoice) | Offline local studio for TTS, voice cloning and music generation on macOS and Windows. | 🟣 OSS | 2.5k |
 | [alltalktts](https://github.com/erew123/alltalk_tts) | A comprehensive text-to-speech solution with advanced narrator features based on Coqui TTS. | 🟣 OSS | 2.5k |
-| [yovoice](https://github.com/leemysw/yovoice) | Offline local studio for TTS, voice cloning and music generation on macOS and Windows. | 🟣 OSS | 2.4k |
 | [easyVoice](https://github.com/cosin2077/easyVoice) | Open-source text-to-speech tool supporting very long texts and multi-role voiceover. | 🟣 OSS | 2.4k |
 | [IMS-Toucan](https://github.com/DigitalPhonetics/IMS-Toucan) | A controllable and fast text-to-speech toolkit for over 7000 languages. | 🟣 OSS | 2.2k |
 | [RHVoice](https://github.com/RHVoice/RHVoice) | Free open-source speech synthesizer for Russian and other languages. | 🟣 OSS | 1.9k |
@@ -186,21 +186,21 @@ Speech-to-text, text-to-speech and real-time voice.
 | [AuK](https://github.com/Tencent-Hunyuan/AuK) | Open foundation model for speech generation and editing. | 🟣 OSS | 1.6k |
 | [VibeVoice-ComfyUI](https://github.com/Enemyx-net/VibeVoice-ComfyUI) | ComfyUI integration for VibeVoice text-to-speech and voice synthesis. | 🟣 OSS | 1.6k |
 | [Chatterbox-TTS-Server](https://github.com/devnen/Chatterbox-TTS-Server) | Self-hosted server and web UI for the Chatterbox TTS model. | 🟣 OSS | 1.5k |
-| [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) | Real-time text-to-speech system using Qwen3-TTS. | 🟣 OSS | 1.4k |
+| [faster-qwen3-tts](https://github.com/andimarafioti/faster-qwen3-tts) | Real-time text-to-speech system using Qwen3-TTS. | 🟣 OSS | 1.5k |
 | [OuteTTS](https://github.com/edwko/OuteTTS) | Lightweight interface for the OuteTTS 0.5B/1B voice-cloning models. | 🟣 OSS | 1.4k |
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Multilingual model for long-form multi-speaker dialogue speech with zero-shot voice cloning. | 🟣 OSS | 1.4k |
 | [Speech-AI-Forge](https://github.com/lenML/Speech-AI-Forge) | A project developed around TTS generation model, implementing an API Server and a Gradio-based WebUI. | 🟣 OSS | 1.4k |
 | [index-tts-vllm](https://github.com/Ksuriuri/index-tts-vllm) | IndexTTS with added vLLM support for faster inference. | 🟣 OSS | 1.2k |
 | [ekho](https://github.com/hgneng/ekho) | Text-to-speech engine for Chinese, Cantonese, and Tibetan. | 🟣 OSS | 1.2k |
 | [dia2](https://github.com/nari-labs/dia2) | A text-to-speech model capable of streaming conversational audio in realtime. | 🟣 OSS | 1.2k |
-| [ZipVoice](https://github.com/k2-fsa/ZipVoice) | Zero-shot text-to-speech system using flow matching for fast speech synthesis. | 🟣 OSS | 1.1k |
-| [Qwen3-Audiobook-Converter](https://github.com/WhiskeyCoder/Qwen3-Audiobook-Converter) | Convert documents into high-quality audiobooks using Qwen3 TTS. | 🟣 OSS | 1.1k |
 | [SoulX-Singer](https://github.com/Soul-AILab/SoulX-Singer) | Zero-shot singing voice synthesis model for high-quality vocal generation. | 🟣 OSS | 1.1k |
 | [alexandria-audiobook](https://github.com/Finrandojin/alexandria-audiobook) | AI-powered multi-voice audiobook generator with LLM script annotation, voice cloning, and LoRA training. | 🟣 OSS | 1.1k |
+| [ZipVoice](https://github.com/k2-fsa/ZipVoice) | Zero-shot text-to-speech system using flow matching for fast speech synthesis. | 🟣 OSS | 1.1k |
+| [Qwen3-Audiobook-Converter](https://github.com/WhiskeyCoder/Qwen3-Audiobook-Converter) | Convert documents into high-quality audiobooks using Qwen3 TTS. | 🟣 OSS | 1.1k |
 | [GLM-TTS](https://github.com/zai-org/GLM-TTS) | Controllable and emotion-expressive zero-shot text-to-speech system. | 🟣 OSS | 1.1k |
 | [vits-simple-api](https://github.com/Artrajz/vits-simple-api) | HTTP API server for VITS text-to-speech synthesis with extended features. | 🟣 OSS | 1k |
 | [Step-Audio-EditX](https://github.com/stepfun-ai/Step-Audio-EditX) | 3B-parameter LLM model for audio editing and zero-shot text-to-speech with emotion and style control. | 🟣 OSS | 1k |
-| [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | 1 min voice data can also be used to train a good TTS model! (few shot voice cloning). | 🟣 OSS | 118 |
+| [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) | 1 min voice data can also be used to train a good TTS model! (few shot voice cloning). | 🟣 OSS | 154 |
 
 ## Audio processing & analysis
 
@@ -210,7 +210,7 @@ Speech-to-text, text-to-speech and real-time voice.
 | [Meta AudioCraft](https://github.com/facebookresearch/audiocraft) | Audiocraft is a library for audio processing and generation with deep learning. It features the. | 🟣 OSS | 24k |
 | [pyannote-audio](https://github.com/pyannote/pyannote-audio) | Neural building blocks for speaker diarization pipelines. | 🟣 OSS | 10.9k |
 | [silero-vad](https://github.com/snakers4/silero-vad) | Enterprise-grade pre-trained voice activity detector. | 🟣 OSS | 10.8k |
-| [librosa](https://github.com/librosa/librosa) | Python library for audio and music analysis. | 🟣 OSS | 9.3k |
+| [librosa](https://github.com/librosa/librosa) | Python library for audio and music analysis. | 🟣 OSS | 9.7k |
 | [ffsubsync](https://github.com/smacke/ffsubsync) | Automatically synchronize subtitles with video using speech recognition. | 🟣 OSS | 8k |
 | [DeepFilterNet](https://github.com/Rikorose/DeepFilterNet) | Noise suppression using deep filtering for speech enhancement. | 🟣 OSS | 5.2k |
 | [porcupine](https://github.com/Picovoice/porcupine) | On-device wake word detection engine. | 🟣 OSS | 5k |
@@ -241,12 +241,12 @@ Speech-to-text, text-to-speech and real-time voice.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [livekit](https://github.com/livekit/livekit) | End-to-end realtime WebRTC stack connecting humans and AI agents. | 🟣 OSS | 22.5k |
-| [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Pipeline for building voice agents from open-source models. | 🟣 OSS | 13.9k |
-| [moshi](https://github.com/kyutai-labs/moshi) | Real-time full-duplex speech-text model for conversational voice agents. | 🟣 OSS | 11.6k |
+| [livekit](https://github.com/livekit/livekit) | End-to-end realtime WebRTC stack connecting humans and AI agents. | 🟣 OSS | 22.6k |
+| [speech-to-speech](https://github.com/huggingface/speech-to-speech) | Pipeline for building voice agents from open-source models. | 🟣 OSS | 14k |
+| [moshi](https://github.com/kyutai-labs/moshi) | Real-time full-duplex speech-text model for conversational voice agents. | 🟣 OSS | 11.7k |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | Backend service for xiaozhi-esp32 that lets you quickly set up an ESP32 device control server. | 🟣 OSS | 11.5k |
-| [ten-framework](https://github.com/TEN-framework/ten-framework) | Open-source framework for building conversational voice AI agents. | 🟣 OSS | 11.2k |
-| [dograh](https://github.com/dograh-hq/dograh) | Open-source self-hosted voice AI platform, alternative to Vapi and Retell. | 🟣 OSS | 6.3k |
+| [ten-framework](https://github.com/TEN-framework/ten-framework) | Open-source framework for building conversational voice AI agents. | 🟣 OSS | 11.3k |
+| [dograh](https://github.com/dograh-hq/dograh) | Open-source self-hosted voice AI platform, alternative to Vapi and Retell. | 🟣 OSS | 6.4k |
 | [fastrtc](https://github.com/gradio-app/fastrtc) | Turn Python functions into realtime WebRTC audio/video streams. | 🟣 OSS | 4.6k |
 | [ultravox](https://github.com/fixie-ai/ultravox) | Fast multimodal LLM for real-time voice agents. | 🟣 OSS | 4.6k |
 | [RealtimeVoiceChat](https://github.com/KoljaB/RealtimeVoiceChat) | Spoken conversation with AI. | 🟣 OSS | 3.9k |
@@ -271,16 +271,16 @@ Speech-to-text, text-to-speech and real-time voice.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 🔌 | MCP-based voice chatbot on ESP32 hardware. | 🟣 OSS | 34.1k |
+| [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) 🔌 | MCP-based voice chatbot on ESP32 hardware. | 🟣 OSS | 34.3k |
 | [voice-pro](https://github.com/abus-aikorea/voice-pro) | Voice cloning and speech studio. | 🟣 OSS | 13.5k |
-| [FluidVoice](https://github.com/altic-dev/FluidVoice) | Fast macOS dictation app with on-device speech-to-text and a custom trained AI enhancement model. | 🟣 OSS | 13.4k |
+| [FluidVoice](https://github.com/altic-dev/FluidVoice) | Fast macOS dictation app with on-device speech-to-text and a custom trained AI enhancement model. | 🟣 OSS | 13.5k |
 | [personaplex](https://github.com/NVIDIA/personaplex) | PersonaPlex code. | 🟣 OSS | 12.4k |
 | [mumble](https://github.com/mumble-voip/mumble) | Low-latency, high-quality voice chat software for communities and gaming. | 🟣 OSS | 8.5k |
 | [fonoster](https://github.com/fonoster/fonoster) | Open-source programmable voice AI platform for telephony. | 🟣 OSS | 8.2k |
-| [earshot](https://github.com/Leonxlnx/earshot) | Ears for coding agents: let AI hear, review and make sound; CPU-only and open source. | 🟣 OSS | 6.3k |
-| [freeswitch](https://github.com/signalwire/freeswitch) | Software-defined telecom stack for voice and video. | 🟣 OSS | 5.3k |
-| [asterisk](https://github.com/asterisk/asterisk) | The official Asterisk open-source PBX repository. | 🟣 OSS | 3.7k |
-| [vexa](https://github.com/Vexa-ai/vexa) | Open-source meeting bots and real-time transcription for Meet, Teams and Zoom. | 🟣 OSS | 3k |
+| [earshot](https://github.com/Leonxlnx/earshot) | Ears for coding agents: let AI hear, review and make sound; CPU-only and open source. | 🟣 OSS | 6.6k |
+| [freeswitch](https://github.com/signalwire/freeswitch) | Software-defined telecom stack for voice and video. | 🟣 OSS | 5.4k |
+| [asterisk](https://github.com/asterisk/asterisk) | The official Asterisk open-source PBX repository. | 🟣 OSS | 3.8k |
+| [vexa](https://github.com/Vexa-ai/vexa) | Open-source meeting bots and real-time transcription for Meet, Teams and Zoom. | 🟣 OSS | 3.1k |
 | [kamailio](https://github.com/kamailio/kamailio) | Open-source SIP server for large real-time communication platforms. | 🟣 OSS | 3k |
 | [openWakeWord](https://github.com/dscripka/openWakeWord) | Open-source audio wake word (or phrase) detection framework with pre-trained models for voice-enabled apps. | 🟣 OSS | 3k |
 | [pjproject](https://github.com/pjsip/pjproject) | Multimedia communication library with a SIP stack. | 🟣 OSS | 2.7k |

@@ -20,13 +20,13 @@ Specialised data sources and tools for particular fields.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [three-live](https://github.com/google/three-live) 🔌 🎖️ | Compile, lint, simulate (60 Hz), and render headless 4-up 3D contact sheets from Three.js to GLB, USDZ, Android (Filament / Jetpack XR), iOS/visionOS (RealityKit), and… | 🟣 OSS | 545 |
-| [ChatSpatial](https://github.com/cafferychen777/ChatSpatial) 🔌 | Spatial transcriptomics analysis: cell annotation, deconvolution, spatial statistics and visualization. | 🟣 OSS | 49 |
+| [three-live](https://github.com/google/three-live) 🔌 🎖️ | Compile, lint, simulate (60 Hz), and render headless 4-up 3D contact sheets from Three.js to GLB, USDZ, Android (Filament / Jetpack XR), iOS/visionOS (RealityKit), and… | 🟣 OSS | 569 |
+| [ChatSpatial](https://github.com/cafferychen777/ChatSpatial) 🔌 | Spatial transcriptomics analysis: cell annotation, deconvolution, spatial statistics and visualization. | 🟣 OSS | 51 |
 | [librejustice](https://github.com/librejustice/librejustice) 🔌 🎖️ | French and European case law (Conseil d'État, Cour de cassation, ECHR, CJEU and more) linked to point-in-time consolidated legal texts, with hybrid search. | 🟣 OSS | 41 |
 | [opengenes-mcp](https://github.com/longevity-genie/opengenes-mcp) 🔌 🎖️ | Query the OpenGenes database for aging and longevity research. | 🟣 OSS | 21 |
 | [synergy-age-mcp](https://github.com/longevity-genie/synergy-age-mcp) 🔌 🎖️ | Query the SynergyAge database of synergistic and antagonistic genetic interactions in longevity. | 🟣 OSS | 10 |
-| [openephemeris-MCP](https://github.com/openephemeris/openephemeris-MCP) 🔌 🎖️ | Astrology from the NASA JPL DE440 ephemeris: natal, synastry, progressions, transit search, Human Design, Vedic, BaZi and astrocartography. | 🟣 OSS | 5 |
-| [odds-api-mcp-server](https://github.com/odds-api-io/odds-api-mcp-server) 🔌 🎖️ | Official Odds-API.io server: real-time and historical sports betting odds from 365+ bookmakers across 34 sports, with events, value bets, arbitrage and dropping odds. | 🟣 OSS | 3 |
+| [openephemeris-MCP](https://github.com/openephemeris/openephemeris-MCP) 🔌 🎖️ | Astrology from the NASA JPL DE440 ephemeris: natal, synastry, progressions, transit search, Human Design, Vedic, BaZi and astrocartography. | 🟣 OSS | 6 |
+| [odds-api-mcp-server](https://github.com/odds-api-io/odds-api-mcp-server) 🔌 🎖️ | Official Odds-API.io server: real-time and historical sports betting odds from 365+ bookmakers across 34 sports, with events, value bets, arbitrage and dropping odds. | 🟣 OSS | 4 |
 | [wellness-project-mcp](https://github.com/turnnoblindeye/wellness-project-mcp) 🔌 🎖️ | Read workouts, sleep, nutrition and recovery data from Apple Health, Fitbit, Oura and Google Health Connect, with inline chart widgets. | 🟣 OSS | 3 |
 | [liendeadline-mcp](https://github.com/LienDeadline/liendeadline-mcp) 🔌 🎖️ | US mechanics lien and preliminary notice deadlines for construction material suppliers, with statute-cited lien guides for all 50 states and DC. | 🟣 OSS | 1 |
 | [llm-mcp-server](https://github.com/edgegap/llm-mcp-server) 🔌 🎖️ | Host multiplayer game servers on Edgegap: validate and register server containers, deploy dedicated servers near players, read logs and metrics, generate matchmaker… | 🟣 OSS | 1 |

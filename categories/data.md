@@ -12,11 +12,11 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.7k |
+| [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.8k |
 | [airbyte](https://github.com/airbytehq/airbyte) | Open-source ELT platform with 600+ data connectors. | 🟣 OSS | 22.5k |
 | [dask](https://github.com/dask/dask) | Parallel computing library scaling Python data workflows. | 🟣 OSS | 14k |
 | [sqlglot](https://github.com/tobymao/sqlglot) | SQL parser, transpiler and optimizer in pure Python. | 🟣 OSS | 9.8k |
-| [datafusion](https://github.com/apache/datafusion) | Extensible query engine for building data pipelines in Rust. | 🟣 OSS | 9.7k |
+| [datafusion](https://github.com/apache/datafusion) | Extensible query engine for building data pipelines in Rust. | 🟣 OSS | 9.8k |
 | [iceberg](https://github.com/apache/iceberg) | High-performance table format for large analytic datasets. | 🟣 OSS | 9.5k |
 | [delta](https://github.com/delta-io/delta) | Open-source storage layer bringing ACID to data lakes. | 🟣 OSS | 9.1k |
 | [DataFlow](https://github.com/OpenDCAI/DataFlow) | LLM-based operators and pipelines for data cleaning, synthesis and preparation. | 🟣 OSS | 8.7k |
@@ -27,7 +27,7 @@ Data for training, fine-tuning and evaluating agents.
 | [Daft](https://github.com/Eventual-Inc/Daft) | Distributed data engine for processing images, audio and other multimodal data. | 🟣 OSS | 5.9k |
 | [DALI](https://github.com/NVIDIA/DALI) | GPU-accelerated data loading and augmentation library. | 🟣 OSS | 5.8k |
 | [danfojs](https://github.com/javascriptdata/danfojs) | High performance data structures for manipulating and processing structured data in JavaScript. | 🟣 OSS | 5.1k |
-| [qsv](https://github.com/dathere/qsv) | Neuro-symbolic data-wrangling toolkit. | 🟣 OSS | 3.9k |
+| [qsv](https://github.com/dathere/qsv) | Neuro-symbolic data-wrangling toolkit. | 🟣 OSS | 4k |
 | [webdataset](https://github.com/webdataset/webdataset) | Efficient I/O format for large deep learning datasets. | 🟣 OSS | 3.2k |
 | [datachain](https://github.com/datachain-ai/datachain) | Typed, versioned datasets over unstructured data in cloud storage. | 🟣 OSS | 2.8k |
 | [Curator](https://github.com/NVIDIA-NeMo/Curator) | Data curation toolkit for LLM pretraining pipelines. | 🟣 OSS | 1.9k |
@@ -54,9 +54,9 @@ Data for training, fine-tuning and evaluating agents.
 | [MetaCLIP](https://github.com/facebookresearch/MetaCLIP) | Data curation method behind Meta's CLIP models. | 🟣 OSS | 1.9k |
 | [AlpacaDataCleaned](https://github.com/gururise/AlpacaDataCleaned) | A cleaned and curated version of the Stanford Alpaca instruction-tuning dataset. | 🟣 OSS | 1.6k |
 | [Awesome-LLMs-Datasets](https://github.com/lmmlzn/Awesome-LLMs-Datasets) | Summarizes representative LLMs text datasets. | 🟣 OSS | 1.5k |
-| [BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | Public BTC trading data from 2020 onward. | 🟣 OSS | 1.2k |
 | [M2DGR](https://github.com/SJTU-ViSYS/M2DGR) | A multi-modal and multi-scenario dataset for ground robots. | 🟣 OSS | 1.2k |
-| [PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset) | Dataset of diseased plant leaf images with corresponding disease labels. | 🟣 OSS | 1k |
+| [BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | Public BTC trading data from 2020 onward. | 🟣 OSS | 1.2k |
+| [PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset) | Dataset of diseased plant leaf images with corresponding disease labels. | 🟣 OSS | 1.1k |
 | [CLUECorpus2020](https://github.com/CLUEbenchmark/CLUECorpus2020) | Large-scale Chinese pre-training corpus of 100GB for NLP models. | 🟣 OSS | 1k |
 
 ## NLP libraries
@@ -75,7 +75,7 @@ Data for training, fine-tuning and evaluating agents.
 | [JioNLP](https://github.com/dongrixinyu/JioNLP) | Chinese NLP toolkit for text preprocessing, extraction and parsing. | 🟣 OSS | 3.9k |
 | [TextAttack](https://github.com/QData/TextAttack) | Framework for adversarial attacks on NLP models. | 🟣 OSS | 3.5k |
 | [setfit](https://github.com/huggingface/setfit) | Few-shot text classification with sentence transformers. | 🟣 OSS | 2.9k |
-| [gse](https://github.com/go-ego/gse) | Fast multilingual text segmentation and NLP library in Go. | 🟣 OSS | 2.8k |
+| [gse](https://github.com/go-ego/gse) | Fast multilingual text segmentation and NLP library in Go. | 🟣 OSS | 2.9k |
 | [nlpcda](https://github.com/425776024/nlpcda) | Easy-to-use Chinese data augmentation toolkit for natural language processing tasks. | 🟣 OSS | 1.9k |
 | [pmdarima](https://github.com/alkaline-ml/pmdarima) | Statistical library for time series analysis with auto.arima. | 🟣 OSS | 1.7k |
 
@@ -84,7 +84,7 @@ Data for training, fine-tuning and evaluating agents.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [label-studio](https://github.com/HumanSignal/label-studio) | Label Studio is a multi-type data labeling and annotation tool with standardized output format. | 🟣 OSS | 28.8k |
-| [cvat](https://github.com/cvat-ai/cvat) | Computer Vision Annotation Tool (CVAT) is a leading platform for building high-quality visual. | 🟣 OSS | 17.2k |
+| [cvat](https://github.com/cvat-ai/cvat) | Computer Vision Annotation Tool (CVAT) is a leading platform for building high-quality visual. | 🟣 OSS | 17.3k |
 | [labelme](https://github.com/wkentaro/labelme) | Image annotation with polygons and AI-assisted labeling. | 🟣 OSS | 16.4k |
 | [fiftyone](https://github.com/voxel51/fiftyone) | Curate datasets and evaluate visual AI models. | 🟣 OSS | 11.4k |
 | [X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) | Desktop data labeling tool with built-in AI-assisted annotation models. | 🟣 OSS | 11.1k |
@@ -107,8 +107,8 @@ Data for training, fine-tuning and evaluating agents.
 | [SDV](https://github.com/sdv-dev/SDV) | Synthetic data generation for tabular data. | 🟣 OSS | 3.6k |
 | [distilabel](https://github.com/argilla-io/distilabel) | Framework for synthetic data and AI feedback pipelines. | 🟣 OSS | 3.5k |
 | [kubric](https://github.com/google-research/kubric) | A data generation pipeline for synthetic multi-object videos. | 🟣 OSS | 2.9k |
-| [synthetic-data-generator](https://github.com/hitsz-ids/synthetic-data-generator) | Framework for generating structured tabular synthetic data. | 🟣 OSS | 2.4k |
 | [DataDesigner](https://github.com/NVIDIA-NeMo/DataDesigner) | Generate high-quality synthetic datasets from scratch or seed data. | 🟣 OSS | 2.4k |
+| [synthetic-data-generator](https://github.com/hitsz-ids/synthetic-data-generator) | Framework for generating structured tabular synthetic data. | 🟣 OSS | 2.4k |
 | [fg-data-synthetic](https://github.com/Data-Centric-AI-Community/fg-data-synthetic) | Synthetic data generators for tabular and time-series data. | 🟣 OSS | 1.7k |
 | [aisheets](https://github.com/huggingface/aisheets) | No-code tool for building, enriching and transforming datasets with AI models. | 🟣 OSS | 1.7k |
 | [GraphGen](https://github.com/InternScience/GraphGen) | Synthetic data generation for LLM training using knowledge graphs. | 🟣 OSS | 1.2k |
@@ -119,7 +119,7 @@ Data for training, fine-tuning and evaluating agents.
 |------|--------------|---------|---------:|
 | [fg-data-profiling](https://github.com/Data-Centric-AI-Community/fg-data-profiling) | One line of code data quality profiling and exploratory data analysis. | 🟣 OSS | 13.8k |
 | [cleanlab](https://github.com/cleanlab/cleanlab) | Cleanlab's open-source library is the standard data-centric AI package for data quality and. | 🟣 OSS | 11.8k |
-| [pandera](https://github.com/unionai-oss/pandera) | Lightweight statistical data testing for dataframes. | 🟣 OSS | 4.5k |
+| [pandera](https://github.com/unionai-oss/pandera) | Lightweight statistical data testing for dataframes. | 🟣 OSS | 4.6k |
 | [deepchecks](https://github.com/deepchecks/deepchecks) | Continuous validation tests for ML models and data. | 🟣 OSS | 4.1k |
 | [deequ](https://github.com/awslabs/deequ) | Data quality verification on Spark using declarative checks. | 🟣 OSS | 3.7k |
 | [docta](https://github.com/Docta-ai/docta) | Data-centric toolkit for diagnosing and curating training data. | 🟣 OSS | 3.5k |
@@ -132,8 +132,8 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and governance platform that supplies context to AI assistants and agents. | 🟣 OSS | 15.9k |
-| [datahub](https://github.com/datahub-project/datahub) | Metadata platform for data discovery, observability, and governance. | 🟣 OSS | 13k |
+| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and governance platform that supplies context to AI assistants and agents. | 🟣 OSS | 16k |
+| [datahub](https://github.com/datahub-project/datahub) | Metadata platform for data discovery, observability, and governance. | 🟣 OSS | 13.1k |
 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML. | 🟣 OSS | 7.4k |
 | [lakeFS](https://github.com/treeverse/lakeFS) | Git-like data version control for your data lake. | 🟣 OSS | 5.6k |
 | [unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, multi-modal catalog for data and AI assets. | 🟣 OSS | 3.6k |

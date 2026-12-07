@@ -22,16 +22,16 @@ Geocoding, routing, weather and travel data.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [geolens](https://github.com/geolens-io/geolens) 🔌 🎖️ | Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS. | 🟣 OSS | 325 |
+| [geolens](https://github.com/geolens-io/geolens) 🔌 🎖️ | Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS. | 🟣 OSS | 332 |
 | [mcp-server-iplocate](https://github.com/iplocate/mcp-server-iplocate) 🔌 🎖️ | Look up IP geolocation and network information, detect proxies and VPNs, and find abuse contacts using IPLocate.io. | 🟣 OSS | 20 |
 | [campertunity/mcp-server](https://github.com/campertunity/mcp-server) 🔌 🎖️ | Search campgrounds worldwide on Campertunity, check availability and get booking links. | 🟣 OSS | 17 |
 | [gondola-mcp](https://github.com/gondola-ai/gondola-mcp) 🔌 🎖️ | Cash and award (points) rates side by side for hotels, flights and rental cars, with cents-per-point valuations, loyalty balances, rate alerts and booking. | 🟣 OSS | 11 |
 | [luxembourg-mcp](https://github.com/amirdaraee/luxembourg-mcp) 🔌 🎖️ | Luxembourg public data: laws, statistics, live parking and traffic, weather alerts, environment, parliament, geodata, GTFS stops and the open-data catalogue. | 🟣 OSS | 9 |
-| [gridpin](https://github.com/gridpin/gridpin) 🔌 🎖️ | Offline geocoding and reverse geocoding from one local file per country (BR, DE, ES, FR, IT, NL, RS); no API key, queries stay on the machine. | 🟣 OSS | 7 |
+| [gridpin](https://github.com/gridpin/gridpin) 🔌 🎖️ | Offline geocoding and reverse geocoding from one local file per country (BR, DE, ES, FR, IT, NL, RS); no API key, queries stay on the machine. | 🟣 OSS | 8 |
 | [ipgeolocation-io-mcp](https://github.com/IPGeolocation/ipgeolocation-io-mcp) 🔌 🎖️ | Official IPGeolocation.io MCP server with 17 tools for IP geolocation, company information, ASN and network data, IP security (VPN, proxy, Tor, bot, hosting and spam… | 🟣 OSS | 6 |
 | [hemmabo-mcp-server](https://github.com/HemmaBo-se/hemmabo-mcp-server) 🔌 🎖️ | Direct booking for vacation rentals: discover a host's domain, verify signed stay offers, check live availability and prices, and book with the host. | 🟣 OSS | 5 |
+| [aviation-data-mcp](https://github.com/flight-master-dast/aviation-data-mcp) 🔌 🎖️ | Flight Master DAST aviation data: flight status, route search, onboard comfort, delay and cancellation risk, airport weather and flight trajectories. | 🟣 OSS | 2 |
 | [catastrogpsmcp](https://github.com/TheHiddenPandaDev/catastro_gps_mcp) 🔌 🎖️ | Official cadastral parcels in 29 European countries plus the Basque and Navarre foral cadastres: look up by reference, point or postal address and get location, area… | 🟣 OSS | 2 |
-| [aviation-data-mcp](https://github.com/flight-master-dast/aviation-data-mcp) 🔌 🎖️ | Flight Master DAST aviation data: flight status, route search, onboard comfort, delay and cancellation risk, airport weather and flight trajectories. | 🟣 OSS | 1 |
 | [geomelon-mcp](https://github.com/930m310n/geomelon-mcp) 🔌 🎖️ | Cities, countries, regions and languages with multilingual names, plus place autocomplete. | 🟣 OSS | 1 |
 | [simvito-mcp](https://github.com/SimvitoTeam/simvito-mcp) 🔌 🎖️ | Compare travel eSIM plans by price, data and validity, see the local networks (4G/5G) each plan uses, check whether a phone supports eSIM and get a checkout link on… | 🟣 OSS | 1 |
 | [edkearth/mcp](https://github.com/edkearth/mcp) 🔌 🎖️ | EDK-1, a spatial model for the physical world: find places and areas in plain language (visible features from street imagery, permits, 311, crashes, income or flood… | 🟣 OSS | — |

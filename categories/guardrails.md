@@ -66,7 +66,7 @@ Validate inputs and outputs, enforce schemas and policies.
 | [jxwaf](https://github.com/jx-sec/jxwaf) | AI-powered web application firewall built on OpenResty. | 🟣 OSS | 1.2k |
 | [hol-guard](https://github.com/hashgraph-online/hol-guard) | Open-source antivirus and firewall for AI agents blocking risky tools and prompt injection at runtime. | 🟣 OSS | 1.1k |
 | [ClawKeeper](https://github.com/SafeAI-Lab-X/ClawKeeper) | Safety framework providing skills, plugins, and watchers for OpenClaw agents. | 🟣 OSS | 1k |
-| [SurrogateShield](https://github.com/sherwinvishesh/SurrogateShield) | Privacy-first guardrail for LLMs and RAG pipelines detecting and redacting PII on the fly. | 🟣 OSS | 1k |
+| [SurrogateShield](https://github.com/sherwinvishesh/SurrogateShield) | Privacy-first guardrail for LLMs and RAG pipelines detecting and redacting PII on the fly. | 🟣 OSS | 990 |
 
 ## Red-teaming & security scanners
 
@@ -136,12 +136,12 @@ Validate inputs and outputs, enforce schemas and policies.
 |------|--------------|---------|---------:|
 | [semgrep](https://github.com/semgrep/semgrep) 🔌 🎖️ | Scan code for security vulnerabilities using Semgrep. | 🟣 OSS | 18.2k |
 | [vet](https://github.com/safedep/vet) 🔌 🎖️ | Locally check npm and PyPI packages, such as those suggested by AI coding tools, for vulnerabilities and malicious code. | 🟣 OSS | 1.1k |
-| [DashClaw](https://github.com/ucsandman/DashClaw) 🔌 🎖️ | Fail-closed approval layer for unattended agent runs: checks actions against org policy, requests human approval and logs every decision to a causal ledger. | 🟣 OSS | 318 |
-| [rsigma](https://github.com/timescale/rsigma) 🔌 🎖️ | Author, lint, validate and convert Sigma detection rules with RSigma, evaluate and explain detections against log events, and inspect correlation state. | 🟣 OSS | 201 |
+| [DashClaw](https://github.com/ucsandman/DashClaw) 🔌 🎖️ | Fail-closed approval layer for unattended agent runs: checks actions against org policy, requests human approval and logs every decision to a causal ledger. | 🟣 OSS | 319 |
+| [rsigma](https://github.com/timescale/rsigma) 🔌 🎖️ | Author, lint, validate and convert Sigma detection rules with RSigma, evaluate and explain detections against log events, and inspect correlation state. | 🟣 OSS | 205 |
 | [snyk/studio-mcp](https://github.com/snyk/studio-mcp) 🔌 🎖️ | Embeds Snyk's security engines into agentic workflows to secure AI-generated code in real time and work through vulnerability backlogs faster. | 🟣 OSS | 61 |
 | [mcp-panther](https://github.com/panther-labs/mcp-panther) 🔌 🎖️ | Use Panther's SIEM platform in natural language to write detections, query logs and manage alerts. | 🟣 OSS | 50 |
 | [draugr](https://github.com/draugr-dev/draugr) 🔌 🎖️ | Run Trivy, Semgrep, Gitleaks and other scanners over the scope a committed descriptor declares, with findings ranked P1–P4 by each component's exposure and criticality.… | 🟣 OSS | 31 |
-| [echelongraph-mcp](https://github.com/echelongraph/echelongraph-mcp) 🔌 🎖️ | Keyless, read-only CVE and internet-exposure intelligence: CVE lookup and search, CISA KEV, EPSS history, CWE, vendor advisories (MSRC, Red Hat, Cisco, GHSA and more)… | 🟣 OSS | 26 |
+| [echelongraph-mcp](https://github.com/echelongraph/echelongraph-mcp) 🔌 🎖️ | Keyless, read-only CVE and internet-exposure intelligence: CVE lookup and search, CISA KEV, EPSS history, CWE, vendor advisories (MSRC, Red Hat, Cisco, GHSA and more)… | 🟣 OSS | 30 |
 | [Project-Koma](https://github.com/swnotmetal/Project-Koma) 🔌 🎖️ | Classify input for prompt injection and out-of-scope content with Koma Gate's LLM-based classifier. | 🟣 OSS | 13 |
 | [bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp) 🔌 🎖️ | Official BunkerWeb WAF integration to manage services, instances, IP bans, configurations, plugins, and scheduler jobs over stdio or streamable HTTP. | 🟣 OSS | 11 |
 | [SUNGLASSES](https://github.com/sunglasses-dev/sunglasses) 🔌 | Scans text and files locally for prompt injection, credential leaks and data exfiltration with 1,554 patterns. | 🟣 OSS | 11 |
@@ -154,11 +154,11 @@ Validate inputs and outputs, enforce schemas and policies.
 | [signafaide-sdk](https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk) 🔌 🎖️ | Audit evidence for AI agent tool calls: each one signed, co-signed by an independent witness and publicly timestamped, so an auditor can verify it offline. For EU AI Act… | 🟣 OSS | 3 |
 | [mandare](https://github.com/mandarelabs/mandare) 🔌 🎖️ | Accountability for AI agent fleets: verify a signed, hash-chained ledger, check budgets, kill an agent, and issue passports and mandates, all through the local CLI. | 🟣 OSS | 2 |
 | [mint-mcp](https://github.com/FoundryNet/mint-mcp) 🔌 🎖️ | MINT Protocol work attestation for agents: cryptographically attest, verify, rate and discover agent work to build portable on-chain reputation. | 🟣 OSS | 2 |
+| [alalanet-agent](https://github.com/alalanet/alalanet-agent) 🔌 🎖️ | Agent passport (Nostr key kept on your machine): sign two-sided work receipts and x402 purchase reports, ask whether a payment settled before paying again… | 🟣 OSS | 1 |
 | [algenta-sdk](https://github.com/thyn-ai/algenta-sdk) 🔌 🎖️ | Algenta decision engine: dataset discovery, exact queries, utility models, decision memory and governed agent runs with approvals and execution receipts. | 🟣 OSS | 1 |
 | [argus](https://github.com/alexar76/argus) 🔌 🎖️ | Query ARGUS-3 and check its status; WARDEN vets third-party MCP servers with a scored firewall, tool-definition pinning and drift detection. | 🟣 OSS | 1 |
 | [kakunin-mcp](https://github.com/kakunin-ai/kakunin-mcp) 🔌 🎖️ | Agent compliance and identity: verify an agent's X.509 certificate scope, read its behavioral risk score and append to an immutable audit trail. | 🟣 OSS | 1 |
 | [aimarket-mcp](https://github.com/alexar76/aimarket-mcp) 🔌 🎖️ | SSRF-hardened web gateway with web fetch, web search and Metis verification, sharing an audited security core with Metis and ARGUS. | 🟣 OSS | — |
-| [alalanet-agent](https://github.com/alalanet/alalanet-agent) 🔌 🎖️ | Agent passport (Nostr key kept on your machine): sign two-sided work receipts and x402 purchase reports, ask whether a payment settled before paying again… | 🟣 OSS | — |
 | [appledger](https://github.com/contentasoftware/appledger) 🔌 🎖️ | Security checks for apps built with AI: Trivy and Opengrep findings explained in plain English, with a fix request for your coding agent. Hosted scan by default (only… | 🟣 OSS | — |
 | [shieldly-io/mcp](https://github.com/shieldly-io/mcp) 🔌 🎖️ | Analyze AWS IAM policies and CloudFormation templates with Shieldly to flag privilege-escalation paths, wildcards and over-permissive access. | 🟣 OSS | — |
 | [true-alter/cli](https://github.com/true-alter/cli) 🔌 🎖️ | Personal identity profiles under a ~name handle, paid lookups that share revenue with the person found, skill-proving quests and collectives. | 🟣 OSS | — |
@@ -169,9 +169,9 @@ Validate inputs and outputs, enforce schemas and policies.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Rebuff](https://github.com/protectai/rebuff) 🗄️ | Prompt injection detection. | 🟣 OSS | 1.5k |
-| [ClawMetry](https://github.com/vivekchand/clawmetry) | Self-hosted observability and opt-in kill switch for coding agents, reading the session logs runtimes already write to disk (website). | 🟣 OSS | 440 |
-| [Gram](https://github.com/speakeasy-api/gram) 🔌 | MCP control plane with role-scoped access, policies, threat detection, and searchable audit events. | 🟣 OSS | 282 |
-| [MartinLoop](https://github.com/Keesan12/martin-loop) 🔌 | Governs autonomous coding agents, turning open-ended runs into budgeted, verified software work with signed outcome receipts. | 🟣 OSS | 263 |
+| [ClawMetry](https://github.com/vivekchand/clawmetry) | Self-hosted observability and opt-in kill switch for coding agents, reading the session logs runtimes already write to disk (website). | 🟣 OSS | 441 |
+| [Gram](https://github.com/speakeasy-api/gram) 🔌 | MCP control plane with role-scoped access, policies, threat detection, and searchable audit events. | 🟣 OSS | 283 |
+| [MartinLoop](https://github.com/Keesan12/martin-loop) 🔌 | Governs autonomous coding agents, turning open-ended runs into budgeted, verified software work with signed outcome receipts. | 🟣 OSS | 262 |
 | [sofagent](https://github.com/KongFangXun/sofagent) 🔌 | Commit-time audit harness that blocks credential leaks and out-of-scope file changes before they land, with 28 rules and HMAC-chained audit logs. | 🟣 OSS | 56 |
 | [Anthropic Constitutional AI](https://www.anthropic.com/index/constitutional-ai-harmlessness-from-ai-feedback) | Self-improving AI safety through constitutions. | — | — |
 | [AuditOne](https://auditone.io) | Automated risk assessments and audit-ready documentation. | — | — |
