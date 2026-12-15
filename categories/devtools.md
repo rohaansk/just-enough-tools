@@ -10,13 +10,13 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [GitHub MCP Server](https://github.com/github/github-mcp-server) 🔌 | GitHub's official MCP server: issues, PRs, code and Actions. | 🟣 OSS | 35.1k |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) 🔌 | GitHub's official MCP server: issues, PRs, code and Actions. | 🟣 OSS | 35.3k |
 | [GitLab](https://docs.gitlab.com/api) | Projects, issues and merge requests via REST/GraphQL. | 🟡 Free tier | — |
 | [Cloudflare MCP servers](https://github.com/cloudflare/mcp-server-cloudflare) 🔌 🎖️ | Official MCP servers for Workers, DNS, R2 and observability. | 🟣 OSS | 4.5k |
 | [AWS MCP Servers](https://github.com/awslabs/mcp) 🔌 🎖️ | Official MCP servers for AWS services and docs. | 🟣 OSS | 10k |
-| [Sentry MCP](https://github.com/getsentry/sentry-mcp) | Pull issues, errors and traces into an agent. | 🟣 OSS | 989 |
+| [Sentry MCP](https://github.com/getsentry/sentry-mcp) | Pull issues, errors and traces into an agent. | 🟣 OSS | 993 |
 | [Kubernetes MCP Server](https://github.com/containers/kubernetes-mcp-server) 🔌 | Native Go MCP server for Kubernetes and OpenShift. | 🟣 OSS | 2.3k |
-| [Context7](https://github.com/upstash/context7) 🔌 | Up-to-date library documentation for coding agents over MCP. | 🟣 OSS + Cloud | 66k |
+| [Context7](https://github.com/upstash/context7) 🔌 | Up-to-date library documentation for coding agents over MCP. | 🟣 OSS + Cloud | 66.4k |
 
 **Jump to:** [Developer utilities](#developer-utilities) (34) · [Cloud & DevOps servers](#cloud--devops-servers) (14) · [Git & commit tools](#git--commit-tools) (7) · [MCP server](#mcp-server) (70) · [More tools](#more-tools) (1)
 
@@ -24,9 +24,9 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [rea](https://github.com/morluto/rea) | Reverse-engineer anything with agents, from app behavior down to native binaries. | 🟣 OSS | 492.4k |
-| [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM token consumption by 60-90% on common dev commands. | 🟣 OSS | 89k |
-| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Interactive TLS-capable intercepting HTTP proxy for developers. | 🟣 OSS | 47.4k |
+| [rea](https://github.com/morluto/rea) | Reverse-engineer anything with agents, from app behavior down to native binaries. | 🟣 OSS | 499.6k |
+| [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that cuts LLM token consumption by 60-90% on common dev commands. | 🟣 OSS | 89.9k |
+| [mitmproxy](https://github.com/mitmproxy/mitmproxy) | Interactive TLS-capable intercepting HTTP proxy for developers. | 🟣 OSS | 47.6k |
 | [Pydantic](https://github.com/pydantic/pydantic) | Data validation in Python using type hints; core of most agent frameworks. | 🟣 OSS | 29.9k |
 | [rocketride-server](https://github.com/rocketride-org/rocketride-server) 🔌 | High-performance AI pipeline engine with a C++ core and 50+ Python-extensible nodes. Build, debug, and scale LLM workflows with 13+ model pr. | 🟣 OSS | 19.9k |
 | [tenacity](https://github.com/jd/tenacity) | Python retry library with exponential backoff for flaky LLM API calls. | 🟣 OSS | 8.8k |
@@ -34,11 +34,11 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [git-sim](https://github.com/initialcommit-com/git-sim) | Visual layer for Git to simulate, record, replay, and share entire Git workflows. | 🟣 OSS | 4.7k |
 | [kube-ps1](https://github.com/jonmosco/kube-ps1) | Shows Kubernetes prompt info in bash, fish, and zsh shells. | 🟣 OSS | 3.8k |
 | [codenotch](https://github.com/vinzdg/codenotch) | MacOS app that displays usage limits for various AI coding tools. | 🟣 OSS | 3.2k |
-| [git-ai](https://github.com/git-ai-project/git-ai) | A Git extension for tracking and managing AI-generated code in repositories. | 🟣 OSS | 3k |
+| [git-ai](https://github.com/git-ai-project/git-ai) | A Git extension for tracking and managing AI-generated code in repositories. | 🟣 OSS | 3.1k |
 | [readme-ai](https://github.com/eli64s/readme-ai) | AI-powered README file generator. | 🟣 OSS | 3k |
 | [lumen](https://github.com/jnsahaj/lumen) | A CLI tool for git diff viewing and AI-powered commit message generation. | 🟣 OSS | 2.9k |
-| [powerline-go](https://github.com/justjanne/powerline-go) | Low-latency shell prompt with powerline status theming, written in Go. | 🟣 OSS | 2.9k |
 | [wechat-cli](https://github.com/huohuoer/wechat-cli) | CLI tool to query local WeChat data for LLM integration. | 🟣 OSS | 2.9k |
+| [powerline-go](https://github.com/justjanne/powerline-go) | Low-latency shell prompt with powerline status theming, written in Go. | 🟣 OSS | 2.9k |
 | [rmux](https://github.com/Helvesec/rmux) | Universal Rust multiplexer to drive CLI or TUI apps from code. | 🟣 OSS | 2.7k |
 | [mito](https://github.com/mito-ds/mito) | JupyterLab extension with AI chat, autocomplete and spreadsheet for data analysis. | 🟣 OSS | 2.7k |
 | [ray-so](https://github.com/raycast/ray-so) | Tool for creating code snippets and managing AI prompts. | 🟣 OSS | 2.4k |
@@ -53,27 +53,27 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [nix-init](https://github.com/nix-community/nix-init) | Generate Nix packages from URLs with hash prefetching, dependency inference, license detection, and more. | 🟣 OSS | 1.5k |
 | [stamina](https://github.com/hynek/stamina) | Production-grade retry library for Python async and sync workloads. | 🟣 OSS | 1.5k |
 | [ai-data-extraction](https://github.com/sybil-solutions/ai-data-extraction) | Extract personal data history from cursor, codex, claude-code and windsurf. | 🟣 OSS | 1.4k |
-| [codingagentsessionsearch](https://github.com/Dicklesworthstone/coding_agent_session_search) | A TUI and CLI tool to index and search local coding agent session history across 30+ providers. | 🟣 OSS | 1.3k |
+| [codingagentsessionsearch](https://github.com/Dicklesworthstone/coding_agent_session_search) | A TUI and CLI tool to index and search local coding agent session history across 30+ providers. | 🟣 OSS | 1.4k |
 | [reverserai](https://github.com/mrphrazer/reverser_ai) | Automated reverse engineering assistance using local large language models on consumer hardware. | 🟣 OSS | 1.2k |
 | [ai-tools-mng](https://github.com/cubezhao/ai-tools-mng) | Cross-platform desktop app for managing multiple AI accounts and related services. | 🟣 OSS | 1.2k |
-| [aimock](https://github.com/CopilotKit/aimock) 🔌 | Mock server for LLM APIs, MCP, A2A, vector databases, and search in AI application testing. | 🟣 OSS | 1k |
+| [aimock](https://github.com/CopilotKit/aimock) 🔌 | Mock server for LLM APIs, MCP, A2A, vector databases, and search in AI application testing. | 🟣 OSS | 1.1k |
 | [TradingView-Machine-Learning-GUI](https://github.com/TreborNamor/TradingView-Machine-Learning-GUI) | Terminal-first TradingView strategy lab for backtesting and optimization. | 🟣 OSS | 1k |
 
 ## Cloud & DevOps servers
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [git-mcp](https://github.com/idosal/git-mcp) 🔌 | Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project. | 🟣 OSS | 8.5k |
+| [git-mcp](https://github.com/idosal/git-mcp) 🔌 | Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project. | 🟣 OSS | 8.6k |
 | [MobileBuildMCP](https://github.com/getsentry/MobileBuildMCP) 🔌 | A Model Context Protocol (MCP) server and CLI that provides tools for agent use when working on iOS and macOS projects. | 🟣 OSS | 6.6k |
-| [mcp-grafana](https://github.com/grafana/mcp-grafana) 🔌 🎖️ | MCP server for Grafana. | 🟣 OSS | 3.7k |
-| [gitlab-mcp](https://github.com/zereight/gitlab-mcp) 🔌 | MCP server for GitLab with 277 tools covering projects, merge requests, issues and pipelines. | 🟣 OSS | 2.1k |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana) 🔌 🎖️ | MCP server for Grafana. | 🟣 OSS | 3.8k |
+| [gitlab-mcp](https://github.com/zereight/gitlab-mcp) 🔌 | MCP server for GitLab with 277 tools covering projects, merge requests, issues and pipelines. | 🟣 OSS | 2.2k |
 | [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) 🔌 | MCP server for Azure DevOps from Microsoft. | 🟣 OSS | 2.1k |
+| [colab-mcp](https://github.com/googlecolab/colab-mcp) 🔌 | MCP server for interacting with Google Colab. | 🟣 OSS | 1.9k |
 | [cve-mcp-server](https://github.com/mukul975/cve-mcp-server) 🔌 | MCP server with 27 security intelligence tools covering CVE, EPSS, CISA KEV and MITRE ATT&CK. | 🟣 OSS | 1.8k |
-| [colab-mcp](https://github.com/googlecolab/colab-mcp) 🔌 | MCP server for interacting with Google Colab. | 🟣 OSS | 1.7k |
 | [mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) 🔌 | MCP Server for kubernetes management commands. | 🟣 OSS | 1.6k |
 | [terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) 🔌 🎖️ | MCP server for Terraform that lets agents work with Infrastructure as Code. | 🟣 OSS | 1.6k |
+| [unifi-mcp](https://github.com/sirkirby/unifi-mcp) 🔌 | MCP servers exposing UniFi Network, Protect, and Access APIs to AI agents. | 🟣 OSS | 1.3k |
 | [iot-dc3](https://github.com/pnoker/iot-dc3) 🔌 | Industrial IoT runtime with protocol drivers and MCP tool gateway for AI agent device interaction. | 🟣 OSS | 1.3k |
-| [unifi-mcp](https://github.com/sirkirby/unifi-mcp) 🔌 | MCP servers exposing UniFi Network, Protect, and Access APIs to AI agents. | 🟣 OSS | 1.2k |
 | [CloudBase-AI-Toolkit](https://github.com/TencentCloudBase/CloudBase-AI-ToolKit) 🔌 | Backend for AI coding agents on CloudBase: database, auth, functions, and MCP. | 🟣 OSS | 1.2k |
 | [ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) 🔌 | MCP server that provides SSH-based remote access for agents. | 🟣 OSS | 1.1k |
 | [mcp-aiven](https://github.com/Aiven-Open/mcp-aiven) 🔌 🎖️ | Model Context Protocol server for Aiven. | 🟣 OSS | 28 |
@@ -85,7 +85,7 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [lazygit](https://github.com/jesseduffield/lazygit) | Terminal UI for reviewing what your agent just did to git. | 🟣 OSS | 84.4k |
 | [aicommits](https://github.com/Nutlope/aicommits) | Write git commit messages with AI. | 🟣 OSS | 9.1k |
 | [opencommit](https://github.com/di-sukharev/opencommit) | Generate commit messages with an LLM. | 🟣 OSS | 7.6k |
-| [sem](https://github.com/Ataraxy-Labs/sem) | Entity-level diffs, blame and impact analysis on top of git, built for coding agents. | 🟣 OSS | 3.5k |
+| [sem](https://github.com/Ataraxy-Labs/sem) | Entity-level diffs, blame and impact analysis on top of git, built for coding agents. | 🟣 OSS | 3.7k |
 | [gitin](https://github.com/isacikgoz/gitin) | Terminal-based commit, branch, and workdir explorer for Git repositories. | 🟣 OSS | 1.9k |
 | [gitstatus](https://github.com/romkatv/gitstatus) | High-performance Git status collector for Bash and Zsh prompt themes. | 🟣 OSS | 1.8k |
 | [weave](https://github.com/Ataraxy-Labs/weave) | An entity-level git merge driver that resolves conflicts when independent agents edit the same file. | 🟣 OSS | 1.4k |
@@ -96,13 +96,13 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 |------|--------------|---------|---------:|
 | [mcpProxy](https://github.com/JetBrains/mcpProxy) 🔌 🎖️ | Work with JetBrains IDEs such as IntelliJ, PyCharm, WebStorm and Android Studio. | 🟣 OSS | 962 |
 | [next-devtools-mcp](https://github.com/vercel/next-devtools-mcp) 🔌 🎖️ | Next.js runtime diagnostics, route inspection, dev server logs, docs search and upgrade guides for coding agents. | 🟣 OSS | 836 |
-| [gk-cli](https://github.com/gitkraken/gk-cli) 🔌 🎖️ | GitKraken CLI with an MCP server wrapping GitKraken APIs as well as Jira, GitHub, GitLab and more. | 🟣 OSS | 474 |
+| [gk-cli](https://github.com/gitkraken/gk-cli) 🔌 🎖️ | GitKraken CLI with an MCP server wrapping GitKraken APIs as well as Jira, GitHub, GitLab and more. | 🟣 OSS | 472 |
 | [Opik-MCP](https://github.com/comet-ml/opik-mcp) 🔌 🎖️ | Use natural language to explore LLM observability, traces, and monitoring data captured by Opik. | 🟣 OSS | 226 |
-| [hub-mcp](https://github.com/docker/hub-mcp) 🔌 🎖️ | Interact with Docker Hub: repositories, search and Docker Hardened Images. | 🟣 OSS | 173 |
-| [alibaba-cloud-ops-mcp-server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) 🔌 🎖️ | Operate Alibaba Cloud resources, including ECS, Cloud Monitor, OOS and other widely used cloud products. | 🟣 OSS | 137 |
-| [gitwarren-app](https://github.com/klarluft/gitwarren-app) 🔌 🎖️ | Local code review for you and your coding agent: the agent opens a review of its changes, you comment on lines, it replies and resolves. Reads the git worktree directly… | 🟣 OSS | 121 |
-| [hyperiux-components](https://github.com/Hyperiux-Immersion-Labs/hyperiux-components) 🔌 🎖️ | Browse and search Hyperiux Vault React/Next.js animation and interaction effects, with dependencies, changelogs, install commands and source code. | 🟣 OSS | 117 |
-| [globalping-mcp-server](https://github.com/jsdelivr/globalping-mcp-server) 🔌 🎖️ | Run ping, traceroute, mtr, HTTP and DNS measurements from locations around the world via Globalping. | 🟣 OSS | 68 |
+| [hub-mcp](https://github.com/docker/hub-mcp) 🔌 🎖️ | Interact with Docker Hub: repositories, search and Docker Hardened Images. | 🟣 OSS | 174 |
+| [alibaba-cloud-ops-mcp-server](https://github.com/aliyun/alibaba-cloud-ops-mcp-server) 🔌 🎖️ | Operate Alibaba Cloud resources, including ECS, Cloud Monitor, OOS and other widely used cloud products. | 🟣 OSS | 139 |
+| [gitwarren-app](https://github.com/klarluft/gitwarren-app) 🔌 🎖️ | Local code review for you and your coding agent: the agent opens a review of its changes, you comment on lines, it replies and resolves. Reads the git worktree directly… | 🟣 OSS | 122 |
+| [hyperiux-components](https://github.com/Hyperiux-Immersion-Labs/hyperiux-components) 🔌 🎖️ | Browse and search Hyperiux Vault React/Next.js animation and interaction effects, with dependencies, changelogs, install commands and source code. | 🟣 OSS | 122 |
+| [globalping-mcp-server](https://github.com/jsdelivr/globalping-mcp-server) 🔌 🎖️ | Run ping, traceroute, mtr, HTTP and DNS measurements from locations around the world via Globalping. | 🟣 OSS | 70 |
 | [buildkite-mcp-server](https://github.com/buildkite/buildkite-mcp-server) 🔌 🎖️ | Buildkite: create pipelines, diagnose and fix failures, trigger builds, monitor job queues and more. | 🟣 OSS | 57 |
 | [b2-mcp](https://github.com/backblaze-labs/b2-mcp) 🔌 🎖️ | Manage Backblaze B2 buckets, files, keys, Object Lock and S3-compatible storage. | 🟣 OSS | 50 |
 | [argot](https://github.com/get-tmonier/argot) 🔌 🎖️ | Checks agent-written code against the repo's git-history patterns, flagging foreign dependencies, reinvented functions, misplaced code and gamed tests. | 🟣 OSS | 48 |
@@ -113,14 +113,14 @@ Git hosting, cloud platforms, CI, monitoring and terminals.
 | [apisix-mcp](https://github.com/api7/apisix-mcp) 🔌 🎖️ | Query and manage all resources in Apache APISIX. | 🟣 OSS | 38 |
 | [codelogic-mcp-server](https://github.com/CodeLogicIncEngineering/codelogic-mcp-server) 🔌 🎖️ | CodeLogic code dependency analytics, architectural risk analysis and impact assessment. | 🟣 OSS | 37 |
 | [dynatrace-managed-mcp](https://github.com/dynatrace-oss/dynatrace-managed-mcp) 🔌 🎖️ | Query problems, logs, events, SLOs, security insights and performance metrics from self-hosted Dynatrace Managed environments. | 🟣 OSS | 36 |
-| [code-context](https://github.com/infino-ai/code-context) 🔌 🎖️ | Local code search for coding agents: hybrid keyword and semantic search with SQL relevance ranking over a plain-file index. | 🟣 OSS | 31 |
+| [code-context](https://github.com/infino-ai/code-context) 🔌 🎖️ | Local code search for coding agents: hybrid keyword and semantic search with SQL relevance ranking over a plain-file index. | 🟣 OSS | 32 |
 | [localstack-mcp-server](https://github.com/localstack/localstack-mcp-server) 🔌 🎖️ | Manage LocalStack local AWS environments: lifecycle operations, infrastructure deployments, log analysis, fault injection and state management. | 🟣 OSS | 30 |
 | [mcp-cyclops](https://github.com/cyclops-ui/mcp-cyclops) 🔌 🎖️ | Manage Kubernetes resources through the Cyclops abstraction. | 🟣 OSS | 30 |
 | [dvera-plugin](https://github.com/SuresoftTechnologies/dvera-plugin) 🔌 🎖️ | Drives Controller Tester (CT) C/C++ verification: project setup, analysis, test generation and execution, statement/branch/MC-DC coverage and report export. | 🟣 OSS | 27 |
 | [currents-mcp](https://github.com/currents-dev/currents-mcp) 🔌 🎖️ | Fix Playwright test failures reported to Currents. | 🟣 OSS | 22 |
 | [liveblocks-mcp-server](https://github.com/liveblocks/liveblocks-mcp-server) 🔌 🎖️ | Create, modify and delete Liveblocks rooms, threads, comments, notifications and more, with read access to Storage and Yjs. | 🟣 OSS | 20 |
+| [tugport](https://github.com/backmeupplz/tugport) 🔌 🎖️ | Self-hosted deploy platform in one Rust binary with a built-in MCP endpoint: agents with scoped API keys deploy, roll back, read logs and manage env, domains, databases… | 🟣 OSS | 20 |
 | [esp-rainmaker-mcp](https://github.com/espressif/esp-rainmaker-mcp) 🔌 🎖️ | Manage and control ESP RainMaker devices. | 🟣 OSS | 19 |
-| [tugport](https://github.com/backmeupplz/tugport) 🔌 🎖️ | Self-hosted deploy platform in one Rust binary with a built-in MCP endpoint: agents with scoped API keys deploy, roll back, read logs and manage env, domains, databases… | 🟣 OSS | 18 |
 | [firefly-mcp](https://github.com/gofireflyio/firefly-mcp) 🔌 🎖️ | Discover, manage and codify cloud resources with Firefly. | 🟣 OSS | 16 |
 | [bestax](https://github.com/allxsmith/bestax) 🔌 🎖️ | Gives agents props, examples and CSS variables for the Bestax React component library (Bulma v1). Runs offline. | 🟣 OSS | 15 |
 | [plunger](https://github.com/metamug/plunger) 🔌 🎖️ | See what your AI agent actually sent to your API. Sends HTTP requests safely (undefined {{variables}} are refused, secrets are filled in by name and masked) and records… | 🟣 OSS | 12 |

@@ -22,10 +22,10 @@ Geocoding, routing, weather and travel data.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [geolens](https://github.com/geolens-io/geolens) 🔌 🎖️ | Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS. | 🟣 OSS | 332 |
+| [geolens](https://github.com/geolens-io/geolens) 🔌 🎖️ | Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS. | 🟣 OSS | 333 |
 | [mcp-server-iplocate](https://github.com/iplocate/mcp-server-iplocate) 🔌 🎖️ | Look up IP geolocation and network information, detect proxies and VPNs, and find abuse contacts using IPLocate.io. | 🟣 OSS | 20 |
 | [campertunity/mcp-server](https://github.com/campertunity/mcp-server) 🔌 🎖️ | Search campgrounds worldwide on Campertunity, check availability and get booking links. | 🟣 OSS | 17 |
-| [gondola-mcp](https://github.com/gondola-ai/gondola-mcp) 🔌 🎖️ | Cash and award (points) rates side by side for hotels, flights and rental cars, with cents-per-point valuations, loyalty balances, rate alerts and booking. | 🟣 OSS | 11 |
+| [gondola-mcp](https://github.com/gondola-ai/gondola-mcp) 🔌 🎖️ | Cash and award (points) rates side by side for hotels, flights and rental cars, with cents-per-point valuations, loyalty balances, rate alerts and booking. | 🟣 OSS | 13 |
 | [luxembourg-mcp](https://github.com/amirdaraee/luxembourg-mcp) 🔌 🎖️ | Luxembourg public data: laws, statistics, live parking and traffic, weather alerts, environment, parliament, geodata, GTFS stops and the open-data catalogue. | 🟣 OSS | 9 |
 | [gridpin](https://github.com/gridpin/gridpin) 🔌 🎖️ | Offline geocoding and reverse geocoding from one local file per country (BR, DE, ES, FR, IT, NL, RS); no API key, queries stay on the machine. | 🟣 OSS | 8 |
 | [ipgeolocation-io-mcp](https://github.com/IPGeolocation/ipgeolocation-io-mcp) 🔌 🎖️ | Official IPGeolocation.io MCP server with 17 tools for IP geolocation, company information, ASN and network data, IP security (VPN, proxy, Tor, bot, hosting and spam… | 🟣 OSS | 6 |

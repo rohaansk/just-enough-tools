@@ -11,10 +11,10 @@ Store and search embeddings for retrieval and long-term memory.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Pinecone](https://www.pinecone.io) | Fully managed serverless vector database. | 🟡 Free tier | — |
-| [Qdrant](https://github.com/qdrant/qdrant) | High-performance vector search engine in Rust. | 🟣 OSS + Cloud | 35.9k |
+| [Qdrant](https://github.com/qdrant/qdrant) | High-performance vector search engine in Rust. | 🟣 OSS + Cloud | 36k |
 | [Weaviate](https://github.com/weaviate/weaviate) | Vector database with hybrid search and built-in vectorizers. | 🟣 OSS + Cloud | 17k |
-| [Chroma](https://github.com/chroma-core/chroma) | Simple embedding database for AI apps. | 🟣 OSS + Cloud | 29.8k |
-| [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database built for scale. | 🟣 OSS + Cloud | 46.8k |
+| [Chroma](https://github.com/chroma-core/chroma) | Simple embedding database for AI apps. | 🟣 OSS + Cloud | 29.9k |
+| [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database built for scale. | 🟣 OSS + Cloud | 46.9k |
 | [pgvector](https://github.com/pgvector/pgvector) | Vector similarity search inside Postgres. | 🟣 OSS | 24k |
 | [LanceDB](https://github.com/lancedb/lancedb) | Embedded, serverless multimodal vector database. | 🟣 OSS + Cloud | 12.1k |
 
@@ -24,7 +24,7 @@ Store and search embeddings for retrieval and long-term memory.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [zvec](https://github.com/alibaba/zvec) | A lightweight, lightning-fast, in-process vector database. | 🟣 OSS | 16.3k |
+| [zvec](https://github.com/alibaba/zvec) | A lightweight, lightning-fast, in-process vector database. | 🟣 OSS | 16.4k |
 | [sqlite-vec](https://github.com/asg017/sqlite-vec) | SQLite extension that adds vector search and runs anywhere SQLite does. | 🟣 OSS | 8.3k |
 | [infinity](https://github.com/infiniflow/infinity) | AI-native database for LLM applications with vector and full-text search. | 🟣 OSS | 4.8k |
 | [objectbox-java](https://github.com/objectbox/objectbox-java) | On-device database for Android and JVM with vector search. | 🟣 OSS | 4.6k |
@@ -32,8 +32,8 @@ Store and search embeddings for retrieval and long-term memory.
 | [pgvectorscale](https://github.com/timescale/pgvectorscale) | Postgres extension adding DiskANN vector search to complement pgvector. | 🟣 OSS | 3.2k |
 | [vearch](https://github.com/vearch/vearch) | Distributed vector search for AI-native applications. | 🟣 OSS | 2.3k |
 | [VexDB-Lite](https://github.com/VexDB-THU/VexDB-Lite) | A cross-platform vector database integrable into existing applications. | 🟣 OSS | 2.3k |
-| [kividb](https://github.com/kividbio/kividb) | High-performance Redis alternative with built-in full-text and vector search. | 🟣 OSS | 2.1k |
-| [VectorChord](https://github.com/supervc-stack/VectorChord) | Disk-friendly vector search extension for Postgres, successor to pgvecto.rs. | 🟣 OSS | 1.9k |
+| [VectorChord](https://github.com/supervc-stack/VectorChord) | Disk-friendly vector search extension for Postgres, successor to pgvecto.rs. | 🟣 OSS | 1.8k |
+| [kividb](https://github.com/kividbio/kividb) | High-performance Redis alternative with built-in full-text and vector search. | 🟣 OSS | 1.8k |
 | [vald](https://github.com/vdaas/vald) | Vald: a highly scalable distributed vector search engine. | 🟣 OSS | 1.7k |
 | [dingo](https://github.com/dingodb/dingo) | A multi-modal vector database supporting upserts and vector queries. | 🟣 OSS | 1.7k |
 | [ColiVara](https://github.com/tjmlabs/ColiVara) | Stores, searches, and retrieves documents by visual embedding using vision models instead of text chunking. | 🟣 OSS | 1.5k |
@@ -63,6 +63,6 @@ Store and search embeddings for retrieval and long-term memory.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) 🔌 🎖️ | Official MCP server for Pinecone indexes and docs. | 🟡 Free tier | 72 |
+| [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) 🔌 🎖️ | Official MCP server for Pinecone indexes and docs. | 🟡 Free tier | 73 |
 | [Azure AI Search](https://azure.microsoft.com/products/ai-services/ai-search) | Enterprise search with vector + hybrid capabilities. | — | — |
 | [turbopuffer](https://turbopuffer.com) | Serverless vector and full-text search built on object storage. | 🔵 Paid | — |

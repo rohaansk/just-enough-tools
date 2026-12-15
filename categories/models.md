@@ -11,10 +11,10 @@ LLM APIs, routers, gateways, local runners and open models.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [OpenRouter](https://openrouter.ai) | One API for hundreds of models with fallbacks and routing. | 🔵 Paid | — |
-| [LiteLLM](https://github.com/BerriAI/litellm) | Call 100+ LLM APIs in OpenAI format; proxy with budgets. | 🟣 OSS | 64.7k |
-| [Ollama](https://github.com/ollama/ollama) | Run open models locally with one command. | 🟣 OSS | 189.5k |
-| [vLLM](https://github.com/vllm-project/vllm) | High-throughput LLM serving engine. | 🟣 OSS | 98.4k |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ on almost any hardware. | 🟣 OSS | 138k |
+| [LiteLLM](https://github.com/BerriAI/litellm) | Call 100+ LLM APIs in OpenAI format; proxy with budgets. | 🟣 OSS | 65k |
+| [Ollama](https://github.com/ollama/ollama) | Run open models locally with one command. | 🟣 OSS | 190.2k |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput LLM serving engine. | 🟣 OSS | 98.8k |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ on almost any hardware. | 🟣 OSS | 139.2k |
 | [Groq](https://groq.com) | Very fast inference for open models. | 🟡 Free tier | — |
 | [Portkey Gateway](https://github.com/Portkey-AI/gateway) | AI gateway with routing, retries and guardrails. | 🟣 OSS + Cloud | 13.5k |
 
@@ -24,93 +24,93 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Strata](https://github.com/Niko1221/Strata) | One-click local inference engine for Qwen models with OpenAI and Anthropic APIs. | 🟣 OSS | 56k |
-| [colibri](https://github.com/JustVugg/colibri) | Pure C inference engine that runs large mixture-of-experts models by streaming experts from disk. | 🟣 OSS | 55.2k |
-| [LocalAI](https://github.com/mudler/LocalAI) | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. | 🟣 OSS | 50.7k |
-| [exo](https://github.com/exo-explore/exo) | Run frontier AI models locally across a cluster of everyday devices. | 🟣 OSS | 48.7k |
-| [airllm](https://github.com/lyogavin/airllm) | AirLLM 70B inference with single 4GB GPU. | 🟣 OSS | 44k |
-| [BitNet](https://github.com/microsoft/BitNet) | Official inference framework for 1-bit LLMs. | 🟣 OSS | 42.7k |
-| [sglang](https://github.com/sgl-project/sglang) | Fast serving with structured generation and prefix caching. | 🟣 OSS | 39.5k |
+| [Strata](https://github.com/Niko1221/Strata) | One-click local inference engine for Qwen models with OpenAI and Anthropic APIs. | 🟣 OSS | 63.6k |
+| [colibri](https://github.com/JustVugg/colibri) | Pure C inference engine that runs large mixture-of-experts models by streaming experts from disk. | 🟣 OSS | 56.4k |
+| [LocalAI](https://github.com/mudler/LocalAI) | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. | 🟣 OSS | 50.9k |
+| [exo](https://github.com/exo-explore/exo) | Run frontier AI models locally across a cluster of everyday devices. | 🟣 OSS | 48.8k |
+| [airllm](https://github.com/lyogavin/airllm) | AirLLM 70B inference with single 4GB GPU. | 🟣 OSS | 44.3k |
+| [BitNet](https://github.com/microsoft/BitNet) | Official inference framework for 1-bit LLMs. | 🟣 OSS | 42.9k |
+| [sglang](https://github.com/sgl-project/sglang) | Fast serving with structured generation and prefix caching. | 🟣 OSS | 39.8k |
 | [Qwen3.6-Plus](https://github.com/QwenLM/Qwen3) | Qwen3 is the large language model series developed by Qwen team, Alibaba Cloud. | 🟣 OSS | 27.8k |
-| [Llamafile](https://github.com/mozilla-ai/llamafile) | Distribute and run LLMs with a single file. | 🟣 OSS | 26.8k |
-| [ds4](https://github.com/antirez/ds4) | Local inference engine for DeepSeek 4 on Metal, CUDA and ROCm. | 🟣 OSS | 24.5k |
+| [Llamafile](https://github.com/mozilla-ai/llamafile) | Distribute and run LLMs with a single file. | 🟣 OSS | 26.9k |
+| [ds4](https://github.com/antirez/ds4) | Local inference engine for DeepSeek 4 on Metal, CUDA and ROCm. | 🟣 OSS | 24.6k |
 | [mlc-llm](https://github.com/mlc-ai/mlc-llm) | Universal LLM Deployment Engine with ML Compilation. | 🟣 OSS | 23.5k |
-| [candle](https://github.com/huggingface/candle) | Minimalist ML framework for Rust with CUDA and inference support. | 🟣 OSS | 21.6k |
+| [candle](https://github.com/huggingface/candle) | Minimalist ML framework for Rust with CUDA and inference support. | 🟣 OSS | 21.5k |
 | [gpt-oss](https://github.com/openai/gpt-oss) | Open-weight gpt-oss-120b and gpt-oss-20b language models from OpenAI. | 🟣 OSS | 20.6k |
-| [ktransformers](https://github.com/kvcache-ai/ktransformers) | CPU-GPU heterogeneous inference for giant MoE models on modest hardware. | 🟣 OSS | 19.7k |
-| [FreeToken](https://github.com/FlashML-org/FreeToken) | Datacenter-scale model serving on your desktop for massive local models. | 🟣 OSS | 17.9k |
+| [ktransformers](https://github.com/kvcache-ai/ktransformers) | CPU-GPU heterogeneous inference for giant MoE models on modest hardware. | 🟣 OSS | 19.8k |
+| [magnitude](https://github.com/magnitudedev/magnitude) | Agent inference engine that tunes its kernels to your hardware. | 🟣 OSS | 19.7k |
+| [FreeToken](https://github.com/FlashML-org/FreeToken) | Datacenter-scale model serving on your desktop for massive local models. | 🟣 OSS | 18k |
 | [Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder) | Open-weights code language model series from the Qwen team. | 🟣 OSS | 16.9k |
-| [burn](https://github.com/tracel-ai/burn) | Next-generation deep learning framework for Rust: flexible and portable. | 🟣 OSS | 16.4k |
-| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | NVIDIA's official optimized inference engine for LLMs on CUDA GPUs. | 🟣 OSS | 15.2k |
-| [tvm](https://github.com/apache/tvm) | An open machine learning compiler framework. | 🟣 OSS | 13.9k |
+| [burn](https://github.com/tracel-ai/burn) | Next-generation deep learning framework for Rust: flexible and portable. | 🟣 OSS | 16.5k |
+| [TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | NVIDIA's official optimized inference engine for LLMs on CUDA GPUs. | 🟣 OSS | 15.3k |
+| [tvm](https://github.com/apache/tvm) | An open machine learning compiler framework. | 🟣 OSS | 14k |
 | [OpenLLM](https://github.com/bentoml/OpenLLM) | Run any open-source LLMs, such as DeepSeek and Llama, as OpenAI compatible API endpoint in the cloud. | 🟣 OSS | 12.6k |
-| [magnitude](https://github.com/magnitudedev/magnitude) | Agent inference engine that tunes its kernels to your hardware. | 🟣 OSS | 11.6k |
 | [llama-cpp-python](https://github.com/abetlen/llama-cpp-python) | Python bindings for llama.cpp with an OpenAI-compatible API server. | 🟣 OSS | 10.7k |
 | [PowerInfer](https://github.com/Tiiny-AI/PowerInfer) | High-speed LLM serving for local deployment on consumer GPUs. | 🟣 OSS | 9.9k |
 | [ChatRWKV](https://github.com/BlinkDL/ChatRWKV) | Open-source ChatGPT-style chatbot powered by the RWKV RNN language model. | 🟣 OSS | 9.5k |
 | [oneflow](https://github.com/Oneflow-Inc/oneflow) | Deep learning framework designed for scalability and efficiency. | 🟣 OSS | 9.4k |
-| [vllm-omni](https://github.com/vllm-project/vllm-omni) | Framework for efficient inference with omni-modality models. | 🟣 OSS | 8.2k |
+| [vllm-omni](https://github.com/vllm-project/vllm-omni) | Framework for efficient inference with omni-modality models. | 🟣 OSS | 8.4k |
 | [mistral.rs](https://github.com/EricLBuehler/mistral.rs) | Fast, flexible LLM inference engine in Rust with an OpenAI-compatible API. | 🟣 OSS | 7.9k |
-| [Mooncake](https://github.com/kvcache-ai/Mooncake) | KVCache-centric disaggregated LLM serving platform behind Moonshot AI's Kimi. | 🟣 OSS | 7.2k |
+| [Mooncake](https://github.com/kvcache-ai/Mooncake) | KVCache-centric disaggregated LLM serving platform behind Moonshot AI's Kimi. | 🟣 OSS | 7.3k |
+| [basalt](https://github.com/jesdga95/basalt) | A local inference engine optimized for NVIDIA Blackwell GPUs. | 🟣 OSS | 7.1k |
 | [gemma.cpp](https://github.com/google/gemma.cpp) | Lightweight standalone C++ inference engine for Google's Gemma models. | 🟣 OSS | 7.1k |
-| [llama-swap](https://github.com/mostlygeek/llama-swap) | Reliably hot-swap models behind any OpenAI-compatible local server. | 🟣 OSS | 6.4k |
-| [shimmy](https://github.com/Michael-A-Kuykendall/shimmy) | Pure-Rust WebGPU inference engine, GGUF-native and OpenAI-API compatible. | 🟣 OSS | 6k |
+| [llama-swap](https://github.com/mostlygeek/llama-swap) | Reliably hot-swap models behind any OpenAI-compatible local server. | 🟣 OSS | 6.5k |
+| [shimmy](https://github.com/Michael-A-Kuykendall/shimmy) | Pure-Rust WebGPU inference engine, GGUF-native and OpenAI-API compatible. | 🟣 OSS | 6.1k |
 | [lms](https://github.com/lmstudio-ai/lms) | CLI for LM Studio's local model server. | 🟣 OSS | 5.5k |
+| [audio.cpp](https://github.com/0xShug0/audio.cpp) | Pure C++ inference engine for audio models, built on ggml. | 🟣 OSS | 4.8k |
 | [xla](https://github.com/openxla/xla) | A machine learning compiler for GPUs, CPUs, and ML accelerators. | 🟣 OSS | 4.7k |
 | [exllamav2](https://github.com/turboderp-org/exllamav2) | A fast inference library for running LLMs locally on modern consumer-class GPUs. | 🟣 OSS | 4.7k |
-| [audio.cpp](https://github.com/0xShug0/audio.cpp) | Pure C++ inference engine for audio models, built on ggml. | 🟣 OSS | 4.6k |
+| [Qwen3.8](https://github.com/QwenLM/Qwen3.8) | Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group. | 🟣 OSS | 4.6k |
 | [zml](https://github.com/zml/zml) | Compiler for AI models across any hardware. | 🟣 OSS | 4.5k |
-| [Qwen3.8](https://github.com/QwenLM/Qwen3.8) | Qwen3.8 is the large language model series developed by Qwen team, Alibaba Group. | 🟣 OSS | 4.5k |
 | [GLM-4.5](https://github.com/zai-org/GLM-4.5) | Open foundation model focused on agentic, reasoning, and coding capabilities. | 🟣 OSS | 4.4k |
+| [project-maya](https://github.com/mw00/project-maya) | Inference engine and API server for running large MoE models privately on one to 16 GPUs. | 🟣 OSS | 4k |
 | [smollm](https://github.com/huggingface/smollm) | Collection of small language and vision models. | 🟣 OSS | 4k |
-| [basalt](https://github.com/jesdga95/basalt) | A local inference engine optimized for NVIDIA Blackwell GPUs. | 🟣 OSS | 3.9k |
-| [project-maya](https://github.com/mw00/project-maya) | Inference engine and API server for running large MoE models privately on one to 16 GPUs. | 🟣 OSS | 3.8k |
 | [FastDeploy](https://github.com/PaddlePaddle/FastDeploy) | High-performance inference and deployment toolkit for LLMs and VLMs. | 🟣 OSS | 3.7k |
+| [ninfer](https://github.com/Neroued/ninfer) | High-performance single-GPU inference for selected models. | 🟣 OSS | 3.6k |
+| [ikllama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | Fork of llama.cpp with state-of-the-art quantization formats and faster inference. | 🟣 OSS | 3.6k |
 | [optimum](https://github.com/huggingface/optimum) | Hardware optimization tools to accelerate inference and training of Transformers and Diffusers. | 🟣 OSS | 3.5k |
-| [ninfer](https://github.com/Neroued/ninfer) | High-performance single-GPU inference for selected models. | 🟣 OSS | 3.5k |
-| [ikllama.cpp](https://github.com/ikawrakow/ik_llama.cpp) | Fork of llama.cpp with state-of-the-art quantization formats and faster inference. | 🟣 OSS | 3.5k |
-| [distributed-llama](https://github.com/b4rtaz/distributed-llama) | Distributed LLM inference that clusters home devices to run larger models faster. | 🟣 OSS | 3.1k |
+| [distributed-llama](https://github.com/b4rtaz/distributed-llama) | Distributed LLM inference that clusters home devices to run larger models faster. | 🟣 OSS | 3.2k |
 | [cake](https://github.com/evilsocket/cake) | Distributed inference for mobile, desktop and server. | 🟣 OSS | 3.1k |
 | [ramalama](https://github.com/containers/ramalama) | Serve local AI models through familiar container workflows, from any model source. | 🟣 OSS | 3.1k |
 | [luminal](https://github.com/luminal-ai/luminal) | Fast ML inference library written in Rust. | 🟣 OSS | 3.1k |
-| [lucebox](https://github.com/Luce-Org/lucebox) | Speculative LLM inference server tuned for heterogeneous hardware and consumer GPUs. | 🟣 OSS | 3k |
+| [lucebox](https://github.com/Luce-Org/lucebox) | Speculative LLM inference server tuned for heterogeneous hardware and consumer GPUs. | 🟣 OSS | 3.1k |
 | [TensorRT](https://github.com/pytorch/TensorRT) | Compiler that speeds up PyTorch models on NVIDIA GPUs using TensorRT. | 🟣 OSS | 3k |
 | [chitu](https://github.com/thu-pacman/chitu) | High-performance LLM inference framework focused on efficiency, flexibility and availability. | 🟣 OSS | 3k |
 | [HyperQwen](https://github.com/syv-ai/HyperQwen) | Serves large Qwen models quickly on consumer 24 GB GPUs. | 🟣 OSS | 2.9k |
 | [xDiT](https://github.com/xdit-project/xDiT) | Scalable inference engine for Diffusion Transformers with massive parallelism support. | 🟣 OSS | 2.8k |
 | [ml-ane-transformers](https://github.com/apple-aiml-research/ml-ane-transformers) | Transformer architecture implementation optimized for Apple Neural Engine. | 🟣 OSS | 2.8k |
-| [ort](https://github.com/pykeio/ort) | Fast ML inference and training for ONNX models in Rust. | 🟣 OSS | 2.6k |
+| [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | Run large AI models on your own PC with OpenAI/Anthropic API on localhost. | 🟣 OSS | 2.7k |
+| [ort](https://github.com/pykeio/ort) | Fast ML inference and training for ONNX models in Rust. | 🟣 OSS | 2.7k |
 | [sqliteai/warp](https://github.com/sqliteai/warp) | Embeddable C inference engine streaming model weights from NVMe to run large models beyond RAM. | 🟣 OSS | 2.6k |
 | [DirectML](https://github.com/microsoft/DirectML) | High-performance, hardware-accelerated DirectX 12 library for machine learning. | 🟣 OSS | 2.6k |
 | [kalosm](https://github.com/floneum/kalosm) | Rust library for running controllable, local pre-trained AI models. | 🟣 OSS | 2.2k |
-| [PolyStrata](https://github.com/simplexai-labs/PolyStrata) | Run large AI models on your own PC with OpenAI/Anthropic API on localhost. | 🟣 OSS | 2.2k |
+| [sglang-omni](https://github.com/sgl-project/sglang-omni) | High-performance serving framework for audio and unified multimodal models. | 🟣 OSS | 2.2k |
 | [llama2.mojo](https://github.com/tairov/llama2.mojo) | Llama 2 inference in a single file of pure Mojo. | 🟣 OSS | 2.1k |
-| [sglang-omni](https://github.com/sgl-project/sglang-omni) | High-performance serving framework for audio and unified multimodal models. | 🟣 OSS | 2k |
+| [exllamav3](https://github.com/turboderp-org/exllamav3) | Optimized quantization and inference library for LLMs on consumer GPUs. | 🟣 OSS | 2k |
 | [onediff](https://github.com/siliconflow/onediff) | An out-of-the-box acceleration library for diffusion models. | 🟣 OSS | 2k |
-| [exllamav3](https://github.com/turboderp-org/exllamav3) | Optimized quantization and inference library for LLMs on consumer GPUs. | 🟣 OSS | 1.9k |
 | [TileRT](https://github.com/tile-ai/TileRT) | Tile-based runtime for ultra-low-latency LLM inference. | 🟣 OSS | 1.9k |
 | [local-llm](https://github.com/jamesob/local-llm) | Practical notes and scripts for running LLMs locally. | 🟣 OSS | 1.9k |
-| [local-studio](https://github.com/sybil-solutions/local-studio) | Control panel for local vLLM, SGLang, llama.cpp, and exllamav3 servers. | 🟣 OSS | 1.9k |
 | [StartLux-Decision](https://github.com/StartLuxLabs/StartLux-Decision) | Open decision models for calibrated probability outputs and lightweight reasoning. | 🟣 OSS | 1.9k |
-| [gollama](https://github.com/sammcj/gollama) | Terminal manager for your Ollama models, written in Go. | 🟣 OSS | 1.9k |
+| [local-studio](https://github.com/sybil-solutions/local-studio) | Control panel for local vLLM, SGLang, llama.cpp, and exllamav3 servers. | 🟣 OSS | 1.9k |
+| [gollama](https://github.com/sammcj/gollama) 🗄️ | Terminal manager for your Ollama models, written in Go. | 🟣 OSS | 1.9k |
 | [Vitis-AI](https://github.com/Xilinx/Vitis-AI) | Xilinx's development stack for AI inference on Xilinx hardware platforms. | 🟣 OSS | 1.8k |
 | [rknn-llm](https://github.com/airockchip/rknn-llm) | LLM inference on Rockchip NPU using RKNN toolkit. | 🟣 OSS | 1.8k |
 | [nobodywho](https://github.com/nobodywho-ooo/nobodywho) | Inference engine for running LLMs locally and efficiently on any device. | 🟣 OSS | 1.7k |
 | [paddler](https://github.com/intentee/paddler) | Open-source LLM and VLM load balancer for self-hosting at scale. | 🟣 OSS | 1.7k |
+| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | VLLM fork for LLM inference focused on NVIDIA V100 (SM70) GPUs. | 🟣 OSS | 1.7k |
+| [kvmem](https://github.com/kvmem/kvmem) | Virtualizes KV memory across inference backends for ultra-long-context local AI. | 🟣 OSS | 1.7k |
 | [LlamaEdge](https://github.com/LlamaEdge/LlamaEdge) | Run customized and fine-tuned LLMs locally or on the edge. | 🟣 OSS | 1.7k |
 | [trnrt](https://github.com/RunanywhereAI/trnrt) | OpenAI-compatible LLM inference server optimized for AWS Trainium. | 🟣 OSS | 1.7k |
-| [1Cat-vLLM](https://github.com/1CatAI/1Cat-vLLM) | VLLM fork for LLM inference focused on NVIDIA V100 (SM70) GPUs. | 🟣 OSS | 1.6k |
 | [xllm](https://github.com/xLLM-AI/xllm) | High-performance inference engine for LLM, VLM and DiT models on diverse accelerators. | 🟣 OSS | 1.6k |
-| [kvmem](https://github.com/kvmem/kvmem) | Virtualizes KV memory across inference backends for ultra-long-context local AI. | 🟣 OSS | 1.5k |
 | [mamba.py](https://github.com/alxndrTL/mamba.py) | A simple and efficient Mamba implementation in pure PyTorch and MLX. | 🟣 OSS | 1.5k |
 | [llama-modchip](https://github.com/synchopate/llama-modchip) | Run large models on CPU using speculative decoding and optimized kernels. | 🟣 OSS | 1.5k |
 | [AMD-SHARK-Studio](https://github.com/nod-ai/AMD-SHARK-Studio) | Web UI for high performance machine learning distribution. | 🟣 OSS | 1.4k |
 | [parallax](https://github.com/GradientHQ/parallax) | Distributed model serving framework to build your own AI cluster anywhere. | 🟣 OSS | 1.4k |
 | [ollama-docker](https://github.com/mythrantic/ollama-docker) | Docker Compose setup for running Ollama with its dependencies in containers. | 🟣 OSS | 1.4k |
-| [OllamaSharp](https://github.com/awaescher/OllamaSharp) | NET library for integrating Ollama's local LLM serving into C# applications. | 🟣 OSS | 1.4k |
 | [heterogeneous-gpu-pd-lab](https://github.com/Soulmate-Halo/heterogeneous-gpu-pd-lab) | Heterogeneous GPU prefill-decode lab for accelerating large-memory hosts with dense compute cards. | 🟣 OSS | 1.4k |
-| [EdgeRock](https://github.com/rockmatrix-ai/EdgeRock) | Multimodal models with constant memory generation and persistent history. | 🟣 OSS | 1.4k |
+| [OllamaSharp](https://github.com/awaescher/OllamaSharp) | NET library for integrating Ollama's local LLM serving into C# applications. | 🟣 OSS | 1.4k |
 | [nixl](https://github.com/ai-dynamo/nixl) | NVIDIA Inference Xfer Library (NIXL). | 🟣 OSS | 1.4k |
+| [EdgeRock](https://github.com/rockmatrix-ai/EdgeRock) | Multimodal models with constant memory generation and persistent history. | 🟣 OSS | 1.4k |
 | [cache-dit](https://github.com/vipshop/cache-dit) | PyTorch-native inference engine with cache, parallelism, quantization for diffusion models. | 🟣 OSS | 1.3k |
 | [vLLM-2080Ti-Definitive](https://github.com/weicj/vLLM-2080Ti-Definitive) | Optimized vLLM runtime for dual RTX 2080 Ti setups. | 🟣 OSS | 1.3k |
 | [inferssd](https://github.com/wici-ai/inferssd) | Run models larger than RAM or VRAM by streaming MoE experts from SSD. | 🟣 OSS | 1.2k |
@@ -126,38 +126,38 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [mediapipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform ML solutions for live and streaming media. | 🟣 OSS | 38.1k |
-| [gallery](https://github.com/google-ai-edge/gallery) | Showcase of on-device machine learning and generative AI use cases. | 🟣 OSS | 25.6k |
+| [mediapipe](https://github.com/google-ai-edge/mediapipe) | Cross-platform ML solutions for live and streaming media. | 🟣 OSS | 38.2k |
+| [gallery](https://github.com/google-ai-edge/gallery) | Showcase of on-device machine learning and generative AI use cases. | 🟣 OSS | 25.7k |
 | [ncnn](https://github.com/Tencent/ncnn) | High-performance neural network inference optimized for mobile. | 🟣 OSS | 24.2k |
-| [web-llm](https://github.com/mlc-ai/web-llm) | High-performance In-browser LLM Inference Engine. | 🟣 OSS | 19.4k |
+| [web-llm](https://github.com/mlc-ai/web-llm) | High-performance In-browser LLM Inference Engine. | 🟣 OSS | 19.5k |
 | [tfjs](https://github.com/tensorflow/tfjs) | WebGL-accelerated JavaScript library for training and deploying machine learning models. | 🟣 OSS | 19.2k |
-| [MNN](https://github.com/alibaba/MNN) | Blazing-fast lightweight inference engine for on-device and edge AI. | 🟣 OSS | 16.7k |
+| [MNN](https://github.com/alibaba/MNN) | Blazing-fast lightweight inference engine for on-device and edge AI. | 🟣 OSS | 16.8k |
 | [transformers.js](https://github.com/huggingface/transformers.js) | State-of-the-art Machine Learning for the web. Run Transformers directly in your browser, with no need for a server! | 🟣 OSS | 16.5k |
 | [ggml](https://github.com/ggml-org/ggml) | Tensor library for machine learning, used for local on-device model inference. | 🟣 OSS | 16.4k |
-| [cactus](https://github.com/cactus-compute/cactus) | Quantization, kernels, and inference runtime for phones, wearables, and robots. | 🟣 OSS | 15.2k |
-| [openvino](https://github.com/openvinotoolkit/openvino) | Optimize and deploy AI inference across Intel hardware. | 🟣 OSS | 13.8k |
+| [cactus](https://github.com/cactus-compute/cactus) | Quantization, kernels, and inference runtime for phones, wearables, and robots. | 🟣 OSS | 15.5k |
+| [openvino](https://github.com/openvinotoolkit/openvino) | Optimize and deploy AI inference across Intel hardware. | 🟣 OSS | 13.9k |
 | [MiniCPM](https://github.com/OpenBMB/MiniCPM) | Small yet powerful on-device language models for phones and PCs. | 🟣 OSS | 12.1k |
-| [Edge0](https://github.com/Edge0-AI/Edge0) | Streaming mixture-of-experts inference with SSD expert offload on any device. | 🟣 OSS | 11.6k |
+| [Edge0](https://github.com/Edge0-AI/Edge0) | Streaming mixture-of-experts inference with SSD expert offload on any device. | 🟣 OSS | 11.9k |
 | [runanywhere-sdks](https://github.com/RunanywhereAI/runanywhere-sdks) | Production-ready SDKs for running AI models locally on device. | 🟣 OSS | 10.4k |
 | [GenieX](https://github.com/qualcomm/GenieX) | Run frontier LLMs and VLMs locally across Qualcomm NPU, GPU, and CPU. | 🟣 OSS | 8.6k |
-| [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | Google inference framework for running LLMs on edge and mobile devices. | 🟣 OSS | 7k |
+| [LiteRT-LM](https://github.com/google-ai-edge/LiteRT-LM) | Google inference framework for running LLMs on edge and mobile devices. | 🟣 OSS | 7.1k |
 | [lemonade](https://github.com/lemonade-sdk/lemonade) | Discover and run local AI apps serving optimized LLMs on your GPU or NPU. | 🟣 OSS | 6.4k |
 | [AidLearning-FrameWork](https://github.com/aidlearning/AidLearning-FrameWork) | AIoT platform enabling deep learning inference and Linux environments on Android. | 🟣 OSS | 5.8k |
 | [coremltools](https://github.com/apple/coremltools) | Tools for Core ML model conversion, editing, and validation. | 🟣 OSS | 5.5k |
 | [executorch](https://github.com/pytorch/executorch) | On-device AI across mobile and embedded for PyTorch models. | 🟣 OSS | 5.2k |
 | [jetson-containers](https://github.com/dusty-nv/jetson-containers) | Machine learning containers for NVIDIA Jetson edge deployment. | 🟣 OSS | 4.9k |
-| [local-dream](https://github.com/xororz/local-dream) | Android app that runs Stable Diffusion locally with Snapdragon NPU, CPU or GPU acceleration. | 🟣 OSS | 4.3k |
+| [local-dream](https://github.com/xororz/local-dream) | Android app that runs Stable Diffusion locally with Snapdragon NPU, CPU or GPU acceleration. | 🟣 OSS | 4.4k |
+| [OGAM](https://github.com/off-grid-ai/OGAM) | Offline mobile AI app for chat, vision, speech and image generation on-device. | 🟣 OSS | 3.9k |
 | [LLamaSharp](https://github.com/SciSharp/LLamaSharp) | C# and .NET bindings for llama.cpp to run LLMs locally. | 🟣 OSS | 3.8k |
-| [OGAM](https://github.com/off-grid-ai/OGAM) | Offline mobile AI app for chat, vision, speech and image generation on-device. | 🟣 OSS | 3.8k |
 | [LiteRT](https://github.com/google-ai-edge/LiteRT) | Google's on-device runtime for ML and GenAI on edge platforms, successor to TensorFlow Lite. | 🟣 OSS | 3.7k |
 | [tflite-micro](https://github.com/tensorflow/tflite-micro) | Runs ML models on microcontrollers, DSPs and other low-power embedded targets. | 🟣 OSS | 3.2k |
 | [tract](https://github.com/sonos/tract) | Self-contained Rust inference engine for TensorFlow and ONNX models. | 🟣 OSS | 3.2k |
+| [Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | Local AI app and inference engine for running open-weight LLMs privately. | 🟣 OSS | 2.9k |
 | [maid](https://github.com/Mobile-Artificial-Intelligence/maid) | Free open-source app for running llama.cpp models locally on mobile and desktop. | 🟣 OSS | 2.8k |
 | [XNNPACK](https://github.com/google/XNNPACK) | Floating-point neural network inference operators optimized for mobile, server and web CPUs. | 🟣 OSS | 2.5k |
-| [Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | Local AI app and inference engine for running open-weight LLMs privately. | 🟣 OSS | 2.3k |
 | [picolm](https://github.com/RightNow-AI/picolm) 🗄️ | Run a 1-billion-parameter LLM on a $10 board with 256MB of RAM. | 🟣 OSS | 2.2k |
 | [node-llama-cpp](https://github.com/withcatai/node-llama-cpp) | Node.js bindings for llama.cpp to run AI models locally with JSON schema output. | 🟣 OSS | 2.2k |
-| [FastFlowLM](https://github.com/ROCm/FastFlowLM) | Run LLMs on AMD Ryzen AI NPUs, purpose-built and deeply optimized. | 🟣 OSS | 2.1k |
+| [FastFlowLM](https://github.com/ROCm/FastFlowLM) | Run LLMs on AMD Ryzen AI NPUs, purpose-built and deeply optimized. | 🟣 OSS | 2.2k |
 | [OnnxStream](https://github.com/vitoplantamura/OnnxStream) | Lightweight C++ ONNX inference library that runs Stable Diffusion XL and Mistral 7B in low memory. | 🟣 OSS | 2.1k |
 | [LLMFarm](https://github.com/guinmoon/LLMFarm) | Run Llama and other large language models offline on iOS and MacOS using GGML. | 🟣 OSS | 2.1k |
 | [webdnn](https://github.com/mil-tokyo/webdnn) | High-speed deep neural network execution framework for web browsers. | 🟣 OSS | 2k |
@@ -174,24 +174,24 @@ LLM APIs, routers, gateways, local runners and open models.
 | [react-native-fast-tflite](https://github.com/margelo/react-native-fast-tflite) | High-performance TensorFlow Lite library for React Native with GPU acceleration for on-device ML. | 🟣 OSS | 1.2k |
 | [Languagemodels](https://github.com/jncraton/languagemodels) | Explore LLMs in 512MB of RAM. | 🟣 OSS | 1.2k |
 | [laya](https://github.com/receptron/laya) | Run the Laya decision model from Node.js and TypeScript using ONNX Runtime. | 🟣 OSS | 1.1k |
-| [llama.rn](https://github.com/mybigday/llama.rn) | React Native bindings for llama.cpp. | 🟣 OSS | 1.1k |
 | [Box](https://github.com/jegly/Box) | Offline Android AI suite for running local LLMs and vision models via LiteRT and llama.cpp. | 🟣 OSS | 1.1k |
+| [llama.rn](https://github.com/mybigday/llama.rn) | React Native bindings for llama.cpp. | 🟣 OSS | 1.1k |
 
 ## Training & fine-tuning
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [tensorflow](https://github.com/tensorflow/tensorflow) | Google's open-source machine learning framework. | 🟣 OSS | 201.4k |
-| [transformers](https://github.com/huggingface/transformers) | The model library; everything starts here. | 🟣 OSS | 169.7k |
+| [tensorflow](https://github.com/tensorflow/tensorflow) | Google's open-source machine learning framework. | 🟣 OSS | 201.3k |
+| [transformers](https://github.com/huggingface/transformers) | The model library; everything starts here. | 🟣 OSS | 169.8k |
 | [pytorch](https://github.com/pytorch/pytorch) | Tensors and neural networks in Python with GPU acceleration. | 🟣 OSS | 106k |
-| [unsloth](https://github.com/unslothai/unsloth) | Fine-tune and run LLMs locally, fast and memory-efficient. | 🟣 OSS | 82k |
-| [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024). | 🟣 OSS | 76.4k |
+| [unsloth](https://github.com/unslothai/unsloth) | Fine-tune and run LLMs locally, fast and memory-efficient. | 🟣 OSS | 84k |
+| [LlamaFactory](https://github.com/hiyouga/LlamaFactory) | Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024). | 🟣 OSS | 76.6k |
 | [DeepSpeed](https://github.com/deepspeedai/DeepSpeed) | DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective. | 🟣 OSS | 43.4k |
 | [Colossal-AI](https://github.com/hpcaitech/ColossalAI) | Making large AI models cheaper, faster and more accessible. | 🟣 OSS | 41.4k |
 | [pytorch-lightning](https://github.com/Lightning-AI/pytorch-lightning) | Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zero code changes. | 🟣 OSS | 31.5k |
 | [open-r1](https://github.com/huggingface/open-r1) | Open reproduction of DeepSeek-R1 reasoning training. | 🟣 OSS | 26.5k |
 | [peft](https://github.com/huggingface/peft) | LoRA and other parameter-efficient fine-tuning methods. | 🟣 OSS | 22k |
-| [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | Research framework for training large transformer models at scale. | 🟣 OSS | 18.6k |
+| [Megatron-LM](https://github.com/NVIDIA/Megatron-LM) | Research framework for training large transformer models at scale. | 🟣 OSS | 18.8k |
 | [RWKV-LM](https://github.com/BlinkDL/RWKV-LM) | RNN-based language model with transformer-style parallel training and linear-time inference. | 🟣 OSS | 14.8k |
 | [litgpt](https://github.com/Lightning-AI/litgpt) | Hackable LLM training and finetuning codebase. | 🟣 OSS | 13.8k |
 | [axolotl](https://github.com/axolotl-ai-cloud/axolotl) | Config-driven fine-tuning for many architectures. | 🟣 OSS | 12.8k |
@@ -220,7 +220,7 @@ LLM APIs, routers, gateways, local runners and open models.
 | [Olmo-core](https://github.com/allenai/Olmo-core) | PyTorch building blocks and utilities for training and fine-tuning the OLMo language models. | 🟣 OSS | 1.9k |
 | [Pai-Megatron-Patch](https://github.com/alibaba/Pai-Megatron-Patch) | Large scale training framework for LLMs and VLMs. | 🟣 OSS | 1.6k |
 | [GongBU](https://github.com/Bolin97/GongBU) | Platform for domain-specific LLM fine-tuning. | 🟣 OSS | 1.2k |
-| [Automodel](https://github.com/NVIDIA-NeMo/Automodel) | A distributed training library that simplifies fine-tuning large language and vision models on PyTorch. | 🟣 OSS | 1.1k |
+| [Automodel](https://github.com/NVIDIA-NeMo/Automodel) | A distributed training library that simplifies fine-tuning large language and vision models on PyTorch. | 🟣 OSS | 1.2k |
 | [DistillKit](https://github.com/arcee-ai/DistillKit) | An open source toolkit for LLM distillation. | 🟣 OSS | 1.1k |
 | [veScale](https://github.com/volcengine/veScale) | Byted PyTorch Distributed for Hyperscale Training of LLMs and RLs. | 🟣 OSS | 1.1k |
 
@@ -228,24 +228,24 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [new-api](https://github.com/QuantumNous/new-api) | A unified AI model hub for aggregation & distribution. It supports cross-converting various LLMs. | 🟣 OSS | 53.1k |
+| [new-api](https://github.com/QuantumNous/new-api) | A unified AI model hub for aggregation & distribution. It supports cross-converting various LLMs. | 🟣 OSS | 53.5k |
 | [kong](https://github.com/Kong/kong) | Cloud-native API gateway with AI proxy, routing and rate limiting for LLM traffic. | 🟣 OSS | 44.5k |
-| [one-api](https://github.com/songquanpeng/one-api) | LLM API management & distribution system supporting OpenAI, Azure, Anthropic Claude, Google Gemini and more, through a single unified gateway. | 🟣 OSS | 37.5k |
-| [experiential](https://github.com/experientiallabs/experiential) | Open-source, zero-markup BYOK gateway, self-hosted with 1000+ marketplace models; learns from traffic to cut costs and recommend better models. | 🟣 OSS | 21.6k |
+| [one-api](https://github.com/songquanpeng/one-api) | LLM API management & distribution system supporting OpenAI, Azure, Anthropic Claude, Google Gemini and more, through a single unified gateway. | 🟣 OSS | 37.6k |
+| [experiential](https://github.com/experientiallabs/experiential) | Open-source, zero-markup BYOK gateway, self-hosted with 1000+ marketplace models; learns from traffic to cut costs and recommend better models. | 🟣 OSS | 23.3k |
 | [apisix](https://github.com/apache/apisix) | Cloud-native API gateway with AI plugins for LLM proxying, load balancing and rate limits. | 🟣 OSS | 17.4k |
-| [casdoor](https://github.com/casdoor/casdoor) 🔌 | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MC. | 🟣 OSS | 15k |
+| [casdoor](https://github.com/casdoor/casdoor) 🔌 | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MC. | 🟣 OSS | 15.1k |
 | [tyk](https://github.com/TykTechnologies/tyk) 🔌 | Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP (Model Context Protocol). | 🟣 OSS | 10.9k |
-| [Bifrost](https://github.com/maximhq/bifrost) | Enterprise AI gateway with adaptive load balancing. | 🟣 OSS | 10.3k |
-| [higress](https://github.com/higress-group/higress) | AI-native API gateway with LLM routing, caching, and guardrails. | 🟣 OSS | 9.9k |
+| [Bifrost](https://github.com/maximhq/bifrost) | Enterprise AI gateway with adaptive load balancing. | 🟣 OSS | 10.4k |
+| [higress](https://github.com/higress-group/higress) | AI-native API gateway with LLM routing, caching, and guardrails. | 🟣 OSS | 10k |
 | [coai](https://github.com/coaidev/coai) | Multi-tenant AI gateway and chat platform with admin, billing and model channel management. | 🟣 OSS | 9.3k |
 | [Manifest](https://github.com/mnfst/llm-gateway) | Connect Your Agents And Harnesses With Any Provider. | 🟣 OSS | 7.7k |
-| [gpt-load](https://github.com/tbphp/gpt-load) | Self-hosted AI gateway with multi-key scheduling, failover, and usage logs. | 🟣 OSS | 7.2k |
+| [gpt-load](https://github.com/tbphp/gpt-load) | Self-hosted AI gateway with multi-key scheduling, failover, and usage logs. | 🟣 OSS | 7.3k |
 | [plano](https://github.com/katanemo/plano) | AI-native proxy and data plane with smart LLM routing and observability for agentic apps. | 🟣 OSS | 7.1k |
 | [kgateway](https://github.com/kgateway-dev/kgateway) | Cloud-native API gateway and AI gateway built on Envoy. | 🟣 OSS | 5.8k |
-| [axonhub](https://github.com/looplj/axonhub) | Open-source AI gateway for calling 100+ LLMs with failover, load balancing and tracing. | 🟣 OSS | 5.5k |
-| [optillm](https://github.com/algorithmicsuperintelligence/optillm) | Optimizing inference proxy for LLMs. | 🟣 OSS | 4.3k |
-| [CPA-Manager-Plus](https://github.com/seakee/CPA-Manager-Plus) | A self-hosted management panel and AI gateway observability dashboard for API usage and costs. | 🟣 OSS | 4.1k |
-| [OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | Self-hosted OpenAI-compatible LLM router with BYOK and a managed safety net. | 🟣 OSS | 4.1k |
+| [axonhub](https://github.com/looplj/axonhub) | Open-source AI gateway for calling 100+ LLMs with failover, load balancing and tracing. | 🟣 OSS | 5.6k |
+| [OrcaRouter-Lite](https://github.com/Continuum-AI-Corp/OrcaRouter-Lite) | Self-hosted OpenAI-compatible LLM router with BYOK and a managed safety net. | 🟣 OSS | 4.4k |
+| [optillm](https://github.com/algorithmicsuperintelligence/optillm) | Optimizing inference proxy for LLMs. | 🟣 OSS | 4.4k |
+| [CPA-Manager-Plus](https://github.com/seakee/CPA-Manager-Plus) | A self-hosted management panel and AI gateway observability dashboard for API usage and costs. | 🟣 OSS | 4.2k |
 | [Switchyard](https://github.com/NVIDIA-NeMo/Switchyard) | Routes LLM traffic across models and providers with native OpenAI and Anthropic API compatibility. | 🟣 OSS | 3.9k |
 | [openai-gemini](https://github.com/PublicAffairs/openai-gemini) | Gemini to OpenAI API proxy for serverless environments. | 🟣 OSS | 3.7k |
 | [one-hub](https://github.com/MartialBE/one-hub) | OpenAI API management and distribution fork. | 🟣 OSS | 2.9k |
@@ -265,8 +265,8 @@ LLM APIs, routers, gateways, local runners and open models.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [flash-attention](https://github.com/Dao-AILab/flash-attention) | Memory-efficient exact attention kernels for training and running transformers. | 🟣 OSS | 25.4k |
-| [triton](https://github.com/triton-lang/triton) | Language and compiler for writing custom GPU kernels for machine learning. | 🟣 OSS | 20.7k |
-| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | DeepSeek's efficient multi-head latent attention kernels. | 🟣 OSS | 13.3k |
+| [triton](https://github.com/triton-lang/triton) | Language and compiler for writing custom GPU kernels for machine learning. | 🟣 OSS | 20.8k |
+| [FlashMLA](https://github.com/deepseek-ai/FlashMLA) | DeepSeek's efficient multi-head latent attention kernels. | 🟣 OSS | 13.4k |
 | [LMCache](https://github.com/LMCache/LMCache) | KV cache layer that accelerates LLM serving across inference engines. | 🟣 OSS | 12.6k |
 | [xformers](https://github.com/facebookresearch/xformers) | Hackable, optimized and composable building blocks for Transformer models. | 🟣 OSS | 10.6k |
 | [DeepGEMM](https://github.com/deepseek-ai/DeepGEMM) | BLAS kernel library for GPUs. | 🟣 OSS | 9.3k |
@@ -298,20 +298,20 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [mlx](https://github.com/ml-explore/mlx) | Array framework for machine learning on Apple silicon. | 🟣 OSS | 29.4k |
-| [omlx](https://github.com/jundot/omlx) | LLM inference server for Apple Silicon with continuous batching and SSD caching. | 🟣 OSS | 25k |
+| [mlx](https://github.com/ml-explore/mlx) | Array framework for machine learning on Apple silicon. | 🟣 OSS | 29.5k |
+| [omlx](https://github.com/jundot/omlx) | LLM inference server for Apple Silicon with continuous batching and SSD caching. | 🟣 OSS | 25.7k |
 | [mlx-examples](https://github.com/ml-explore/mlx-examples) | Examples demonstrating the MLX framework. | 🟣 OSS | 9.1k |
-| [mlx-lm](https://github.com/ml-explore/mlx-lm) | Run large language models on Apple silicon using MLX. | 🟣 OSS | 7.9k |
+| [mlx-lm](https://github.com/ml-explore/mlx-lm) | Run large language models on Apple silicon using MLX. | 🟣 OSS | 8k |
 | [turbo-fieldfare](https://github.com/drumih/turbo-fieldfare) | Runs Gemma 4 26B-A4B in about 2 GB of RAM on M-series MacBooks. | 🟣 OSS | 7.5k |
 | [ANE](https://github.com/maderix/ANE) | Training neural networks on Apple Neural Engine via reverse-engineered APIs. | 🟣 OSS | 7.3k |
-| [laya-mlx](https://github.com/mizorewww/laya-mlx) | Native MLX runtime for Laya typed decision models. | 🟣 OSS | 7.1k |
-| [apfel](https://github.com/Arthur-Ficial/apfel) | Free on-device AI for Mac: CLI, OpenAI-compatible server, and chat. | 🟣 OSS | 6.6k |
+| [laya-mlx](https://github.com/mizorewww/laya-mlx) | Native MLX runtime for Laya typed decision models. | 🟣 OSS | 7.2k |
+| [apfel](https://github.com/Arthur-Ficial/apfel) | Free on-device AI for Mac: CLI, OpenAI-compatible server, and chat. | 🟣 OSS | 6.7k |
 | [mlx-vlm](https://github.com/Neywa-Labs/mlx-vlm) | Inference and fine-tuning of vision-language models on Mac with MLX. | 🟣 OSS | 6k |
-| [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | Fast local AI engine for Apple Silicon with tool calling and prompt caching. | 🟣 OSS | 4.2k |
-| [splash](https://github.com/incoai/splash) | Local inference engine for Apple silicon built around the specific model. | 🟣 OSS | 3.5k |
+| [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) | Fast local AI engine for Apple Silicon with tool calling and prompt caching. | 🟣 OSS | 4.3k |
+| [splash](https://github.com/incoai/splash) | Local inference engine for Apple silicon built around the specific model. | 🟣 OSS | 4.2k |
 | [h3.c](https://github.com/antirez/h3.c) | An inference engine designed for Mac computers. | 🟣 OSS | 3.1k |
 | [MTPLX](https://github.com/youssofal/MTPLX) | Fast local inference of Qwen models on Apple Silicon Macs using multi-token prediction. | 🟣 OSS | 3k |
-| [mlx-serve](https://github.com/ddalcu/mlx-serve) | Native Apple Silicon LLM inference server, OpenAI and Anthropic API compatible. | 🟣 OSS | 2.8k |
+| [mlx-serve](https://github.com/ddalcu/mlx-serve) | Native Apple Silicon LLM inference server, OpenAI and Anthropic API compatible. | 🟣 OSS | 2.9k |
 | [vllm-metal](https://github.com/vllm-project/vllm-metal) | Community hardware plugin that enables vLLM on Apple Silicon. | 🟣 OSS | 2.1k |
 | [vllm-mlx](https://github.com/waybarrios/vllm-mlx) | OpenAI-compatible LLM inference server for Apple Silicon built on MLX. | 🟣 OSS | 1.7k |
 | [laya-coreml](https://github.com/mizorewww/laya-coreml) | Runs local typed decision models on Apple Core ML and Neural Engine. | 🟣 OSS | 1.7k |
@@ -323,24 +323,24 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [llmfit](https://github.com/AlexsJones/llmfit) | One command to find which models fit your hardware. | 🟣 OSS | 39.7k |
-| [DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepSeek's inference engine. | 🟣 OSS | 27.9k |
-| [gpu-unlock](https://github.com/Zagitta/gpu-unlock) | Driver patch to unlock full tensor throughput on consumer GPUs for AI workloads. | 🟣 OSS | 22.1k |
-| [kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | The 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM, in portable C99. | 🟣 OSS | 13k |
-| [Soup](https://github.com/MakazhanAlpamys/Soup) | Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. | 🟣 OSS | 11.1k |
+| [llmfit](https://github.com/AlexsJones/llmfit) | One command to find which models fit your hardware. | 🟣 OSS | 40.8k |
+| [DeepInfer](https://github.com/deepseek-ai/DeepInfer) | DeepSeek's inference engine. | 🟣 OSS | 28.1k |
+| [gpu-unlock](https://github.com/Zagitta/gpu-unlock) | Driver patch to unlock full tensor throughput on consumer GPUs for AI workloads. | 🟣 OSS | 24k |
+| [kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | The 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM, in portable C99. | 🟣 OSS | 13.3k |
+| [Soup](https://github.com/MakazhanAlpamys/Soup) | Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU. | 🟣 OSS | 11.2k |
 | [whichllm](https://github.com/Andyyyy64/whichllm) | Benchmark local LLMs on your own hardware to find the one that actually runs. | 🟣 OSS | 6.9k |
-| [mesh-llm](https://github.com/Mesh-LLM/mesh-llm) | Distributed AI/LLM for the people: share compute privately or publicly to power your agents and chat. | 🟣 OSS | 4.3k |
+| [mesh-llm](https://github.com/Mesh-LLM/mesh-llm) | Distributed AI/LLM for the people: share compute privately or publicly to power your agents and chat. | 🟣 OSS | 4.4k |
 | [uzu](https://github.com/trymirai/uzu) | LLM inference engine for Apple Silicon. | 🟣 OSS | 3.6k |
 | [llm-checker](https://github.com/signerless/llm-checker) | Scan your hardware and get exact runnable-model recommendations. | 🟣 OSS | 3.1k |
-| [tokenspeed](https://github.com/lightseekorg/tokenspeed) | Speed-of-light LLM inference engine. | 🟣 OSS | 3k |
-| [coralnpu](https://github.com/google-coral/coralnpu) | A machine learning accelerator core designed for energy-efficient AI at the edge. | 🟣 OSS | 2.7k |
-| [TensorFold](https://github.com/ashhart/TensorFold) | LLM Inference Engine for Metal, CUDA and Vulkan. | 🟣 OSS | 2.6k |
-| [club-3090](https://github.com/noonghunna/club-3090) | Community recipes for serving LLMs on RTX 3090, 4090, and 5090 GPUs. | 🟣 OSS | 2.5k |
+| [tokenspeed](https://github.com/lightseekorg/tokenspeed) | Speed-of-light LLM inference engine. | 🟣 OSS | 3.1k |
+| [coralnpu](https://github.com/google-coral/coralnpu) | A machine learning accelerator core designed for energy-efficient AI at the edge. | 🟣 OSS | 2.8k |
+| [TensorFold](https://github.com/ashhart/TensorFold) | LLM Inference Engine for Metal, CUDA and Vulkan. | 🟣 OSS | 2.8k |
+| [club-3090](https://github.com/noonghunna/club-3090) | Community recipes for serving LLMs on RTX 3090, 4090, and 5090 GPUs. | 🟣 OSS | 2.6k |
 | [coreai-models](https://github.com/apple/coreai-models) | Model export recipes, Python primitives and Swift runtime utilities for on-device AI. | 🟣 OSS | 2.4k |
 | [hls4ml](https://github.com/fastmachinelearning/hls4ml) | Machine learning on FPGAs using HLS. | 🟣 OSS | 2.2k |
 | [InferenceX](https://github.com/SemiAnalysisAI/InferenceX) | Open-source inference benchmarking platform comparing LLM serving across hardware. | 🟣 OSS | 2.2k |
-| [Llama-macOS](https://github.com/ggml-org/Llama-macOS) | Local LLM app for macOS from the ggml team. | 🟣 OSS | 1.9k |
-| [guidellm](https://github.com/vllm-project/guidellm) | Benchmark and optimize LLM deployments for real-world inference needs. | 🟣 OSS | 1.8k |
+| [Llama-macOS](https://github.com/ggml-org/Llama-macOS) | Local LLM app for macOS from the ggml team. | 🟣 OSS | 2k |
+| [guidellm](https://github.com/vllm-project/guidellm) | Benchmark and optimize LLM deployments for real-world inference needs. | 🟣 OSS | 1.9k |
 | [halogen-flash-server](https://github.com/peonist-ai/halogen-flash-server) | The fastest way to run Qwen3.8-Flash-Next on Strix Halo (gfx1151): AMD ROCm LLM inference engine. | 🟣 OSS | 1.6k |
 
 ## Quantization & compression
@@ -348,7 +348,7 @@ LLM APIs, routers, gateways, local runners and open models.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [bitsandbytes](https://github.com/bitsandbytes-foundation/bitsandbytes) | K-bit quantization for PyTorch to run large models on limited VRAM. | 🟣 OSS | 8.6k |
-| [Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | Unified library of quantization, pruning, and distillation for model deployment. | 🟣 OSS | 5.7k |
+| [Model-Optimizer](https://github.com/NVIDIA/Model-Optimizer) | Unified library of quantization, pruning, and distillation for model deployment. | 🟣 OSS | 5.8k |
 | [llm-compressor](https://github.com/vllm-project/llm-compressor) | Production-grade LLM compression toolkit built for vLLM inference. | 🟣 OSS | 4k |
 | [nunchaku](https://github.com/nunchux-ai/nunchaku) | 4-bit quantization for diffusion models that absorbs outliers with low-rank components. | 🟣 OSS | 4k |
 | [Torch-Pruning](https://github.com/VainF/Torch-Pruning) | Structural pruning library for deep learning models including LLMs and vision models. | 🟣 OSS | 3.4k |
@@ -368,9 +368,9 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [magpie](https://github.com/yetone/magpie) | Menu-bar app to run Codex, Claude Code and other agents on any model. | 🟣 OSS | 46.6k |
-| [9router](https://github.com/decolua/9router) | Free AI coding router: one endpoint for 40+ providers with auto-fallback for coding agents. | 🟣 OSS | 33.2k |
-| [opencodex](https://github.com/lidge-jun/opencodex) | Universal provider proxy that lets OpenAI Codex and Claude Code use any LLM backend. | 🟣 OSS | 18.9k |
+| [magpie](https://github.com/yetone/magpie) | Menu-bar app to run Codex, Claude Code and other agents on any model. | 🟣 OSS | 48.7k |
+| [9router](https://github.com/decolua/9router) | Free AI coding router: one endpoint for 40+ providers with auto-fallback for coding agents. | 🟣 OSS | 33.4k |
+| [opencodex](https://github.com/lidge-jun/opencodex) | Universal provider proxy that lets OpenAI Codex and Claude Code use any LLM backend. | 🟣 OSS | 19.1k |
 | [harnessrouter](https://github.com/HarnessRouter/harnessrouter) | Self-hosted unified interface running coding harnesses through one API with failover. | 🟣 OSS | 4.7k |
 | [codex-router](https://github.com/duolahypercho/codex-router) | External-model router for Codex with Kimi and DeepSeek support plus safe migration. | 🟣 OSS | 4k |
 | [ccx](https://github.com/BenedictKing/ccx) | An API proxy that translates between Claude, Codex and Gemini model endpoints. | 🟣 OSS | 4k |
@@ -386,9 +386,9 @@ LLM APIs, routers, gateways, local runners and open models.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [dsh-routing-suite](https://github.com/yjh051108/dsh-routing-suite) | Runtime injector and task-aware reasoning mode router preset for LLM workflows. | 🟣 OSS | 7k |
-| [ClawRouter](https://github.com/BlockRunAI/ClawRouter) | The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, \<1ms. | 🟣 OSS | 6.7k |
 | [semantic-router](https://github.com/vllm-project/semantic-router) | Programmable mixture-of-models router for heterogeneous LLM inference on vLLM. | 🟣 OSS | 6.7k |
-| [router](https://github.com/weave-os/router) | Model router for agentic systems routing each prompt to the right model in under 50ms. | 🟣 OSS | 5.7k |
+| [ClawRouter](https://github.com/BlockRunAI/ClawRouter) | The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, \<1ms. | 🟣 OSS | 6.7k |
+| [router](https://github.com/weave-os/router) | Model router for agentic systems routing each prompt to the right model in under 50ms. | 🟣 OSS | 6.5k |
 | [LLMRouter](https://github.com/ulab-uiuc/LLMRouter) | Open-source library for routing LLM requests across models and providers. | 🟣 OSS | 3.1k |
 | [Personal-AI-Router](https://github.com/NVIDIA/Personal-AI-Router) | Router that distributes inference across connected devices in the home. | 🟣 OSS | 1.8k |
 
@@ -396,9 +396,9 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models. Works with Claude Code, Codex, Cursor,. | 🟣 OSS | 92.8k |
-| [monid](https://github.com/monid-ai/monid) | OpenRouter for agent tools: one API across tool providers. | 🟣 OSS | 5.9k |
-| [agent2api](https://github.com/aimod-cc/agent2api) | Agent-to-API bridge for exposing agents behind a standard API. | 🟣 OSS | 3.4k |
+| [OmniRoute](https://github.com/cheaper-inference/OmniRoute) | Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models. Works with Claude Code, Codex, Cursor,. | 🟣 OSS | 94.1k |
+| [monid](https://github.com/monid-ai/monid) | OpenRouter for agent tools: one API across tool providers. | 🟣 OSS | 6.8k |
+| [agent2api](https://github.com/aimod-cc/agent2api) | Agent-to-API bridge for exposing agents behind a standard API. | 🟣 OSS | 3.7k |
 | [deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe) | Rust libraries and Python bindings that convert API request formats into conversation format for serving DeepSeek models. | 🟣 OSS | 3k |
 
 ## Free LLM API directories
@@ -413,9 +413,9 @@ LLM APIs, routers, gateways, local runners and open models.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | Stack 34 free-tier providers behind one /v1 endpoint. | 🟣 OSS | 63.2k |
+| [freellmapi](https://github.com/tashfeenahmed/freellmapi) | Stack 34 free-tier providers behind one /v1 endpoint. | 🟣 OSS | 65.6k |
 | [pollinations](https://github.com/pollinations/pollinations) | Free generative AI API for text and images. | 🟣 OSS | 5.4k |
-| [AgnesAI-Models](https://github.com/AgnesAI-Labs/AgnesAI-Models) | Agnes AI gateway and model catalog with OpenAI-compatible text, image and video APIs. | 🟣 OSS | 5.3k |
+| [AgnesAI-Models](https://github.com/AgnesAI-Labs/AgnesAI-Models) | Agnes AI gateway and model catalog with OpenAI-compatible text, image and video APIs. | 🟣 OSS | 5.4k |
 
 ## More tools
 

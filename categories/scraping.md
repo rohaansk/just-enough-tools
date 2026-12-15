@@ -10,12 +10,12 @@ Turn pages and whole sites into clean text or structured data the model can read
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Firecrawl](https://github.com/firecrawl/firecrawl) | Crawl and scrape whole sites into clean markdown or structured JSON. | 🟣 OSS + Cloud | 217.9k |
-| [Crawl4AI](https://github.com/unclecode/crawl4ai) | Open-source, LLM-friendly crawler and scraper. | 🟣 OSS | 88.6k |
+| [Firecrawl](https://github.com/firecrawl/firecrawl) | Crawl and scrape whole sites into clean markdown or structured JSON. | 🟣 OSS + Cloud | 220.4k |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | Open-source, LLM-friendly crawler and scraper. | 🟣 OSS | 89k |
 | [Jina Reader](https://github.com/jina-ai/reader) | Convert any URL to LLM-friendly input with a simple prefix. | 🟣 OSS + Cloud | 12.3k |
 | [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | Describe the data you want; an LLM builds the scraping pipeline. | 🟣 OSS + Cloud | 33.1k |
 | [Apify](https://apify.com) | Marketplace of 5,000+ ready-made scrapers ("Actors") with an MCP server. | 🟡 Free tier | — |
-| [Scrapy](https://github.com/scrapy/scrapy) | Batteries-included Python framework for large crawls. | 🟣 OSS | 65.8k |
+| [Scrapy](https://github.com/scrapy/scrapy) | Batteries-included Python framework for large crawls. | 🟣 OSS | 65.9k |
 | [Trafilatura](https://github.com/adbar/trafilatura) | Extract main text and metadata from web pages. | 🟣 OSS | 7.3k |
 | [Bright Data](https://brightdata.com) | Proxy network, unblocker and scraping APIs for hard targets. | 🔵 Paid | — |
 
@@ -25,9 +25,9 @@ Turn pages and whole sites into clean text or structured data the model can read
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [apify-mcp-server](https://github.com/apify/apify-mcp-server) 🔌 | Official Apify MCP server exposing thousands of web scrapers and crawlers. | 🟣 OSS | 19.7k |
+| [apify-mcp-server](https://github.com/apify/apify-mcp-server) 🔌 | Official Apify MCP server exposing thousands of web scrapers and crawlers. | 🟣 OSS | 20.9k |
 | [mcp-chrome](https://github.com/hangwin/mcp-chrome) 🔌 | Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assis. | 🟣 OSS | 12.6k |
-| [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) 🔌 🎖️ | Official Firecrawl MCP server for web scraping and search. | 🟣 OSS | 8k |
+| [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) 🔌 🎖️ | Official Firecrawl MCP server for web scraping and search. | 🟣 OSS | 8.1k |
 | [browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) 🔌 | MCP server that lets Cursor and other MCP-compatible IDEs monitor browser logs. | 🟣 OSS | 7.3k |
 | [bb-browser](https://github.com/epiral/bb-browser) 🔌 | Your browser is the API. CLI + MCP server for AI agents to control Chrome with your login state. | 🟣 OSS | 6.3k |
 | [mcp-playwright](https://github.com/executeautomation/mcp-playwright) 🔌 | Playwright MCP server for browser and API automation in AI IDEs. | 🟣 OSS | 5.7k |
@@ -38,23 +38,23 @@ Turn pages and whole sites into clean text or structured data the model can read
 | [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) 🔌 | All-in-one MCP server for public web access and data collection. | 🟣 OSS | 2.8k |
 | [modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) 🔌 | Official MCP server for the Perplexity API Platform. | 🟣 OSS | 2.7k |
 | [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) 🔌 | MCP server for real-time web search, content extraction, site mapping and crawling. | 🟣 OSS | 2.5k |
-| [jshookmcp](https://github.com/vmoranv/jshookmcp) 🔌 | MCP server with 735 tools across 36 domains for JavaScript reverse engineering by AI agents. | 🟣 OSS | 2.1k |
+| [jshookmcp](https://github.com/vmoranv/jshookmcp) 🔌 | MCP server with 735 tools across 36 domains for JavaScript reverse engineering by AI agents. | 🟣 OSS | 2.2k |
 | [anysearch-mcp-server](https://github.com/anysearch-ai/anysearch-mcp-server) 🔌 | MCP server for web and vertical search, parallel batch search and full-page content extraction. | 🟣 OSS | 2.1k |
 | [open-webSearch](https://github.com/Aas-ee/open-webSearch) 🔌 | Multi-engine MCP server and CLI for agent web search and content retrieval without API keys. | 🟣 OSS | 1.9k |
 | [GrokSearch](https://github.com/GuDaStudio/GrokSearch) 🔌 | MCP server that exposes Grok real-time search as a tool for Claude and other MCP clients. | 🟣 OSS | 1.8k |
 | [brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) 🔌 | MCP server that gives agents access to Brave Search. | 🟣 OSS | 1.6k |
 | [duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) 🔌 | MCP server for DuckDuckGo web search with content fetching and parsing. | 🟣 OSS | 1.6k |
 | [mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) 🔌 | Private web search for AI assistants via SearXNG — supports Claude, Cursor, and any MCP client. | 🟣 OSS | 1.4k |
-| [agentql-mcp](https://github.com/tinyfish-io/agentql-mcp) 🔌 🎖️ | MCP server integrating AgentQL's structured web data extraction. | 🟣 OSS | 185 |
+| [agentql-mcp](https://github.com/tinyfish-io/agentql-mcp) 🔌 🎖️ | MCP server integrating AgentQL's structured web data extraction. | 🟣 OSS | 186 |
 
 ## Scraping & crawling
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Scrapling](https://github.com/D4Vinci/Scrapling) | An adaptive Web Scraping framework that handles everything from a single request to a. | 🟣 OSS | 108.4k |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | An adaptive Web Scraping framework that handles everything from a single request to a. | 🟣 OSS | 109.4k |
 | [EasySpider](https://github.com/NaiboWang/EasySpider) | Visual no-code web crawler and data scraping automation software. | 🟣 OSS | 44.8k |
-| [crawlee](https://github.com/apify/crawlee) | Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In. | 🟣 OSS | 26.7k |
-| [maxun](https://github.com/getmaxun/maxun) | Turns any website into a structured API for extraction and monitoring. | 🟣 OSS | 18.6k |
+| [crawlee](https://github.com/apify/crawlee) | Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In. | 🟣 OSS | 26.8k |
+| [maxun](https://github.com/getmaxun/maxun) | Turns any website into a structured API for extraction and monitoring. | 🟣 OSS | 18.7k |
 | [katana](https://github.com/projectdiscovery/katana) | Next-generation crawling and spidering framework with headless mode. | 🟣 OSS | 18k |
 | [crawlee-python](https://github.com/apify/crawlee-python) | Python web scraping and browser automation library for reliable crawlers. | 🟣 OSS | 9.7k |
 | [autoscraper](https://github.com/alirezamika/autoscraper) | Smart, automatic, fast, and lightweight web scraper for Python. | 🟣 OSS | 8.2k |
@@ -76,7 +76,7 @@ Turn pages and whole sites into clean text or structured data the model can read
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [requests](https://github.com/psf/requests) | Simple, elegant HTTP library for Python scraping and automation. | 🟣 OSS | 54.9k |
+| [requests](https://github.com/psf/requests) | Simple, elegant HTTP library for Python scraping and automation. | 🟣 OSS | 54.8k |
 | [cheerio](https://github.com/cheeriojs/cheerio) | Fast jQuery-like library for parsing and manipulating HTML and XML. | 🟣 OSS | 30.6k |
 | [jsdom](https://github.com/jsdom/jsdom) | JavaScript implementation of web standards for headless DOM scraping. | 🟣 OSS | 21.8k |
 | [aiohttp](https://github.com/aio-libs/aiohttp) | Asynchronous HTTP client/server framework for asyncio in Python. | 🟣 OSS | 16.6k |
@@ -93,10 +93,10 @@ Turn pages and whole sites into clean text or structured data the model can read
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | Self-hosted web archiving: saves pages as HTML, PDFs, media, and WARC. | 🟣 OSS | 29.2k |
-| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Saves a complete web page as a single self-contained HTML file. | 🟣 OSS | 23.1k |
+| [SingleFile](https://github.com/gildas-lormeau/SingleFile) | Saves a complete web page as a single self-contained HTML file. | 🟣 OSS | 23.2k |
 | [PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) | Agent that turns a GitHub codebase into a beginner-friendly tutorial. | 🟣 OSS | 12.8k |
-| [google-maps-scraper](https://github.com/gosom/google-maps-scraper) | Scrapes data from Google Maps: names, addresses, phone numbers, websites, ratings, reviews, latitude and longitude, and more. | 🟣 OSS | 8.7k |
-| [OXR](https://github.com/SoMarkAI/OXR) | An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. | 🟣 OSS | 4.5k |
+| [google-maps-scraper](https://github.com/gosom/google-maps-scraper) | Scrapes data from Google Maps: names, addresses, phone numbers, websites, ratings, reviews, latitude and longitude, and more. | 🟣 OSS | 8.8k |
+| [OXR](https://github.com/SoMarkAI/OXR) | An open-source document parsing model with SOTA accuracy and speed, using an RSI loop during post-training. | 🟣 OSS | 4.6k |
 | [SnapOtter](https://github.com/snapotter-hq/SnapOtter) | Open-source, self-hosted file-processing tool: convert, compress, OCR, transcribe and run local AI across image, video, audio, PDF and documents. | 🟣 OSS | 3.1k |
 | [WaterCrawl](https://github.com/watercrawl/WaterCrawl) | Transform web content into LLM-ready data. | 🟣 OSS | 2.3k |
 | [synthadoc](https://github.com/axoviq-ai/synthadoc) | Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, queryable knowledge. | 🟣 OSS | 2k |

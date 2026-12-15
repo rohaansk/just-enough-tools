@@ -10,7 +10,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 40.3k |
+| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 40.5k |
 | [Tavily](https://tavily.com) | Search API built for agents; returns cleaned page content, not just links. | 🟡 Free tier | — |
 | [Exa](https://exa.ai) | Embeddings-based search engine designed for LLM consumption; neural + keyword modes. | 🟡 Free tier | — |
 | [Brave Search API](https://brave.com/search/api) | Independent web index with a privacy-first API. | 🟡 Free tier | — |
@@ -45,8 +45,8 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Research Toolkit](https://github.com/rrrrrredy/research-toolkit) 🔌 | Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks. | 🟣 OSS | 315 |
-| [MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem) 🔌 🎖️ | Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API. | 🟣 OSS | 235 |
+| [Research Toolkit](https://github.com/rrrrrredy/research-toolkit) 🔌 | Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks. | 🟣 OSS | 316 |
+| [MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem) 🔌 🎖️ | Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API. | 🟣 OSS | 239 |
 | [octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) 🔌 🎖️ | Deep research agent from Octagon. | 🟣 OSS | 94 |
 | [linkedapi-mcp](https://github.com/Linked-API/linkedapi-mcp) 🔌 🎖️ | Control LinkedIn accounts and retrieve real-time LinkedIn data. | 🟣 OSS | 72 |
 | [webscraping-ai-mcp-server](https://github.com/webscraping-ai/webscraping-ai-mcp-server) 🔌 🎖️ | Web data extraction and scraping via WebScraping.ai. | 🟣 OSS | 44 |

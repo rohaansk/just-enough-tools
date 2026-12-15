@@ -10,9 +10,9 @@ Let the agent query real data instead of guessing. Use read-only roles.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Supabase MCP](https://github.com/supabase/mcp) 🔌 🎖️ | Let agents manage Supabase projects, run SQL and inspect schemas. | 🟣 OSS | 3k |
+| [Supabase MCP](https://github.com/supabase/mcp) 🔌 🎖️ | Let agents manage Supabase projects, run SQL and inspect schemas. | 🟣 OSS | 3.1k |
 | [Neon](https://neon.com) | Serverless Postgres with branching; popular as an agent backend. | 🟡 Free tier | — |
-| [DuckDB](https://github.com/duckdb/duckdb) | In-process analytical SQL over local files. | 🟣 OSS | 43.8k |
+| [DuckDB](https://github.com/duckdb/duckdb) | In-process analytical SQL over local files. | 🟣 OSS | 44k |
 | [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) 🔌 | Google's open-source MCP server for Postgres, MySQL, BigQuery, Spanner and more. | 🟣 OSS | 17.2k |
 | [Vanna](https://github.com/vanna-ai/vanna) 🗄️ | Text-to-SQL with RAG over your schema. | 🟣 OSS | 23.8k |
 | [LangChain SQLDatabase Toolkit](https://python.langchain.com/docs/integrations/tools/sql_database) | Inspect schema and run SQL against any SQLAlchemy source. | 🟣 OSS | — |
@@ -24,7 +24,7 @@ Let the agent query real data instead of guessing. Use read-only roles.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [elasticsearch](https://github.com/elastic/elasticsearch) | Distributed search and analytics engine. | 🟣 OSS | 79k |
+| [elasticsearch](https://github.com/elastic/elasticsearch) | Distributed search and analytics engine. | 🟣 OSS | 79.5k |
 | [meilisearch](https://github.com/meilisearch/meilisearch) | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. | 🟣 OSS | 60.2k |
 | [typesense](https://github.com/typesense/typesense) | Fast typo-tolerant search engine with vector and hybrid search plus built-in RAG. | 🟣 OSS | 27.2k |
 | [sonic](https://github.com/valeriansaliou/sonic) | Lightweight schema-less search backend, an Elasticsearch alternative that runs on a few MB of RAM. | 🟣 OSS | 21.4k |
@@ -34,10 +34,10 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [orama](https://github.com/oramasearch/orama) | A complete search engine and RAG pipeline for browser and server. | 🟣 OSS | 10.6k |
 | [paradedb](https://github.com/paradedb/paradedb) | Postgres extension adding BM25 full-text search and hybrid retrieval. | 🟣 OSS | 9.6k |
 | [vespa](https://github.com/vespa-engine/vespa) | Large-scale AI search platform for hybrid text and vector retrieval at internet scale. | 🟣 OSS | 7.2k |
-| [semble](https://github.com/MinishLab/semble) | Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read. | 🟣 OSS | 6.5k |
+| [semble](https://github.com/MinishLab/semble) | Fast and Accurate Code Search for Agents. Uses 99% fewer tokens than grep+read. | 🟣 OSS | 6.6k |
 | [riot](https://github.com/vcaesar/riot) | Distributed text and vector search engine written in Go. | 🟣 OSS | 6.1k |
 | [marqo](https://github.com/marqo-ai/marqo) 🗄️ | Ecommerce Search and Discovery - marqo.ai. | 🟣 OSS | 5k |
-| [mgrep](https://github.com/mixedbread-ai/mgrep) | CLI tool for semantic search across code, images, PDFs, and files. | 🟣 OSS | 4.4k |
+| [mgrep](https://github.com/mixedbread-ai/mgrep) | CLI tool for semantic search across code, images, PDFs, and files. | 🟣 OSS | 4.5k |
 | [lucene](https://github.com/apache/lucene) | Apache's open-source Java full-text search library. | 🟣 OSS | 3.6k |
 | [swirl-search](https://github.com/swirlai/swirl-search) | Federated AI search and RAG that queries 100+ apps without moving your data. | 🟣 OSS | 3k |
 | [SeekStorm](https://github.com/SeekStorm/SeekStorm) | In-process vector and lexical search library and multi-tenant server in Rust. | 🟣 OSS | 1.9k |
@@ -54,20 +54,20 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [redis](https://github.com/redis/redis) | In-memory data store for cache and state. | 🟣 OSS | 78k |
-| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | A real-time analytics database management system for high-performance queries. | 🟣 OSS | 51.4k |
+| [ClickHouse](https://github.com/ClickHouse/ClickHouse) | A real-time analytics database management system for high-performance queries. | 🟣 OSS | 51.5k |
 | [surrealdb](https://github.com/surrealdb/surrealdb) | Multi-model cloud database in Rust. | 🟣 OSS | 33.4k |
 | [cockroach](https://github.com/cockroachdb/cockroach) | Distributed SQL database that scales. | 🟣 OSS | 32.7k |
-| [dragonfly](https://github.com/dragonflydb/dragonfly) | Drop-in Redis replacement built for scale. | 🟣 OSS | 32.1k |
+| [dragonfly](https://github.com/dragonflydb/dragonfly) | Drop-in Redis replacement built for scale. | 🟣 OSS | 32k |
 | [valkey](https://github.com/valkey-io/valkey) | Open-source Redis fork for in-memory data. | 🟣 OSS | 28.1k |
-| [vitess](https://github.com/vitessio/vitess) | Database clustering for horizontal MySQL scaling. | 🟣 OSS | 21.4k |
+| [vitess](https://github.com/vitessio/vitess) | Database clustering for horizontal MySQL scaling. | 🟣 OSS | 21.5k |
 | [tikv](https://github.com/tikv/tikv) | Distributed transactional key-value database. | 🟣 OSS | 17k |
 | [zookeeper](https://github.com/apache/zookeeper) | Coordination service for distributed systems. | 🟣 OSS | 12.8k |
 | [cassandra](https://github.com/apache/cassandra) | Distributed NoSQL wide-column store. | 🟣 OSS | 10.2k |
-| [sled](https://github.com/spacejam/sled) | Embedded database in Rust. | 🟣 OSS | 9.3k |
-| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. | 🟣 OSS | 5.6k |
+| [sled](https://github.com/spacejam/sled) | Embedded database in Rust. | 🟣 OSS | 9.2k |
+| [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) | Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. | 🟣 OSS | 5.7k |
 | [obsidian-mind](https://github.com/breferrari/obsidian-mind) | Self-organizing Obsidian vault that gives AI coding agents persistent memory. | 🟣 OSS | 5.6k |
+| [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Cross-harness, self-improving memory layer for AI agents. | 🟣 OSS | 4.5k |
 | [pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) | The open-source context layer for AI agents: turns company knowledge (Slack, Drive, Jira, GitHub) into agent-ready context. | 🟣 OSS | 4.2k |
-| [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Cross-harness, self-improving memory layer for AI agents. | 🟣 OSS | 4.2k |
 | [omnigraph](https://github.com/ModernRelay/omnigraph) | Graph layer for agent context. | 🟣 OSS | 3.5k |
 | [open-ontologies](https://github.com/fabio-rovai/open-ontologies) 🔌 | Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check. | 🟣 OSS | 3.2k |
 | [skytable](https://github.com/skytable/skytable) | NoSQL database with a focus on simplicity. | 🟣 OSS | 2.7k |
@@ -84,8 +84,8 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) 🔌 | MCP server giving LLMs read-only access to MySQL schemas and queries. | 🟣 OSS | 2.2k |
 | [stock-api](https://github.com/zhangxiangliang/stock-api) 🔌 | Stock market data API for Chinese, US and Hong Kong stocks, accessible via Node.js, browser, CLI or MCP. | 🟣 OSS | 2k |
 | [contextplus](https://github.com/forloopcodes/contextplus) 🔌 | Semantic intelligence MCP server combining RAG, AST, and linking. | 🟣 OSS | 2k |
-| [pg-aiguide](https://github.com/timescale/pg-aiguide) 🔌 | MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code. | 🟣 OSS | 1.9k |
 | [mcp-brasil](https://github.com/Mcp-Brasil/mcp-brasil) 🔌 | MCP server exposing 70 Brazilian public APIs to AI agents. | 🟣 OSS | 1.9k |
+| [pg-aiguide](https://github.com/timescale/pg-aiguide) 🔌 | MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code. | 🟣 OSS | 1.9k |
 | [datagouv-mcp](https://github.com/datagouv/datagouv-mcp) 🔌 | Official MCP server to search and analyze datasets on France's data.gouv.fr open data portal. | 🟣 OSS | 1.6k |
 | [aktools](https://github.com/akfamily/aktools) | HTTP API and Model Context Protocol server for fetching financial data from AKShare. | 🟣 OSS | 1.6k |
 | [mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) 🔌 | An official Qdrant Model Context Protocol (MCP) server implementation. | 🟣 OSS | 1.6k |
@@ -99,9 +99,9 @@ Let the agent query real data instead of guessing. Use read-only roles.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [superset](https://github.com/apache/superset) | Data exploration and visualization platform at scale. | 🟣 OSS | 75.8k |
-| [metabase](https://github.com/metabase/metabase) | Open-source BI dashboards anyone can use. | 🟣 OSS | 50.8k |
-| [posthog](https://github.com/PostHog/posthog) 🔌 🎖️ | Product analytics and feature flags, self-hostable. | 🟣 OSS | 41.4k |
+| [superset](https://github.com/apache/superset) | Data exploration and visualization platform at scale. | 🟣 OSS | 75.9k |
+| [metabase](https://github.com/metabase/metabase) | Open-source BI dashboards anyone can use. | 🟣 OSS | 50.9k |
+| [posthog](https://github.com/PostHog/posthog) 🔌 🎖️ | Product analytics and feature flags, self-hostable. | 🟣 OSS | 41.6k |
 | [cube](https://github.com/cube-js/cube) | Open-source semantic layer for AI, BI, and embedded analytics. | 🟣 OSS | 21.4k |
 | [plotly.py](https://github.com/plotly/plotly.py) | Interactive charts and dashboards in Python. | 🟣 OSS | 19k |
 | [altair](https://github.com/vega/altair) | Declarative statistical visualization in Python. | 🟣 OSS | 10.5k |
@@ -115,12 +115,12 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [dgraph](https://github.com/dgraph-io/dgraph) | Distributed GraphQL-native graph database. | 🟣 OSS | 21.9k |
-| [neo4j](https://github.com/neo4j/neo4j) | Graph database for connected data. | 🟣 OSS | 17.5k |
+| [neo4j](https://github.com/neo4j/neo4j) | Graph database for connected data. | 🟣 OSS | 17.6k |
 | [cayley](https://github.com/cayleygraph/cayley) | Open-source graph database written in Go. | 🟣 OSS | 15.1k |
 | [arangodb](https://github.com/arangodb/arangodb) | Multi-model NoSQL database for graphs and documents. | 🟣 OSS | 14.3k |
 | [nebula](https://github.com/vesoft-inc/nebula) | Distributed graph database for large graphs. | 🟣 OSS | 12.5k |
 | [FalkorDB](https://github.com/FalkorDB/FalkorDB) | Super-fast graph database built on GraphBLAS for sparse graph operations. | 🟣 OSS | 10.6k |
-| [helix-db](https://github.com/HelixDB/helix-db) | HelixDB: OLTP graph database with native vector and full-text search. | 🟣 OSS | 6.3k |
+| [helix-db](https://github.com/HelixDB/helix-db) | HelixDB: OLTP graph database with native vector and full-text search. | 🟣 OSS | 6.4k |
 | [janusgraph](https://github.com/JanusGraph/janusgraph) | Distributed graph database on Cassandra and HBase. | 🟣 OSS | 5.9k |
 
 ## Framework built-in tools
@@ -147,15 +147,16 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [vizro-mcp](https://github.com/mckinsey/vizro) 🔌 🎖️ | Create validated, maintainable data charts and dashboards with Vizro tools and templates. | 🟣 OSS | 3.8k |
 | [arcadedb](https://github.com/ArcadeData/arcadedb) 🔌 🎖️ | Built into ArcadeDB, a multi-model database (graph, document, key-value, time-series, vector) with SQL, Cypher, Gremlin and MongoDB QL support. | 🟣 OSS | 1.3k |
 | [DataEval/dingo](https://github.com/DataEval/dingo) 🔌 🎖️ | Data quality evaluation with Dingo: run rule-based and LLM-based evaluations and list its rules and prompts. | 🟣 OSS | 771 |
-| [dbt-mcp](https://github.com/dbt-labs/dbt-mcp) 🔌 🎖️ | Dbt integration: dbt Core and Cloud CLI, project metadata discovery, model information and semantic layer queries. | 🟣 OSS | 626 |
+| [dbt-mcp](https://github.com/dbt-labs/dbt-mcp) 🔌 🎖️ | Dbt integration: dbt Core and Cloud CLI, project metadata discovery, model information and semantic layer queries. | 🟣 OSS | 627 |
 | [chroma-mcp](https://github.com/chroma-core/chroma-mcp) 🔌 🎖️ | Access local and cloud Chroma instances for retrieval. | 🟣 OSS | 605 |
-| [faucet](https://github.com/faucetdb/faucet) 🔌 🎖️ | Turn PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite or Snowflake into MCP tools and a REST API, with API keys and per-table role-based access. | 🟣 OSS | 179 |
-| [mcp-victorialogs](https://github.com/VictoriaMetrics-Community/mcp-victorialogs) 🔌 🎖️ | Integration with VictoriaLogs APIs and documentation for working with logs and debugging VictoriaLogs instances. | 🟣 OSS | 115 |
+| [faucet](https://github.com/faucetdb/faucet) 🔌 🎖️ | Turn PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, SQLite or Snowflake into MCP tools and a REST API, with API keys and per-table role-based access. | 🟣 OSS | 182 |
+| [mcp-victorialogs](https://github.com/VictoriaMetrics-Community/mcp-victorialogs) 🔌 🎖️ | Integration with VictoriaLogs APIs and documentation for working with logs and debugging VictoriaLogs instances. | 🟣 OSS | 116 |
 | [optuna-mcp](https://github.com/optuna/optuna-mcp) 🔌 🎖️ | Orchestrate hyperparameter search and other optimization tasks with Optuna. | 🟣 OSS | 95 |
 | [label-studio-mcp-server](https://github.com/HumanSignal/label-studio-mcp-server) 🔌 🎖️ | Create, manage and automate Label Studio projects, tasks and predictions for data labeling workflows. | 🟣 OSS | 40 |
 | [influxdb3mcpserver](https://github.com/influxdata/influxdb3_mcp_server) 🔌 🎖️ | Interact with InfluxDB 3 Core, Enterprise and Cloud Dedicated. | 🟣 OSS | 39 |
 | [mcp-server-couchbase](https://github.com/Couchbase-Ecosystem/mcp-server-couchbase) 🔌 🎖️ | Unified access to Couchbase Capella and self-managed clusters for document operations, SQL++ queries and natural-language data analysis. | 🟣 OSS | 34 |
 | [SchemaCrawler-MCP-Server-Usage](https://github.com/schemacrawler/SchemaCrawler-MCP-Server-Usage) 🔌 🎖️ | Connect to any relational database to get valid SQL and ask questions about the schema, such as what a column prefix means. | 🟣 OSS | 30 |
+| [sugra-api-mcp](https://github.com/Sugra-Systems/sugra-api-mcp) 🔌 🎖️ | World data from primary sources via the Sugra API: markets, macroeconomics, company fundamentals, government, news, climate, maritime and entity screening. | 🟣 OSS | 29 |
 | [ydb-mcp](https://github.com/ydb-platform/ydb-mcp) 🔌 🎖️ | Interact with YDB databases. | 🟣 OSS | 29 |
 | [growthbook-mcp](https://github.com/growthbook/growthbook-mcp) 🔌 🎖️ | Create and interact with GrowthBook feature flags and experiments. | 🟣 OSS | 26 |
 | [dbconvert-streams-public](https://github.com/slotix/dbconvert-streams-public) 🔌 🎖️ | Read-only SQL across PostgreSQL, MySQL, S3-compatible storage and Parquet/CSV/JSON files, with cross-source joins federated by DuckDB. | 🟣 OSS | 24 |
@@ -164,7 +165,6 @@ Let the agent query real data instead of guessing. Use read-only roles.
 | [mcp-hydrolix](https://github.com/hydrolix/mcp-hydrolix) 🔌 🎖️ | Hydrolix time-series datalake integration with schema exploration and query capabilities. | 🟣 OSS | 11 |
 | [mcp-flowcore-platform](https://github.com/flowcore-io/mcp-flowcore-platform) 🔌 🎖️ | Interact with Flowcore to perform actions, ingest data, and analyze and cross-reference data in your own or public data cores. | 🟣 OSS | 10 |
 | [skysql-mcp](https://github.com/skysqlinc/skysql-mcp) 🔌 🎖️ | Launch and delete serverless MariaDB Cloud databases, execute SQL and use database-level AI agents for text-to-SQL and conversations. | 🟣 OSS | 8 |
-| [sugra-api-mcp](https://github.com/Sugra-Systems/sugra-api-mcp) 🔌 🎖️ | World data from primary sources via the Sugra API: markets, macroeconomics, company fundamentals, government, news, climate, maritime and entity screening. | 🟣 OSS | 4 |
 | [mcp-server-questdb](https://github.com/questdb/mcp-server-questdb) 🔌 🎖️ | Drive the QuestDB Web Console: notebook cells, SQL queries and charts on live time-series data. | 🟣 OSS | 3 |
 | [infino-mcp](https://github.com/infino-ai/infino-mcp) 🔌 🎖️ | Retrieval over your own data with Infino (BM25 full-text, vector, hybrid and SQL), an embedded engine on Apache Parquet over object storage. | 🟣 OSS | 2 |
 | [astrofabric-mcp](https://github.com/sam1siam/astrofabric-mcp) 🔌 🎖️ | Business intelligence: company and contact discovery, verification, enrichment, business signals, lists and governed delivery. | 🟣 OSS | 1 |
@@ -182,9 +182,9 @@ Let the agent query real data instead of guessing. Use read-only roles.
 |------|--------------|---------|---------:|
 | [PandasAI](https://github.com/sinaptik-ai/pandas-ai) | Chat with your data. NL to Pandas/SQL. | 🟣 OSS | 24k |
 | [TaskWeaver](https://github.com/microsoft/TaskWeaver) 🗄️ | Microsoft. Code-first data analytics agents. | 🟣 OSS | 6.2k |
-| [ClickHouse MCP](https://github.com/ClickHouse/mcp-clickhouse) 🔌 🎖️ | Official MCP server for querying ClickHouse. | 🟣 OSS | 922 |
-| [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) 🔌 🎖️ | Official MCP server to manage Neon Postgres projects and run SQL. | 🟡 Free tier | 670 |
-| [Redis MCP](https://github.com/redis/mcp-redis) 🔌 🎖️ | Official MCP server for working with data in Redis. | 🟣 OSS | 646 |
+| [ClickHouse MCP](https://github.com/ClickHouse/mcp-clickhouse) 🔌 🎖️ | Official MCP server for querying ClickHouse. | 🟣 OSS | 930 |
+| [Neon MCP Server](https://github.com/neondatabase/mcp-server-neon) 🔌 🎖️ | Official MCP server to manage Neon Postgres projects and run SQL. | 🟡 Free tier | 672 |
+| [Redis MCP](https://github.com/redis/mcp-redis) 🔌 🎖️ | Official MCP server for working with data in Redis. | 🟣 OSS | 648 |
 | [MotherDuck / DuckDB MCP](https://github.com/motherduckdb/mcp-server-motherduck) 🔌 🎖️ | Official MCP server for DuckDB and MotherDuck. | 🟣 OSS | 547 |
 | [AI for Database](https://www.aifordatabase.com) | Connect to any database and interact with it in plain English. No SQL needed — get instant insights, build self-refreshing dashboards, and trigger automated workflows… | — | — |
 | [Beam](https://beam.ai) | Beam AI offers a platform for Agentic Process Automation, using AI agents to automate workflows, enhancing productivity for businesses of all sizes with features like… | — | — |
