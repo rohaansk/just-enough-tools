@@ -13,7 +13,7 @@ Data for training, fine-tuning and evaluating agents.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.8k |
-| [airbyte](https://github.com/airbytehq/airbyte) | Open-source ELT platform with 600+ data connectors. | 🟣 OSS | 22.5k |
+| [airbyte](https://github.com/airbytehq/airbyte) | Open-source ELT platform with 600+ data connectors. | 🟣 OSS | 22.6k |
 | [dask](https://github.com/dask/dask) | Parallel computing library scaling Python data workflows. | 🟣 OSS | 14k |
 | [sqlglot](https://github.com/tobymao/sqlglot) | SQL parser, transpiler and optimizer in pure Python. | 🟣 OSS | 9.9k |
 | [datafusion](https://github.com/apache/datafusion) | Extensible query engine for building data pipelines in Rust. | 🟣 OSS | 9.8k |
@@ -40,7 +40,7 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [datasets](https://github.com/huggingface/datasets) | The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools. | 🟣 OSS | 22.2k |
+| [datasets](https://github.com/huggingface/datasets) | The largest hub of ready-to-use datasets for AI models with fast, easy-to-use and efficient data manipulation tools. | 🟣 OSS | 22.3k |
 | [nlpchinesecorpus](https://github.com/brightmart/nlp_chinese_corpus) | Large-scale Chinese corpus for NLP training. | 🟣 OSS | 9.9k |
 | [RedPajama-Data](https://github.com/togethercomputer/RedPajama-Data) | Open dataset replicating LLaMA training data. | 🟣 OSS | 5k |
 | [Llm-Datasets](https://github.com/mlabonne/llm-datasets) | Curated list of datasets and tools for post-training. | 🟣 OSS | 4.9k |
@@ -54,8 +54,8 @@ Data for training, fine-tuning and evaluating agents.
 | [MetaCLIP](https://github.com/facebookresearch/MetaCLIP) | Data curation method behind Meta's CLIP models. | 🟣 OSS | 1.9k |
 | [AlpacaDataCleaned](https://github.com/gururise/AlpacaDataCleaned) | A cleaned and curated version of the Stanford Alpaca instruction-tuning dataset. | 🟣 OSS | 1.6k |
 | [Awesome-LLMs-Datasets](https://github.com/lmmlzn/Awesome-LLMs-Datasets) | Summarizes representative LLMs text datasets. | 🟣 OSS | 1.5k |
-| [BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | Public BTC trading data from 2020 onward. | 🟣 OSS | 1.2k |
 | [M2DGR](https://github.com/SJTU-ViSYS/M2DGR) | A multi-modal and multi-scenario dataset for ground robots. | 🟣 OSS | 1.2k |
+| [BTC-Trading-Since-2020](https://github.com/bwjoke/BTC-Trading-Since-2020) | Public BTC trading data from 2020 onward. | 🟣 OSS | 1.2k |
 | [PlantVillage-Dataset](https://github.com/spMohanty/PlantVillage-Dataset) | Dataset of diseased plant leaf images with corresponding disease labels. | 🟣 OSS | 1.1k |
 | [CLUECorpus2020](https://github.com/CLUEbenchmark/CLUECorpus2020) | Large-scale Chinese pre-training corpus of 100GB for NLP models. | 🟣 OSS | 1k |
 
@@ -63,13 +63,13 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [spaCy](https://github.com/explosion/spaCy) | Industrial-strength NLP pipelines in Python. | 🟣 OSS | 34.1k |
+| [spaCy](https://github.com/explosion/spaCy) | Industrial-strength NLP pipelines in Python. | 🟣 OSS | 34.2k |
 | [languagetool](https://github.com/languagetool-org/languagetool) | Grammar and style checker for 30+ languages. | 🟣 OSS | 15.4k |
 | [nltk](https://github.com/nltk/nltk) | Python toolkit for natural language processing with text-processing libraries and corpora. | 🟣 OSS | 14.8k |
 | [flair](https://github.com/flairNLP/flair) | NLP framework with state-of-the-art sequence labeling. | 🟣 OSS | 14.4k |
 | [CoreNLP](https://github.com/stanfordnlp/CoreNLP) | Java NLP toolkit for tokenization, sentence splitting, NER, parsing, coreference and sentiment. | 🟣 OSS | 10.1k |
 | [BERTopic](https://github.com/MaartenGr/BERTopic) | Leveraging BERT and c-TF-IDF to create easily interpretable topics. | 🟣 OSS | 8k |
-| [stanza](https://github.com/stanfordnlp/stanza) | Stanford's multilingual NLP toolkit with neural pipelines. | 🟣 OSS | 7.9k |
+| [stanza](https://github.com/stanfordnlp/stanza) | Stanford's multilingual NLP toolkit with neural pipelines. | 🟣 OSS | 8k |
 | [argos-translate](https://github.com/argosopentech/argos-translate) | Open-source offline machine translation library written in Python. | 🟣 OSS | 6.7k |
 | [ltp](https://github.com/HIT-SCIR/ltp) | Chinese natural language processing platform and toolkit. | 🟣 OSS | 5.3k |
 | [JioNLP](https://github.com/dongrixinyu/JioNLP) | Chinese NLP toolkit for text preprocessing, extraction and parsing. | 🟣 OSS | 3.9k |
@@ -110,7 +110,7 @@ Data for training, fine-tuning and evaluating agents.
 | [DataDesigner](https://github.com/NVIDIA-NeMo/DataDesigner) | Generate high-quality synthetic datasets from scratch or seed data. | 🟣 OSS | 2.5k |
 | [synthetic-data-generator](https://github.com/hitsz-ids/synthetic-data-generator) | Framework for generating structured tabular synthetic data. | 🟣 OSS | 2.4k |
 | [fg-data-synthetic](https://github.com/Data-Centric-AI-Community/fg-data-synthetic) | Synthetic data generators for tabular and time-series data. | 🟣 OSS | 1.7k |
-| [aisheets](https://github.com/huggingface/aisheets) | No-code tool for building, enriching and transforming datasets with AI models. | 🟣 OSS | 1.7k |
+| [aisheets](https://github.com/huggingface/aisheets) 🗄️ | No-code tool for building, enriching and transforming datasets with AI models. | 🟣 OSS | 1.7k |
 | [GraphGen](https://github.com/InternScience/GraphGen) | Synthetic data generation for LLM training using knowledge graphs. | 🟣 OSS | 1.2k |
 
 ## Data quality & validation
@@ -124,7 +124,7 @@ Data for training, fine-tuning and evaluating agents.
 | [deequ](https://github.com/awslabs/deequ) | Data quality verification on Spark using declarative checks. | 🟣 OSS | 3.7k |
 | [docta](https://github.com/Docta-ai/docta) | Data-centric toolkit for diagnosing and curating training data. | 🟣 OSS | 3.5k |
 | [soda-core](https://github.com/sodadata/soda-core) | Data contracts engine for the modern data stack. | 🟣 OSS | 2.5k |
-| [elementary](https://github.com/elementary-data/elementary) | Dbt-native data observability for data and analytics engineers. | 🟣 OSS | 2.4k |
+| [elementary](https://github.com/elementary-data/elementary) | Dbt-native data observability for data and analytics engineers. | 🟣 OSS | 2.5k |
 | [DataProfiler](https://github.com/capitalone/DataProfiler) | Python library that extracts schema, statistics and entities from datasets. | 🟣 OSS | 1.6k |
 | [cleanvision](https://github.com/cleanlab/cleanvision) | Finds label errors and data issues in image datasets for data-centric computer vision. | 🟣 OSS | 1.2k |
 
@@ -132,11 +132,11 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and governance platform that supplies context to AI assistants and agents. | 🟣 OSS | 16k |
+| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and governance platform that supplies context to AI assistants and agents. | 🟣 OSS | 16.1k |
 | [datahub](https://github.com/datahub-project/datahub) | Metadata platform for data discovery, observability, and governance. | 🟣 OSS | 13.1k |
 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML. | 🟣 OSS | 7.4k |
 | [lakeFS](https://github.com/treeverse/lakeFS) | Git-like data version control for your data lake. | 🟣 OSS | 5.6k |
-| [unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, multi-modal catalog for data and AI assets. | 🟣 OSS | 3.6k |
+| [unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, multi-modal catalog for data and AI assets. | 🟣 OSS | 4.4k |
 | [OpenLineage](https://github.com/OpenLineage/OpenLineage) | Open standard for data and ML pipeline lineage metadata. | 🟣 OSS | 2.8k |
 | [marquez](https://github.com/MarquezProject/marquez) | Collect, aggregate, and visualize data ecosystem metadata. | 🟣 OSS | 2.3k |
 | [quilt](https://github.com/quiltdata/quilt) | Data versioning and packaging for S3-backed datasets. | 🟣 OSS | 1.4k |

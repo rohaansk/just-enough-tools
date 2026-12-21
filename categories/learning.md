@@ -12,12 +12,12 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Microsoft GenAI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | 21 lessons on building with generative AI. | 🟣 OSS | 125.4k |
-| [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all. | 🟣 OSS | 92.8k |
-| [llm-course](https://github.com/mlabonne/llm-course) | LLM roadmap with Colab notebooks. | 🟣 OSS | 85.7k |
-| [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 12-week AI curriculum. | 🟣 OSS | 71.8k |
-| [Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Learn how to develop, deploy and iterate on production-grade ML applications. | 🟣 OSS | 50.4k |
-| [cs249rbook](https://github.com/harvard-edge/cs249r_book) | Harvard machine learning systems textbook covering scaling, agentic AI and physical AI. | 🟣 OSS | 30.5k |
+| [Microsoft GenAI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) | 21 lessons on building with generative AI. | 🟣 OSS | 125.8k |
+| [ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all. | 🟣 OSS | 92.9k |
+| [llm-course](https://github.com/mlabonne/llm-course) | LLM roadmap with Colab notebooks. | 🟣 OSS | 85.9k |
+| [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | 12-week AI curriculum. | 🟣 OSS | 72.1k |
+| [Made-With-ML](https://github.com/GokuMohandas/Made-With-ML) | Learn how to develop, deploy and iterate on production-grade ML applications. | 🟣 OSS | 50.5k |
+| [cs249rbook](https://github.com/harvard-edge/cs249r_book) | Harvard machine learning systems textbook covering scaling, agentic AI and physical AI. | 🟣 OSS | 30.6k |
 | [fastbook](https://github.com/fastai/fastbook) | The fast.ai deep learning book as Jupyter notebooks. | 🟣 OSS | 25.6k |
 | [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) | ML algorithms implemented from scratch in Python. | 🟣 OSS | 24.9k |
 | [CV](https://github.com/AccumulateMore/CV) | Chinese deep learning notes from PyTorch, d2l, Andrew Ng and LLM agent courses. | 🟣 OSS | 24.4k |
@@ -33,23 +33,23 @@ Courses, cookbooks, tutorials and reference architectures.
 | [udlbook](https://github.com/udlbook/udlbook) | Understanding Deep Learning, the book by Simon Prince, with notebooks. | 🟣 OSS | 10.2k |
 | [transformer-explainer](https://github.com/poloclub/transformer-explainer) | Interactive visualization that explains how LLM Transformer models work. | 🟣 OSS | 9.3k |
 | [LangChain-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/LangChain-Chinese-Getting-Started-Guide) | Chinese getting started guide for LangChain. | 🟣 OSS | 9.1k |
-| [ai-infra-book](https://github.com/bojieli/ai-infra-book) | Chinese open-source book on quantitative analysis and system design of LLM training and inference. | 🟣 OSS | 8.8k |
+| [ai-infra-book](https://github.com/bojieli/ai-infra-book) | Chinese open-source book on quantitative analysis and system design of LLM training and inference. | 🟣 OSS | 9k |
 | [Machine-Learning-Specialization-Coursera](https://github.com/greyhatguy007/Machine-Learning-Specialization-Coursera) | Notes and solutions for Andrew Ng's Machine Learning Specialization. | 🟣 OSS | 8.2k |
 | [learning](https://github.com/amitness/learning) | A personal log of learning notes on deep learning and machine learning. | 🟣 OSS | 7k |
 | [smol-course](https://github.com/huggingface/smol-course) | Course on aligning small language models. | 🟣 OSS | 6.8k |
 | [learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) | Educational guide and free resources for learning AI engineering and LLMs from scratch. | 🟣 OSS | 6.3k |
 | [AI-Crash-Course](https://github.com/henrythe9th/AI-Crash-Course) | AI crash course to help busy builders catch up to the public frontier of AI research. | 🟣 OSS | 6.3k |
-| [dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding) | Explanations of AI coding terminology and concepts in plain English. | 🟣 OSS | 5.9k |
+| [dictionary-of-ai-coding](https://github.com/mattpocock/dictionary-of-ai-coding) | Explanations of AI coding terminology and concepts in plain English. | 🟣 OSS | 6k |
 | [deep-learning-v2-pytorch](https://github.com/udacity/deep-learning-v2-pytorch) | Projects and exercises for the Udacity Deep Learning Nanodegree. | 🟣 OSS | 5.5k |
 | [machine-learning-book](https://github.com/rasbt/machine-learning-book) | Code for Machine Learning with PyTorch and Scikit-Learn. | 🟣 OSS | 5.5k |
 | [dmls-book](https://github.com/chiphuyen/dmls-book) | Summaries and resources for Designing Machine Learning Systems. | 🟣 OSS | 5.5k |
 | [interpretable-ml-book](https://github.com/christophM/interpretable-ml-book) | Free online book on interpretable machine learning. | 🟣 OSS | 5.4k |
 | [DeepLearning.ai-Summary](https://github.com/mbadry1/DeepLearning.ai-Summary) | Personal notes and summaries on DeepLearning.ai specialization courses. | 🟣 OSS | 5.4k |
 | [start-machine-learning](https://github.com/louisfb01/start-machine-learning) | Complete guide to starting and improving in ML and AI. | 🟣 OSS | 5.3k |
-| [stanford-cme-295-transformers-large-language-models](https://github.com/afshinea/stanford-cme-295-transformers-large-language-models) | Cheat sheets and notes for Stanford's LLM course. | 🟣 OSS | 5.2k |
+| [stanford-cme-295-transformers-large-language-models](https://github.com/afshinea/stanford-cme-295-transformers-large-language-models) | Cheat sheets and notes for Stanford's LLM course. | 🟣 OSS | 5.3k |
 | [datascience](https://github.com/sreeharierk/datascience) | Curated collection of free data science and machine learning learning resources. | 🟣 OSS | 5.1k |
-| [openmlsys](https://github.com/openmlsys/openmlsys) | Textbook on machine learning systems design and implementation. | 🟣 OSS | 4.9k |
 | [AI-Guide-and-Demos-zhCN](https://github.com/Hoper-J/AI-Guide-and-Demos-zh_CN) | Step-by-step Chinese guide to AI/LLM with tutorials, demos, and course assignments. | 🟣 OSS | 4.9k |
+| [openmlsys](https://github.com/openmlsys/openmlsys) | Textbook on machine learning systems design and implementation. | 🟣 OSS | 4.9k |
 | [beat-ai](https://github.com/origin-brain/beat-ai) | Chinese beginner-to-engineer guide to AI, from neural networks to large language models. | 🟣 OSS | 4.7k |
 | [awesome-ai-ml-resources](https://github.com/armankhondker/awesome-ai-ml-resources) | Learn AI/ML for beginners with a roadmap and free resources. | 🟣 OSS | 4.7k |
 | [InfraTech](https://github.com/CalvinXKY/InfraTech) | AI infrastructure knowledge sharing and code exercises covering PyTorch, vLLM, and SGLang. | 🟣 OSS | 4.5k |
@@ -59,7 +59,7 @@ Courses, cookbooks, tutorials and reference architectures.
 | [deep-learning](https://github.com/udacity/deep-learning) | Repo for the Deep Learning Nanodegree Foundations program. | 🟣 OSS | 4.1k |
 | [thorough-pytorch](https://github.com/datawhalechina/thorough-pytorch) | PyTorch tutorial covering deep learning fundamentals with interactive notebooks. | 🟣 OSS | 3.9k |
 | [AI-fundamentals](https://github.com/ForceInjection/AI-fundamentals) | Notes on GPU architecture, CUDA programming, LLM basics and AI agents. | 🟣 OSS | 3.8k |
-| [AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide) | AI infrastructure learning guide from fundamentals to advanced topics. | 🟣 OSS | 3.6k |
+| [AIInfraGuide](https://github.com/caomaolufei/AIInfraGuide) | AI infrastructure learning guide from fundamentals to advanced topics. | 🟣 OSS | 3.7k |
 | [AiLearning-Theory-Applying](https://github.com/ben1234560/AiLearning-Theory-Applying) | Comprehensive learning path for AI theory, NLP, and machine learning. | 🟣 OSS | 3.6k |
 | [nndl-practice](https://github.com/nndl/nndl-practice) | Practical exercises and tutorials for neural networks and deep learning. | 🟣 OSS | 3.6k |
 | [Book7Visualizations-for-Machine-Learning](https://github.com/Visualize-ML/Book7_Visualizations-for-Machine-Learning) | Educational book on machine learning visualizations. | 🟣 OSS | 3.4k |
@@ -73,7 +73,7 @@ Courses, cookbooks, tutorials and reference architectures.
 | [handy-ollama](https://github.com/datawhalechina/handy-ollama) | Educational guide for deploying and using local models with Ollama. | 🟣 OSS | 2.6k |
 | [dynamic-devops-roadmap](https://github.com/DevOpsHiveHQ/dynamic-devops-roadmap) | Pragmatic learning roadmap for DevOps in the AI era. | 🟣 OSS | 2.5k |
 | [Machine-Learning](https://github.com/DorsaRoh/Machine-Learning) | Machine learning algorithms implemented from scratch. | 🟣 OSS | 2.4k |
-| [handson-mlp](https://github.com/ageron/handson-mlp) | Notebooks on machine learning and deep learning fundamentals. | 🟣 OSS | 2.3k |
+| [handson-mlp](https://github.com/ageron/handson-mlp) | Notebooks on machine learning and deep learning fundamentals. | 🟣 OSS | 2.4k |
 | [LLMs-Zero-to-Hero](https://github.com/bbruceyuan/LLMs-Zero-to-Hero) | Chinese-language learning path from beginner to LLM practitioner. | 🟣 OSS | 2.3k |
 | [machine-learning-refined](https://github.com/neonwatty/machine-learning-refined) | Learn machine learning, deep learning, and optimization by building models from scratch in Python. | 🟣 OSS | 2.3k |
 | [theLMbook](https://github.com/aburkov/theLMbook) | Official repository for The Hundred-Page Language Models Book. | 🟣 OSS | 2.2k |
@@ -86,10 +86,10 @@ Courses, cookbooks, tutorials and reference architectures.
 | [pml2-book](https://github.com/probml/pml2-book) | Probabilistic Machine Learning advanced topics book. | 🟣 OSS | 1.6k |
 | [obsidian-ai-orange-book](https://github.com/alchaincyf/obsidian-ai-orange-book) | Guide to rebuilding a personal knowledge base with AI and Obsidian. | 🟣 OSS | 1.5k |
 | [AI-Engineering](https://github.com/Ramakm/AI-Engineering) | Notebooks and files for learning AI from scratch. | 🟣 OSS | 1.5k |
+| [Ai-Engineering-Roadmap](https://github.com/AgenticAiLabs/Ai-Engineering-Roadmap) | Curated open-source curriculum for self-taught AI engineers. | 🟣 OSS | 1.5k |
 | [machine-learning-list](https://github.com/elicit/machine-learning-list) | A comprehensive curriculum for learning foundation models from scratch to frontier. | 🟣 OSS | 1.5k |
 | [easy-learn-ai](https://github.com/ConardLi/easy-learn-ai) | AI learning resources for beginners. | 🟣 OSS | 1.5k |
 | [scikit-learn-mooc](https://github.com/INRIA/scikit-learn-mooc) | Machine learning in Python with scikit-learn MOOC. | 🟣 OSS | 1.5k |
-| [Ai-Engineering-Roadmap](https://github.com/AgenticAiLabs/Ai-Engineering-Roadmap) | Curated open-source curriculum for self-taught AI engineers. | 🟣 OSS | 1.5k |
 | [ai-for-software-engineers](https://github.com/loganthorneloe/ai-for-software-engineers) | A roadmap and guide to AI foundations for software engineers. | 🟣 OSS | 1.4k |
 | [thereisnospoon](https://github.com/dreddnafious/thereisnospoon) | A machine learning primer built from first principles for engineers. | 🟣 OSS | 1.3k |
 | [embodied-ai-start](https://github.com/jiangranlv/embodied-ai-start) | A beginner's guide to embodied AI. | 🟣 OSS | 1.3k |
@@ -104,37 +104,37 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [hello-agents](https://github.com/datawhalechina/hello-agents) | Chinese tutorial on agent principles and practice, building agents from scratch. | 🟣 OSS | 89.9k |
-| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn it, build it, ship it. | 🟣 OSS | 83.3k |
-| [Microsoft: AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) | 18 lessons on building agents. | 🟣 OSS | 83.2k |
-| [ai-agent-book](https://github.com/bojieli/ai-agent-book) | Open-source book on AI agent design principles with chapter code. | 🟣 OSS | 61.5k |
-| [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | In-depth tutorials on LLMs, RAG and agents. | 🟣 OSS | 42.4k |
-| [agents-course](https://github.com/huggingface/agents-course) | The official Hugging Face agents course. | 🟣 OSS | 36.5k |
+| [hello-agents](https://github.com/datawhalechina/hello-agents) | Chinese tutorial on agent principles and practice, building agents from scratch. | 🟣 OSS | 90.5k |
+| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | Learn it, build it, ship it. | 🟣 OSS | 83.8k |
+| [Microsoft: AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) | 18 lessons on building agents. | 🟣 OSS | 83.8k |
+| [ai-agent-book](https://github.com/bojieli/ai-agent-book) | Open-source book on AI agent design principles with chapter code. | 🟣 OSS | 61.9k |
+| [ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | In-depth tutorials on LLMs, RAG and agents. | 🟣 OSS | 42.5k |
+| [agents-course](https://github.com/huggingface/agents-course) | The official Hugging Face agents course. | 🟣 OSS | 36.9k |
 | [Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) | Code for the O'Reilly book. | 🟣 OSS | 30.7k |
 | [system-design-academy](https://github.com/systemdesign42/system-design-academy) | Educational resources and newsletter for AI engineering and system design. | 🟣 OSS | 30.1k |
-| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | Beginner tutorial on agent harness engineering, from zero to one. | 🟣 OSS | 27.2k |
+| [learn-harness-engineering](https://github.com/walkinglabs/learn-harness-engineering) | Beginner tutorial on agent harness engineering, from zero to one. | 🟣 OSS | 27.4k |
 | [llm-action](https://github.com/liguodongiot/llm-action) | Chinese notes and code on LLM principles, training, inference, serving and deployment. | 🟣 OSS | 25.3k |
-| [ai-guide](https://github.com/liyupi/ai-guide) 🔌 | Chinese-language AI learning guide covering vibe coding, agents, skills, RAG, MCP and prompts. | 🟣 OSS | 22.9k |
+| [ai-guide](https://github.com/liyupi/ai-guide) 🔌 | Chinese-language AI learning guide covering vibe coding, agents, skills, RAG, MCP and prompts. | 🟣 OSS | 23.1k |
 | [easy-vibe](https://github.com/datawhalechina/easy-vibe) | Beginner course on vibe coding for people building AI products. | 🟣 OSS | 20.7k |
-| [aie-book](https://github.com/chiphuyen/aie-book) | Resources for Chip Huyen's AI Engineering. | 🟣 OSS | 18.6k |
-| [Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide) | Technical guide and tutorial for embodied AI and robotics. | 🟣 OSS | 17.2k |
+| [aie-book](https://github.com/chiphuyen/aie-book) | Resources for Chip Huyen's AI Engineering. | 🟣 OSS | 18.7k |
+| [Embodied-AI-Guide](https://github.com/TianxingChen/Embodied-AI-Guide) | Technical guide and tutorial for embodied AI and robotics. | 🟣 OSS | 17.3k |
 | [llm-universe](https://github.com/datawhalechina/llm-universe) | Chinese beginner tutorial on building LLM applications with LangChain and RAG. | 🟣 OSS | 14.4k |
-| [all-in-rag](https://github.com/datawhalechina/all-in-rag) | Hands-on tutorial covering the full RAG technology stack for LLM applications. | 🟣 OSS | 13.7k |
-| [AgentGuide](https://github.com/adongwanai/AgentGuide) | Chinese guide to AI agent development covering LangGraph, advanced RAG and LLM interview prep. | 🟣 OSS | 12.8k |
-| [Agent-Learning-Hub](https://github.com/datawhalechina/Agent-Learning-Hub) | A comprehensive learning path and resource collection for AI agents. | 🟣 OSS | 10.1k |
+| [all-in-rag](https://github.com/datawhalechina/all-in-rag) | Hands-on tutorial covering the full RAG technology stack for LLM applications. | 🟣 OSS | 13.8k |
+| [AgentGuide](https://github.com/adongwanai/AgentGuide) | Chinese guide to AI agent development covering LangGraph, advanced RAG and LLM interview prep. | 🟣 OSS | 12.9k |
+| [Agent-Learning-Hub](https://github.com/datawhalechina/Agent-Learning-Hub) | A comprehensive learning path and resource collection for AI agents. | 🟣 OSS | 10.2k |
 | [llmengineering](https://github.com/ed-donner/llm_engineering) | Code for the Mastering LLM Engineering course. | 🟣 OSS | 8.3k |
-| [llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) | Free LLM engineering course with hands-on projects. | 🟣 OSS | 7.9k |
-| [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) 🔌 | Chinese AI agent course covering LangChain, LangGraph, MCP and RAG, with projects and interview prep. | 🟣 OSS | 6.4k |
+| [llm-zoomcamp](https://github.com/DataTalksClub/llm-zoomcamp) | Free LLM engineering course with hands-on projects. | 🟣 OSS | 8k |
+| [ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero) 🔌 | Chinese AI agent course covering LangChain, LangGraph, MCP and RAG, with projects and interview prep. | 🟣 OSS | 6.5k |
 | [vibe-vibe](https://github.com/datawhalechina/vibe-vibe) | A systematic tutorial for learning full-stack development using AI coding assistants. | 🟣 OSS | 6.3k |
 | [ai-notes](https://github.com/swyxio/ai-notes) | A collection of notes and resources for software engineers tracking AI developments. | 🟣 OSS | 6.3k |
 | [LLM-Engineers-Handbook](https://github.com/PacktPublishing/LLM-Engineers-Handbook) | Practical LLM engineer guide: fine-tuning, RAG, deployment, LLMOps. | 🟣 OSS | 5.5k |
-| [ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) | AI system design guide for engineers building production AI systems and evals. | 🟣 OSS | 5k |
+| [ai-system-design-guide](https://github.com/ombharatiya/ai-system-design-guide) | AI system design guide for engineers building production AI systems and evals. | 🟣 OSS | 5.1k |
 | [claude-code-book](https://github.com/lintsinghua/claude-code-book) | Chinese book dissecting Claude Code architecture and how to build your own agent harness. | 🟣 OSS | 4.4k |
 | [Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials](https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials) | A collection of hands-on AI courses covering agents, RAG, and MLOps. | 🟣 OSS | 4k |
-| [agent-academy](https://github.com/microsoft/agent-academy) | Curated lessons for getting started building agents with Copilot Studio. | 🟣 OSS | 3.8k |
+| [agent-academy](https://github.com/microsoft/agent-academy) | Curated lessons for getting started building agents with Copilot Studio. | 🟣 OSS | 3.9k |
 | [Generative-AI-for-beginners-dotnet](https://github.com/microsoft/Generative-AI-for-beginners-dotnet) | Five-lesson course on applying generative AI in .NET applications. | 🟣 OSS | 3.3k |
-| [deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) | Guide to building production agents with LangChain Deep Agents (Chinese). | 🟣 OSS | 3.1k |
 | [langchain-academy](https://github.com/langchain-ai/langchain-academy) | Official LangChain and agent engineering lessons. | 🟣 OSS | 3.1k |
+| [deepagents-in-action](https://github.com/datawhalechina/deepagents-in-action) | Guide to building production agents with LangChain Deep Agents (Chinese). | 🟣 OSS | 3.1k |
 | [openclaw101](https://github.com/mengjian-github/openclaw101) | A learning path and resource hub for building AI personal assistants. | 🟣 OSS | 3k |
 | [Learnprompt](https://github.com/LearnPrompt/LearnPrompt) | Comprehensive open-source curriculum for AI agents and generative AI. | 🟣 OSS | 2.8k |
 | [aicodeguide](https://github.com/automata/aicodeguide) | Roadmap and course for learning to code with AI tools. | 🟣 OSS | 2.8k |
@@ -148,7 +148,7 @@ Courses, cookbooks, tutorials and reference architectures.
 | [second-brain-os](https://github.com/undefined-ui/second-brain-os) | Guides, resources and handbooks for AI engineers and personal knowledge bases. | 🟣 OSS | 1.7k |
 | [agent-skills-with-anthropic](https://github.com/datawhalechina/agent-skills-with-anthropic) | Chinese translations and tutorials for Andrew Ng's agent skills course with Anthropic. | 🟣 OSS | 1.6k |
 | [generativeaiwithlangchain](https://github.com/benman1/generative_ai_with_langchain) | Companion code for a book on building LLM applications and agents with LangChain and LangGraph. | 🟣 OSS | 1.5k |
-| [agentic-ai](https://github.com/datawhalechina/agentic-ai) | Chinese translation and study guide for Andrew Ng's Agentic AI course. | 🟣 OSS | 1.4k |
+| [agentic-ai](https://github.com/datawhalechina/agentic-ai) | Chinese translation and study guide for Andrew Ng's Agentic AI course. | 🟣 OSS | 1.5k |
 | [zero2Agent](https://github.com/ranxi2001/zero2Agent) | An agent tutorial website for job seekers covering technical routes and interview questions. | 🟣 OSS | 1.3k |
 | [time-to-first-token](https://github.com/patchy631/time-to-first-token) | A 10-week, 30-minutes-a-day roadmap for LLM inference serving and optimization. | 🟣 OSS | 1.3k |
 | [learn-agent-architecture](https://github.com/hardness1020/learn-agent-architecture) | Learn AI agents from scratch. | 🟣 OSS | 1.3k |
@@ -157,21 +157,21 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [prompts.chat](https://github.com/f/prompts.chat) | F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free. | 🟣 OSS | 180k |
-| [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. | 🟣 OSS | 80.8k |
-| [Prompt-Eng-Interactive-Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Anthropic's interactive prompt engineering tutorial. | 🟣 OSS | 40.7k |
-| [prompt-master](https://github.com/nidhinjs/prompt-master) | Claude skill that writes accurate prompts for any AI tool. | 🟣 OSS | 16.9k |
+| [prompts.chat](https://github.com/f/prompts.chat) | F.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free. | 🟣 OSS | 180.5k |
+| [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. | 🟣 OSS | 81k |
+| [Prompt-Eng-Interactive-Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | Anthropic's interactive prompt engineering tutorial. | 🟣 OSS | 40.9k |
+| [prompt-master](https://github.com/nidhinjs/prompt-master) | Claude skill that writes accurate prompts for any AI tool. | 🟣 OSS | 17.3k |
 | [LangGPT](https://github.com/langgptai/LangGPT) | Structured prompt framework for becoming a prompt expert. | 🟣 OSS | 12.8k |
-| [ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) | Searchable prompt library for ChatGPT, Claude, Gemini, and Cursor with multilingual support. | 🟣 OSS | 9k |
+| [ChatGPT-Shortcut](https://github.com/rockbenben/ChatGPT-Shortcut) | Searchable prompt library for ChatGPT, Claude, Gemini, and Cursor with multilingual support. | 🟣 OSS | 9.1k |
 | [PromptEngineering](https://github.com/NirDiamant/Prompt_Engineering) | 22 prompt engineering techniques with hands-on notebooks. | 🟣 OSS | 8k |
-| [gepa](https://github.com/gepa-ai/gepa) | AI-powered reflective optimization for prompts and code. | 🟣 OSS | 7.8k |
+| [gepa](https://github.com/gepa-ai/gepa) | AI-powered reflective optimization for prompts and code. | 🟣 OSS | 7.9k |
 | [Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) | Hand-curated prompt engineering resources and guides. | 🟣 OSS | 6.5k |
 | [SuperPrompt](https://github.com/NeoVertex1/SuperPrompt) | A collection of engineered prompts designed to explore and understand AI agent behavior. | 🟣 OSS | 6.4k |
 | [wonderful-prompts](https://github.com/langgptai/wonderful-prompts) | A collection of curated prompts to improve ChatGPT usability and interaction. | 🟣 OSS | 6.4k |
 | [awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts) | A curated collection of prompts for using Claude better. | 🟣 OSS | 5.6k |
 | [poml](https://github.com/microsoft/poml) | Markup language for orchestrating and structuring LLM prompts. | 🟣 OSS | 5k |
 | [awesome-notebookLM-prompts](https://github.com/serenakeyitan/awesome-notebookLM-prompts) | A curated collection of NotebookLM slide prompts for AI-assisted presentation creation. | 🟣 OSS | 4.9k |
-| [REA-Prompts](https://github.com/JoasASantos/REA-Prompts) | Prompt collection for reverse-engineering programs using the REA technique. | 🟣 OSS | 4.7k |
+| [REA-Prompts](https://github.com/JoasASantos/REA-Prompts) | Prompt collection for reverse-engineering programs using the REA technique. | 🟣 OSS | 4.8k |
 | [Promptify](https://github.com/promptslab/Promptify) | Prompt engineering and versioning toolkit for structured output. | 🟣 OSS | 4.6k |
 | [vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) | Templates for PRDs, tech designs and MVP workflows. | 🟣 OSS | 3.3k |
 | [seedance-prompt-skill](https://github.com/songguoxs/seedance-prompt-skill) | A prompt skill to generate video prompts for Seedance 2.0. | 🟣 OSS | 3.1k |
@@ -193,17 +193,17 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [google-research](https://github.com/google-research/google-research) | Code for Google Research papers. | 🟣 OSS | 39.7k |
-| [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | GenAI research updates and interview prep. | 🟣 OSS | 30.6k |
+| [google-research](https://github.com/google-research/google-research) | Code for Google Research papers. | 🟣 OSS | 39.9k |
+| [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | GenAI research updates and interview prep. | 🟣 OSS | 30.7k |
 | [mamba](https://github.com/state-spaces/mamba) | Selective state-space sequence models; the leading Transformer alternative. | 🟣 OSS | 19.1k |
 | [OpenMythos](https://github.com/kyegomez/OpenMythos) | Theoretical reconstruction of the Claude Mythos model architecture. | 🟣 OSS | 14.9k |
 | [AI-Papers-of-the-Week](https://github.com/dair-ai/AI-Papers-of-the-Week) | Highlighting the top ML papers every week. | 🟣 OSS | 13.4k |
 | [Gorilla](https://github.com/ShishirPatil/gorilla) | Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls). | 🟣 OSS | 13.1k |
-| [cosmos](https://github.com/NVIDIA/cosmos) | NVIDIA's open world models, datasets and tools for physical AI. | 🟣 OSS | 12.6k |
-| [Research-Starter-Kit](https://github.com/LAMDA-NeSy/Research-Starter-Kit) | Starter guide to doing AI research and writing papers (Chinese). | 🟣 OSS | 11k |
+| [cosmos](https://github.com/NVIDIA/cosmos) | NVIDIA's open world models, datasets and tools for physical AI. | 🟣 OSS | 12.7k |
+| [Research-Starter-Kit](https://github.com/LAMDA-NeSy/Research-Starter-Kit) | Starter guide to doing AI research and writing papers (Chinese). | 🟣 OSS | 11.2k |
 | [oasis](https://github.com/camel-ai/oasis) | OASIS: Open Agent Social Interaction Simulations with One Million Agents. | 🟣 OSS | 5.5k |
-| [flowmatching](https://github.com/facebookresearch/flow_matching) | PyTorch library for flow matching algorithms with text and image examples. | 🟣 OSS | 4.9k |
 | [deepseek-ai/Engram](https://github.com/deepseek-ai/Engram) | Conditional Memory via Scalable Lookup: A New Axis of Sparsity for Large Language Models. | 🟣 OSS | 4.9k |
+| [flowmatching](https://github.com/facebookresearch/flow_matching) | PyTorch library for flow matching algorithms with text and image examples. | 🟣 OSS | 4.9k |
 | [RAGEN](https://github.com/mll-lab-nu/RAGEN) | Agent RL framework for LLM agents: multi-turn reinforcement learning with StarPO and reasoning-collapse diagnostics. | 🟣 OSS | 2.9k |
 | [dllm](https://github.com/ZHZisZZ/dllm) | Implementation of diffusion-based language modeling. | 🟣 OSS | 2.7k |
 | [Paper-Notes](https://github.com/zhaoyang97/Paper-Notes) | Chinese-language notes explaining thousands of AI, LLM, NLP and CV conference papers. | 🟣 OSS | 2.5k |
@@ -215,8 +215,8 @@ Courses, cookbooks, tutorials and reference architectures.
 | [awesome-multi-agent-papers](https://github.com/kyegomez/awesome-multi-agent-papers) | Best multi-agent papers. | 🟣 OSS | 1.7k |
 | [agent-apprenticeship](https://github.com/ray-r-ren/agent-apprenticeship) | The living ecosystem where AI agents complete tasks through workflow loops, improve through iterative execution, are evaluated by mentor age. | 🟣 OSS | 1.6k |
 | [CategoryTheoryMachineLearning](https://github.com/bgavran/Category_Theory_Machine_Learning) | List of papers studying machine learning through category theory. | 🟣 OSS | 1.6k |
-| [RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | Domain-general framework turning world-model predictions and interaction feedback into recursive self-improvement for agents. | 🟣 OSS | 1.2k |
-| [OpenWAM](https://github.com/OpenWAM-Official/OpenWAM) | An open framework for world-action model pretraining in robotics. | 🟣 OSS | 1.2k |
+| [RSI-Anything](https://github.com/Gen-Verse/RSI-Anything) | Domain-general framework turning world-model predictions and interaction feedback into recursive self-improvement for agents. | 🟣 OSS | 1.3k |
+| [OpenWAM](https://github.com/OpenWAM-Official/OpenWAM) | An open framework for world-action model pretraining in robotics. | 🟣 OSS | 1.3k |
 | [CORAL](https://github.com/Human-Agent-Society/CORAL) | Open-source autoresearch powered by autonomous coding agents. Run Claude Code, OpenCode, and Codex with grading, shared knowledge, and multi. | 🟣 OSS | 1.2k |
 | [ASI-Arch](https://github.com/GAIR-NLP/ASI-Arch) | Research framework for automated model architecture discovery. | 🟣 OSS | 1.2k |
 | [Rethinking-OPD](https://github.com/Thinking-Space/Rethinking-OPD) | Research paper rethinking the phenomenology, mechanism, and recipe of on-policy distillation. | 🟣 OSS | 1.1k |
@@ -226,12 +226,12 @@ Courses, cookbooks, tutorials and reference architectures.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [verl](https://github.com/verl-project/verl) | Hybrid RL training framework for large language models. | 🟣 OSS | 24.6k |
-| [trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | 🟣 OSS | 20k |
+| [trl](https://github.com/huggingface/trl) | Train transformer language models with reinforcement learning. | 🟣 OSS | 20.1k |
 | [ms-swift](https://github.com/modelscope/ms-swift) | Scalable fine-tuning and deployment framework for large models. | 🟣 OSS | 16.3k |
-| [ART](https://github.com/OpenPipe/ART) | Train multi-step agents for real-world tasks with reinforcement learning. | 🟣 OSS | 10.9k |
+| [ART](https://github.com/OpenPipe/ART) | Train multi-step agents for real-world tasks with reinforcement learning. | 🟣 OSS | 11k |
 | [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF) | Open-source RLHF framework for training aligned LLMs. | 🟣 OSS | 10.2k |
 | [oumi](https://github.com/oumi-ai/oumi) | Fine-tune, evaluate and deploy open models with SFT and RL. | 🟣 OSS | 9.4k |
-| [slime](https://github.com/THUDM/slime) | LLM training framework built for scaling reinforcement learning. | 🟣 OSS | 8.9k |
+| [slime](https://github.com/THUDM/slime) | LLM training framework built for scaling reinforcement learning. | 🟣 OSS | 9k |
 | [PufferLib](https://github.com/PufferAI/PufferLib) | High-performance reinforcement learning framework for complex environments. | 🟣 OSS | 7.1k |
 | [AReaL](https://github.com/areal-project/AReaL) | Reinforcement learning system for training LLM-based agent applications. | 🟣 OSS | 6k |
 | [OpenClaw-RL](https://github.com/Gen-Verse/OpenClaw-RL) | Train any agent with reinforcement learning from conversations. | 🟣 OSS | 5.8k |
@@ -242,31 +242,31 @@ Courses, cookbooks, tutorials and reference architectures.
 | [simpleRL-reason](https://github.com/hkust-nlp/simpleRL-reason) | Simple reinforcement learning training for reasoning. | 🟣 OSS | 3.9k |
 | [rlhf-book](https://github.com/natolambert/rlhf-book) | Textbook on reinforcement learning from human feedback. | 🟣 OSS | 2.6k |
 | [Group-in-Group Policy Optimization for LLM Agent Training](https://github.com/langfengQ/verl-agent) | Extension of veRL for training LLM agents with RL. | 🟣 OSS | 2.5k |
-| [prime-rl](https://github.com/PrimeIntellect-ai/prime-rl) | Distributed RL infrastructure for training reasoning models. | 🟣 OSS | 2.3k |
+| [prime-rl](https://github.com/PrimeIntellect-ai/prime-rl) | Distributed RL infrastructure for training reasoning models. | 🟣 OSS | 2.4k |
 | [RL](https://github.com/NVIDIA-NeMo/RL) | Scalable RL post-training library for large language models. | 🟣 OSS | 2.2k |
-| [agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab) | A laboratory for studying and reproducing reinforcement learning algorithms for LLM agents. | 🟣 OSS | 1.8k |
+| [agentic-rl-lab](https://github.com/datawhalechina/agentic-rl-lab) | A laboratory for studying and reproducing reinforcement learning algorithms for LLM agents. | 🟣 OSS | 1.9k |
 | [Agent-R1](https://github.com/AgentR1/Agent-R1) | Framework for training LLM agents with end-to-end reinforcement learning. | 🟣 OSS | 1.7k |
 | [labs-molt](https://github.com/NVIDIA-NeMo/labs-molt) | Scalable, agentic-first RL framework for training and evaluating language model agents. | 🟣 OSS | 1.4k |
 | [TTRL](https://github.com/PRIME-RL/TTRL) | Official implementation of Test-Time Reinforcement Learning. | 🟣 OSS | 1.1k |
 | [SkillRL](https://github.com/aiming-lab/SkillRL) | NeurIPS 2026 research on recursive skill-augmented reinforcement learning for agents. | 🟣 OSS | 1.1k |
 | [UniRL](https://github.com/Tencent-Hunyuan/UniRL) | Framework for reinforcement learning of unified multimodal models. | 🟣 OSS | 1.1k |
-| [ROLL](https://github.com/alibaba/ROLL) | Scaling library for reinforcement learning with large language models. | 🟣 OSS | 5 |
+| [ROLL](https://github.com/alibaba/ROLL) | Scaling library for reinforcement learning with large language models. | 🟣 OSS | 13 |
 
 ## Build it from scratch
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step. | 🟣 OSS | 110k |
-| [minimind](https://github.com/jingyaogong/minimind) | Train a 64M-parameter LLM from scratch in just 2h! | 🟣 OSS | 77k |
+| [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | Implement a ChatGPT-like LLM in PyTorch from scratch, step by step. | 🟣 OSS | 110.3k |
+| [minimind](https://github.com/jingyaogong/minimind) | Train a 64M-parameter LLM from scratch in just 2h! | 🟣 OSS | 77.7k |
 | [annotateddeeplearningpaperimplementations](https://github.com/labmlai/annotated_deep_learning_paper_implementations) | Paper implementations with line-by-line notes. | 🟣 OSS | 67.9k |
-| [nanochat](https://github.com/karpathy/nanochat) | The best ChatGPT that $100 can buy. | 🟣 OSS | 61.3k |
-| [happy-llm](https://github.com/datawhalechina/happy-llm) | Chinese tutorial on building large language models from scratch. | 🟣 OSS | 35.3k |
+| [nanochat](https://github.com/karpathy/nanochat) | The best ChatGPT that $100 can buy. | 🟣 OSS | 61.5k |
+| [happy-llm](https://github.com/datawhalechina/happy-llm) | Chinese tutorial on building large language models from scratch. | 🟣 OSS | 35.4k |
 | [vit-pytorch](https://github.com/lucidrains/vit-pytorch) | Vision Transformer implementations for study. | 🟣 OSS | 25.6k |
-| [micrograd](https://github.com/karpathy/micrograd) | Tiny autograd engine; build backpropagation from scratch. | 🟣 OSS | 19.4k |
+| [micrograd](https://github.com/karpathy/micrograd) | Tiny autograd engine; build backpropagation from scratch. | 🟣 OSS | 19.5k |
 | [nano-vllm](https://github.com/GeeeekExplorer/nano-vllm) | Minimal from-scratch reimplementation of vLLM for learning how it works. | 🟣 OSS | 16.9k |
-| [train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) | Step-by-step guide to training an LLM, from downloading data to generating text. | 🟣 OSS | 13.4k |
+| [train-llm-from-scratch](https://github.com/FareedKhan-dev/train-llm-from-scratch) | Step-by-step guide to training an LLM, from downloading data to generating text. | 🟣 OSS | 13.5k |
 | [llm-beginner](https://github.com/nndl/llm-beginner) | Chinese e-book with six coding tasks from Transformer and mini-GPT to RAG and coding agents. | 🟣 OSS | 6.9k |
-| [reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) | Step-by-step guide to implementing a reasoning LLM in PyTorch from scratch. | 🟣 OSS | 6.2k |
+| [reasoning-from-scratch](https://github.com/rasbt/reasoning-from-scratch) | Step-by-step guide to implementing a reasoning LLM in PyTorch from scratch. | 🟣 OSS | 6.3k |
 | [tiny-llm](https://github.com/skyzh/tiny-llm) | Build a tiny vLLM from scratch to learn LLM inference systems on Apple Silicon. | 🟣 OSS | 5.9k |
 | [mini-sglang](https://github.com/sgl-project/mini-sglang) | Compact reimplementation of SGLang that demystifies modern LLM serving. | 🟣 OSS | 5.8k |
 | [ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) | Build AI agents from scratch with local LLMs, covering function calling, memory and ReAct. | 🟣 OSS | 4.9k |
@@ -275,7 +275,7 @@ Courses, cookbooks, tutorials and reference architectures.
 | [flypythoncom/python](https://github.com/flypythoncom/python) | Interactive Python challenge courses designed for AI coding agents to teach and verify. | 🟣 OSS | 4.2k |
 | [claw0](https://github.com/shareAI-lab/claw0) | Step-by-step sections for building an OpenClaw-style agent from scratch. | 🟣 OSS | 3.5k |
 | [claude-code-from-scratch](https://github.com/Windy3f3f3f3f/claude-code-from-scratch) | Step-by-step tutorial for building a Claude Code-style coding agent from scratch. | 🟣 OSS | 2.9k |
-| [zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | Course on LLM inference: build a mini-sglang from scratch, then read the SGLang source. | 🟣 OSS | 2.5k |
+| [zero-to-sglang](https://github.com/datawhalechina/zero-to-sglang) | Course on LLM inference: build a mini-sglang from scratch, then read the SGLang source. | 🟣 OSS | 2.6k |
 | [pi-textbook](https://github.com/hahhforest/pi-textbook) | Chinese hands-on textbook that builds a Pi-style agent from scratch across 15 checkpoints. | 🟣 OSS | 1.5k |
 
 ## Interpretability
@@ -307,13 +307,13 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | From vibe coding to agentic engineering. | 🟣 OSS | 69.9k |
-| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Skills that embed modern web platform expertise and best practices directly into coding agents. | 🟣 OSS | 30.7k |
+| [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | From vibe coding to agentic engineering. | 🟣 OSS | 74.7k |
+| [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Skills that embed modern web platform expertise and best practices directly into coding agents. | 🟣 OSS | 31.3k |
 | [context-engineering-intro](https://github.com/coleam00/context-engineering-intro) | Practical introduction to context engineering. | 🟣 OSS | 13.9k |
-| [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices. | 🟣 OSS | 13k |
-| [claude-code-tips](https://github.com/ykdojo/claude-code-tips) | 45+ tips for getting the most out of Claude Code. | 🟣 OSS | 10.4k |
+| [modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices. | 🟣 OSS | 13.1k |
+| [claude-code-tips](https://github.com/ykdojo/claude-code-tips) | 45+ tips for getting the most out of Claude Code. | 🟣 OSS | 10.5k |
 | [Context-Engineering](https://github.com/jasontang-ai/Context-Engineering) | Guide to filling the context window with just the right information. | 🟣 OSS | 9.3k |
-| [claude-code-guide](https://github.com/zebbern/claude-code-guide) | Setup, commands, workflows, agents, skills, and tips from beginner to power user. | 🟣 OSS | 4.7k |
+| [claude-code-guide](https://github.com/zebbern/claude-code-guide) | Setup, commands, workflows, agents, skills, and tips from beginner to power user. | 🟣 OSS | 4.8k |
 | [claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows) | Battle-tested workflows from day-one Claude Code use. | 🟣 OSS | 3.9k |
 | [Claude-Code-Quest](https://github.com/wesammustafa/Claude-Code-Quest) | Practical guide with mental models and copy-paste examples. | 🟣 OSS | 3.8k |
 | [harness-books](https://github.com/wquguru/harness-books) | Books on harness engineering, context governance, and multi-agent verification. | 🟣 OSS | 3.3k |
@@ -329,14 +329,14 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | Mathematical foundations of reinforcement learning textbook and resources. | 🟣 OSS | 18.8k |
+| [Book-Mathematical-Foundation-of-Reinforcement-Learning](https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning) | Mathematical foundations of reinforcement learning textbook and resources. | 🟣 OSS | 18.9k |
 | [easy-rl](https://github.com/datawhalechina/easy-rl) | Chinese reinforcement learning tutorial covering DQN, PPO, DDPG and other algorithms. | 🟣 OSS | 15k |
 | [stable-baselines3](https://github.com/DLR-RM/stable-baselines3) | Reliable reinforcement learning baselines in PyTorch. | 🟣 OSS | 14.1k |
 | [cleanrl](https://github.com/vwxyzjn/cleanrl) | Clean single-file implementations of RL algorithms. | 🟣 OSS | 10.8k |
 | [LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide) | A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers). | 🟣 OSS | 10.2k |
 | [PracticalRL](https://github.com/yandexdataschool/Practical_RL) | Open course and tutorial repository covering practical reinforcement learning. | 🟣 OSS | 6.6k |
-| [deep-rl-class](https://github.com/huggingface/deep-rl-class) | Official Hugging Face deep reinforcement learning course. | 🟣 OSS | 5.1k |
 | [hands-on-modern-rl](https://github.com/walkinglabs/hands-on-modern-rl) | Hands-on curriculum from basic RL to LLM alignment, RLVR and agentic systems. | 🟣 OSS | 5.1k |
+| [deep-rl-class](https://github.com/huggingface/deep-rl-class) | Official Hugging Face deep reinforcement learning course. | 🟣 OSS | 5.1k |
 | [reinforcement-learning](https://github.com/rlcode/reinforcement-learning) | Minimal and clean reinforcement learning examples. | 🟣 OSS | 3.7k |
 | [Deep-Reinforcement-Learning-Hands-On](https://github.com/PacktPublishing/Deep-Reinforcement-Learning-Hands-On) | Educational code repository for deep reinforcement learning. | 🟣 OSS | 3.1k |
 | [drl-zh](https://github.com/alessiodm/drl-zh) | Educational resource for learning deep reinforcement learning from scratch. | 🟣 OSS | 2.3k |
@@ -351,17 +351,17 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | Examples and guides for using the OpenAI API. | 🟣 OSS | 78.2k |
-| [Anthropic Cookbook](https://github.com/anthropics/claude-cookbooks) | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. | 🟣 OSS | 56.3k |
+| [OpenAI Cookbook](https://github.com/openai/openai-cookbook) | Examples and guides for using the OpenAI API. | 🟣 OSS | 78.6k |
+| [Anthropic Cookbook](https://github.com/anthropics/claude-cookbooks) | A collection of notebooks/recipes showcasing some fun and effective ways of using Claude. | 🟣 OSS | 56.6k |
 | [llama-cookbook](https://github.com/meta-llama/llama-cookbook) | Meta's recipes for inference, fine-tuning and RAG with Llama. | 🟣 OSS | 18.6k |
-| [cookbook](https://github.com/google-gemini/cookbook) | Google Gemini API examples and guides. | 🟣 OSS | 18.2k |
-| [generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Google Cloud generative AI samples and notebooks. | 🟣 OSS | 18.1k |
+| [cookbook](https://github.com/google-gemini/cookbook) | Google Gemini API examples and guides. | 🟣 OSS | 18.3k |
+| [generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) | Google Cloud generative AI samples and notebooks. | 🟣 OSS | 18.2k |
 | [notebooks](https://github.com/roboflow/notebooks) | Tutorial notebooks on computer vision models from ResNet to RF-DETR, YOLO11, SAM 3 and Qwen3-VL. | 🟣 OSS | 9.8k |
 | [bRAG-langchain](https://github.com/bragai/bRAG-langchain) | Everything you need to know to build your own RAG application. | 🟣 OSS | 4.2k |
 | [PhiCookBook](https://github.com/microsoft/PhiCookBook) | Book and cookbook for getting started with Microsoft's Phi family of small language models. | 🟣 OSS | 3.9k |
 | [codex-orange-book](https://github.com/bozhouDev/codex-orange-book) | Comprehensive guide and manual for using Codex in real-world scenarios. | 🟣 OSS | 3.6k |
 | [tinyfish-cookbook](https://github.com/tinyfish-io/tinyfish-cookbook) | Sample apps and recipes built with the TinyFish web agent. | 🟣 OSS | 2.4k |
-| [openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) | Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments. | 🟣 OSS | 1.9k |
+| [openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) | Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments. | 🟣 OSS | 2k |
 | [musicinformationretrieval.com](https://github.com/musicinformationretrieval/musicinformationretrieval.com) | Instructional notebooks on music information retrieval. | 🟣 OSS | 1.3k |
 | [together-cookbook](https://github.com/togethercomputer/together-cookbook) | A collection of notebooks/recipes showcasing usecases of open-source models with Together AI. | 🟣 OSS | 1.2k |
 
@@ -369,8 +369,8 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source agent, skill and RAG apps. | 🟣 OSS | 148.1k |
-| [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | 500 agent use cases with implementations. | 🟣 OSS | 41.3k |
+| [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 100+ open-source agent, skill and RAG apps. | 🟣 OSS | 148.8k |
+| [500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | 500 agent use cases with implementations. | 🟣 OSS | 41.4k |
 | [awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases) | Real-world OpenClaw use cases. | 🟣 OSS | 31.6k |
 | [GenAIAgents](https://github.com/NirDiamant/GenAI_Agents) | 50+ tutorials and implementations for Generative AI Agent techniques, from basic conversational bots to complex multi-agent systems. | 🟣 OSS | 25.3k |
 | [agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | Code-first tutorials for production GenAI agents. | 🟣 OSS | 22.1k |
@@ -379,22 +379,22 @@ Courses, cookbooks, tutorials and reference architectures.
 | [GenAI-Showcase](https://github.com/mongodb-developer/GenAI-Showcase) | Collection of examples and sample applications for RAG and AI agents. | 🟣 OSS | 4.3k |
 | [AWS Bedrock AgentCore](https://github.com/awslabs/agentcore-samples) | Sample code for building and deploying production AI agents on Amazon Bedrock AgentCore. | 🟣 OSS | 3.6k |
 | [aspire-samples](https://github.com/microsoft/aspire-samples) | Sample apps demonstrating Aspire integration across languages and cloud scenarios. | 🟣 OSS | 1.2k |
-| [xianxia-AI-town-AI](https://github.com/zblcving9-gif/xianxia-AI-town-AI-) | Large model-driven NPC decision making for virtual worlds. | 🟣 OSS | 1.2k |
+| [xianxia-AI-town-AI](https://github.com/zblcving9-gif/xianxia-AI-town-AI-) | Large model-driven NPC decision making for virtual worlds. | 🟣 OSS | 1.1k |
 
 ## System prompt collections
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | Complete collection of Claude Code system prompts and tool definitions. | 🟣 OSS | 13.3k |
+| [claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts) | Complete collection of Claude Code system prompts and tool definitions. | 🟣 OSS | 13.4k |
 | [chatgptsystemprompt](https://github.com/LouisShark/chatgpt_system_prompt) | Collection of GPT system prompts and prompt injection security knowledge. | 🟣 OSS | 10.9k |
-| [capsule-identity](https://github.com/unicity-aos/capsule-identity) | System prompt builder that assembles agent identity from workspace config. | 🟣 OSS | 8.4k |
-| [mattpocock-skills-zh-CN](https://github.com/vinvcn/mattpocock-skills-zh-CN) | Chinese localization of developer system prompts and agent skills for Claude and Codex. | 🟣 OSS | 6.6k |
+| [capsule-identity](https://github.com/unicity-aos/capsule-identity) | System prompt builder that assembles agent identity from workspace config. | 🟣 OSS | 7.9k |
+| [mattpocock-skills-zh-CN](https://github.com/vinvcn/mattpocock-skills-zh-CN) | Chinese localization of developer system prompts and agent skills for Claude and Codex. | 🟣 OSS | 6.8k |
 | [awesome-ai-system-prompts](https://github.com/dontriskit/awesome-ai-system-prompts) | Collection of system prompts from AI tools such as ChatGPT, Claude, Manus, v0 and Windsurf. | 🟣 OSS | 6.3k |
 | [TheBigPromptLibrary](https://github.com/0xeb/TheBigPromptLibrary) | A collection of prompts, system prompts and LLM instructions. | 🟣 OSS | 5.6k |
 | [yao-open-prompts](https://github.com/yaojingang/yao-open-prompts) | A bilingual AI prompt library for prompt engineering across various scenarios. | 🟣 OSS | 3k |
 | [chatgpt-custom-instructions](https://github.com/DenisSergeevitch/chatgpt-custom-instructions) | Collection of custom instructions and system prompts for ChatGPT. | 🟣 OSS | 2.8k |
 | [system-prompts-and-models-of-ai-tools-chinese](https://github.com/IsHexx/system-prompts-and-models-of-ai-tools-chinese) | Chinese system prompts collection for AI coding tools. | 🟣 OSS | 1.3k |
-| [claude-code-prompts](https://github.com/repowise-dev/claude-code-prompts) | Prompt templates for AI coding agents including system prompts and multi-agent coordination. | 🟣 OSS | 1.2k |
+| [claude-code-prompts](https://github.com/repowise-dev/claude-code-prompts) | Prompt templates for AI coding agents including system prompts and multi-agent coordination. | 🟣 OSS | 1.3k |
 
 ## Templates & starter kits
 
@@ -420,7 +420,7 @@ Courses, cookbooks, tutorials and reference architectures.
 | [all-agentic-architectures](https://github.com/FareedKhan-dev/all-agentic-architectures) | 35 production-grade agentic AI architectures with runnable implementations. | 🟣 OSS | 4.8k |
 | [Generativeaiexamples](https://github.com/NVIDIA/GenerativeAIExamples) | Reference workflows for generative AI on GPUs. | 🟣 OSS | 4.3k |
 | [wanwu](https://github.com/UnicomAI/wanwu) | Enterprise multi-tenant agent platform with workflows, RAG and model management. | 🟣 OSS | 2.4k |
-| [Heym](https://github.com/heymrun/heym) 🔌 | Platform for building, orchestrating and monitoring agentic systems and automations. | 🟣 OSS | 1.9k |
+| [Heym](https://github.com/heymrun/heym) 🔌 | Platform for building, orchestrating and monitoring agentic systems and automations. | 🟣 OSS | 1.5k |
 | [TypedAI](https://github.com/TrafficGuard/typedai) | TypeScript AI platform with chat, autonomous agents and a software developer agent. | 🟣 OSS | 1.2k |
 | [JamAIBase](https://github.com/EmbeddedLLM/JamAIBase) | Spreadsheet-style backend for chaining LLM cells into AI pipelines. | 🟣 OSS | 1.1k |
 | [production-grade-agentic-system](https://github.com/FareedKhan-dev/production-grade-agentic-system) | The seven layers of a production agentic system. | 🟣 OSS | 1k |
@@ -429,7 +429,7 @@ Courses, cookbooks, tutorials and reference architectures.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [heretic](https://github.com/p-e-w/heretic) 🗄️ | Automatic censorship removal for language models through abliteration. | 🟣 OSS | 47.2k |
+| [heretic](https://github.com/p-e-w/heretic) 🗄️ | Automatic censorship removal for language models through abliteration. | 🟣 OSS | 49.3k |
 | [EasyEdit](https://github.com/zjunlp/EasyEdit) | Easy-to-use knowledge editing framework for LLMs. | 🟣 OSS | 3k |
 | [pyreft](https://github.com/stanfordnlp/pyreft) | Python library for representation fine-tuning of LLMs. | 🟣 OSS | 1.6k |
 

@@ -10,7 +10,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 40.5k |
+| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 40.7k |
 | [Tavily](https://tavily.com) | Search API built for agents; returns cleaned page content, not just links. | 🟡 Free tier | — |
 | [Exa](https://exa.ai) | Embeddings-based search engine designed for LLM consumption; neural + keyword modes. | 🟡 Free tier | — |
 | [Brave Search API](https://brave.com/search/api) | Independent web index with a privacy-first API. | 🟡 Free tier | — |
@@ -45,17 +45,17 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Research Toolkit](https://github.com/rrrrrredy/research-toolkit) 🔌 | Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks. | 🟣 OSS | 316 |
-| [MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem) 🔌 🎖️ | Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API. | 🟣 OSS | 239 |
-| [octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) 🔌 🎖️ | Deep research agent from Octagon. | 🟣 OSS | 94 |
+| [Research Toolkit](https://github.com/rrrrrredy/research-toolkit) 🔌 | Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks. | 🟣 OSS | 301 |
+| [MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem) 🔌 🎖️ | Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API. | 🟣 OSS | 240 |
+| [octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) 🔌 🎖️ | Deep research agent from Octagon. | 🟣 OSS | 96 |
 | [linkedapi-mcp](https://github.com/Linked-API/linkedapi-mcp) 🔌 🎖️ | Control LinkedIn accounts and retrieve real-time LinkedIn data. | 🟣 OSS | 72 |
 | [webscraping-ai-mcp-server](https://github.com/webscraping-ai/webscraping-ai-mcp-server) 🔌 🎖️ | Web data extraction and scraping via WebScraping.ai. | 🟣 OSS | 44 |
 | [mcp-server-dumplingai](https://github.com/Dumpling-AI/mcp-server-dumplingai) 🔌 🎖️ | Access Dumpling AI's data, web scraping and document conversion APIs. | 🟣 OSS | 30 |
+| [string-ai-mcp](https://github.com/usestring/string-ai-mcp) 🔌 🎖️ | Search the web, fetch URLs and map sites as clean Markdown, getting past anti-bot blocks. | 🟣 OSS | 17 |
 | [dreamworkhq/mcp](https://github.com/dreamworkhq/mcp) 🔌 🎖️ | Dreamwork job search: browse live listings without a key, rank matches against your resume, generate tailored resumes and cover letters, apply and track applications. | 🟣 OSS | 16 |
 | [scrapfly-mcp](https://github.com/scrapfly/scrapfly-mcp) 🔌 🎖️ | Scrapfly web scraping: fetch pages to Markdown or JSON with JavaScript rendering and proxies, take screenshots, extract structured data and drive a cloud browser. | 🟣 OSS | 16 |
-| [string-ai-mcp](https://github.com/usestring/string-ai-mcp) 🔌 🎖️ | Search the web, fetch URLs and map sites as clean Markdown, getting past anti-bot blocks. | 🟣 OSS | 14 |
 | [driflyte-mcp-server](https://github.com/serkan-ozal/driflyte-mcp-server) 🔌 🎖️ | Query and retrieve topic-specific knowledge from recursively crawled and indexed web pages via Driflyte. | 🟣 OSS | 11 |
-| [keenable-mcp](https://github.com/keenableai/keenable-mcp) 🔌 🎖️ | Live web search and clean Markdown page fetching over the Keenable web index. | 🟣 OSS | 10 |
+| [keenable-mcp](https://github.com/keenableai/keenable-mcp) 🔌 🎖️ | Live web search and clean Markdown page fetching over the Keenable web index. | 🟣 OSS | 11 |
 | [shopsavvy-mcp-server](https://github.com/shopsavvy/shopsavvy-mcp-server) 🔌 🎖️ | ShopSavvy product and price data: search by barcode, ASIN or URL, get product details, compare retailer prices and track price history. | 🟣 OSS | 10 |
 | [mcppearch](https://github.com/Pearch-ai/mcp_pearch) 🔌 🎖️ | People search engine for talent discovery. | 🟣 OSS | 9 |
 | [searchcraft-mcp-server](https://github.com/searchcraft-inc/searchcraft-mcp-server) 🔌 🎖️ | Manage Searchcraft clusters, create search indexes, generate an index from a data file and import data from a feed or local JSON file. | 🟣 OSS | 9 |

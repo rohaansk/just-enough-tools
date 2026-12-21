@@ -14,8 +14,8 @@ More curated lists worth following.
 |------|--------------|---------|---------:|
 | [awesome-machine-learning](https://github.com/josephmisiti/awesome-machine-learning) | Curated ML frameworks and libraries by language. | 🟣 OSS | 75k |
 | [awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) | Curated collection of integrations for the DeepSeek API across software and tools. | 🟣 OSS | 40.2k |
-| [500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) | Collection of AI, machine learning, and deep learning projects with code. | 🟣 OSS | 38.1k |
-| [awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | Curated resources and tools to elevate AI research writing. | 🟣 OSS | 36.7k |
+| [500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code) | Collection of AI, machine learning, and deep learning projects with code. | 🟣 OSS | 38.2k |
+| [awesome-ai-research-writing](https://github.com/Leey21/awesome-ai-research-writing) | Curated resources and tools to elevate AI research writing. | 🟣 OSS | 36.9k |
 | [awesome-datascience](https://github.com/academic/awesome-datascience) | Memo: An awesome Data Science repository to learn and apply for real world problems. | 🟣 OSS | 30.4k |
 | [best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) | A ranked list of awesome machine learning Python libraries. Updated weekly. | 🟣 OSS | 23.9k |
 | [Awesome-Chinese-LLM](https://github.com/AiHubCN/Awesome-Chinese-LLM) | Curated collection of Chinese LLM resources. | 🟣 OSS | 22.8k |
@@ -27,10 +27,10 @@ More curated lists worth following.
 | [carrot](https://github.com/xx025/carrot) | Curated navigation directory for practical AI tools and web resources. | 🟣 OSS | 17.3k |
 | [awesome-artificial-intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) | Curated AI resources for building agentic systems. | 🟣 OSS | 17k |
 | [Awesome-pytorch-list](https://github.com/bharathgs/Awesome-pytorch-list) | Curated list of PyTorch models, implementations, libraries, tutorials and papers. | 🟣 OSS | 16.8k |
-| [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) | Creative Coding: Generative Art, Data visualization, Interaction Design, Resources. | 🟣 OSS | 15.7k |
+| [awesome-creative-coding](https://github.com/terkelg/awesome-creative-coding) | Creative Coding: Generative Art, Data visualization, Interaction Design, Resources. | 🟣 OSS | 15.8k |
 | [Qix](https://github.com/ty4z2008/Qix) | Machine learning, deep learning, PostgreSQL, distributed systems, Node.js, and Golang. | 🟣 OSS | 15.3k |
 | [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) | Curated list of generative AI projects and services. | 🟣 OSS | 12.9k |
-| [awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) | Chinese-language ChatGPT guides, prompt tips, app development guides and curated resources. | 🟣 OSS | 11.9k |
+| [awesome-chatgpt-zh](https://github.com/EmbraceAGI/awesome-chatgpt-zh) | Chinese-language ChatGPT guides, prompt tips, app development guides and curated resources. | 🟣 OSS | 12k |
 | [llm-engineer-toolkit](https://github.com/KalyanKS-NLP/llm-engineer-toolkit) | A curated list of 120+ LLM libraries category wise. | 🟣 OSS | 11.2k |
 | [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2) | Curated library of GPT image generation prompts with preview images. | 🟣 OSS | 10.4k |
 | [Awesome-Langchain](https://github.com/kyrolabs/awesome-langchain) | Curated list of tools and projects built with the LangChain framework. | 🟣 OSS | 9.6k |
@@ -54,12 +54,12 @@ More curated lists worth following.
 | [Awesome-Code-LLM](https://github.com/codefuse-ai/Awesome-Code-LLM) | TMLR\] A curated list of language modeling researches for code (and other software engineering activities), plus related datasets. | 🟣 OSS | 3.5k |
 | [ai-engineering-toolkit](https://github.com/Sumanth077/ai-engineering-toolkit) | A curated list of libraries and frameworks for AI engineers. | 🟣 OSS | 3.4k |
 | [Embodied-AI](https://github.com/Octoday-Hub/Embodied-AI) | Community-driven resource hub for embodied AI, robotics, and research. | 🟣 OSS | 3.4k |
-| [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) | Survey and curated list of papers, frameworks and guides on context engineering. | 🟣 OSS | 3.3k |
+| [Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) | Survey and curated list of papers, frameworks and guides on context engineering. | 🟣 OSS | 3.4k |
 | [Awesome-LLMs-for-Video-Understanding](https://github.com/yoloytang/Awesome-LLMs-for-Video-Understanding) | Curated list of papers, code and datasets on video understanding with LLMs. | 🟣 OSS | 3.3k |
+| [awesome-local-llm](https://github.com/rafska/awesome-local-llm) | Curated list of platforms, tools, and resources for running LLMs locally. | 🟣 OSS | 3.2k |
 | [awesome-robotics-libraries](https://github.com/jslee02/awesome-robotics-libraries) | A curated list of robotics libraries and software. | 🟣 OSS | 3.1k |
-| [awesome-local-llm](https://github.com/rafska/awesome-local-llm) | Curated list of platforms, tools, and resources for running LLMs locally. | 🟣 OSS | 3.1k |
+| [topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) | A curated gallery of figures and teasers from top machine learning conferences. | 🟣 OSS | 3.1k |
 | [awesome-deeplearning-resources](https://github.com/endymecy/awesome-deeplearning-resources) | A curated list of deep learning papers, tools, and learning materials. | 🟣 OSS | 3k |
-| [topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) | A curated gallery of figures and teasers from top machine learning conferences. | 🟣 OSS | 2.9k |
 | [Awesome-AI4Med](https://github.com/FreedomIntelligence/Awesome-AI4Med) | A curated list of medical LLMs, multimodal systems, and datasets. | 🟣 OSS | 2.9k |
 | [awesome-seo](https://github.com/i365dev/awesome-seo) | A curated collection of SEO, GEO, and AI search discoverability resources. | 🟣 OSS | 2.9k |
 | [Stable-Diffusion](https://github.com/FurkanGozukara/Stable-Diffusion) | A curated list of AI art tools, tutorials, and resources. | 🟣 OSS | 2.8k |
@@ -92,18 +92,18 @@ More curated lists worth following.
 | [awesome-ai-ml-dl](https://github.com/neomatrix369/awesome-ai-ml-dl) | A curated list of resources for AI, machine learning, and deep learning. | 🟣 OSS | 1.7k |
 | [awesome-machine-learning-in-compilers](https://github.com/zwang4/awesome-machine-learning-in-compilers) | Curated list of research papers on using machine learning for compiler optimization. | 🟣 OSS | 1.7k |
 | [awesome-colab-notebooks](https://github.com/amrzv/awesome-colab-notebooks) | Collection of Google Colab notebooks for deep learning experiments. | 🟣 OSS | 1.7k |
-| [Awesome-LLM-RAG-Application](https://github.com/lizhe2004/Awesome-LLM-RAG-Application) | Curated list of resources for building LLM applications using the RAG pattern. | 🟣 OSS | 1.7k |
 | [awesome-diffusion-model-in-rl](https://github.com/opendilab/awesome-diffusion-model-in-rl) | Curated list of diffusion model resources for reinforcement learning. | 🟣 OSS | 1.7k |
+| [Awesome-LLM-RAG-Application](https://github.com/lizhe2004/Awesome-LLM-RAG-Application) | Curated list of resources for building LLM applications using the RAG pattern. | 🟣 OSS | 1.7k |
 | [Awesome-Gpt-Prompt-Engineering](https://github.com/snwfdhmp/awesome-gpt-prompt-engineering) | Curated list of awesome resources for LLM prompt engineering. | 🟣 OSS | 1.7k |
 | [NL2SQLHandbook](https://github.com/HKUSTDial/NL2SQL_Handbook) | Continuously updated handbook tracking Text-to-SQL techniques and research. | 🟣 OSS | 1.6k |
 | [awesome-vector-search](https://github.com/currentslab/awesome-vector-search) | Curated list of vector search libraries, services and research papers. | 🟣 OSS | 1.6k |
 | [Awesome-LLM-for-RecSys](https://github.com/CHIANGEL/Awesome-LLM-for-RecSys) | Survey and curated papers on large language models for recommender systems. | 🟣 OSS | 1.6k |
-| [aiallresources](https://github.com/nivu/ai_all_resources) | A curated list of Best Artificial Intelligence Resources. | 🟣 OSS | 1.5k |
-| [awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) | List of software for searching the web with AI assistance. | 🟣 OSS | 1.5k |
+| [awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) | List of software for searching the web with AI assistance. | 🟣 OSS | 1.6k |
+| [aiallresources](https://github.com/nivu/ai_all_resources) | A curated list of Best Artificial Intelligence Resources. | 🟣 OSS | 1.6k |
 | [awesome-artificial-intelligence-regulation](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) | Curated map of AI guidelines, principles, ethics codes, standards and regulation. | 🟣 OSS | 1.5k |
 | [awesome-japanese-llm](https://github.com/llm-jp/awesome-japanese-llm) | Overview and curated list of Japanese large language models. | 🟣 OSS | 1.5k |
-| [Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) | Curated list of Retrieval-Augmented Generation applications and resources. | 🟣 OSS | 1.4k |
 | [Ai-Game-Devtools](https://github.com/Yuan-ManX/ai-game-devtools) | A curated list of AI tools for game development including LLMs, world models, and assets. | 🟣 OSS | 1.4k |
+| [Awesome-RAG](https://github.com/Danielskry/Awesome-RAG) | Curated list of Retrieval-Augmented Generation applications and resources. | 🟣 OSS | 1.4k |
 | [Awesome-LLM-based-Text2SQL](https://github.com/DEEP-PolyU/Awesome-LLM-based-Text2SQL) | Curated list of LLM text-to-SQL resources. | 🟣 OSS | 1.4k |
 | [Awesome-TensorFlow-Chinese](https://github.com/fendouai/Awesome-TensorFlow-Chinese) | A curated list of TensorFlow resources in Chinese, including tutorials and projects. | 🟣 OSS | 1.4k |
 | [Awesome-Unified-Multimodal-Models](https://github.com/ATH-MaaS/Awesome-Unified-Multimodal-Models) | Awesome Unified Multimodal Models. | 🟣 OSS | 1.3k |
@@ -132,23 +132,23 @@ More curated lists worth following.
 | [awesome-machine-learning-interpretability](https://github.com/jphall663/awesome-machine-learning-interpretability) | Curated list of awesome responsible machine learning resources. | 🟣 OSS | 4.1k |
 | [Awesome-LLM-Reasoning](https://github.com/atfortes/Awesome-LLM-Reasoning) | Curated list of resources on LLM reasoning from chain-of-thought to modern models. | 🟣 OSS | 3.7k |
 | [awesome-humanoid-robot-learning](https://github.com/YanjieZe/awesome-humanoid-robot-learning) | A curated list of papers and resources on humanoid robot learning. | 🟣 OSS | 2.9k |
-| [Awesome-Deep-Learning-Papers-For-Search-Recommendation-Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) | Curated deep learning papers for search, recommendation, and advertising. | 🟣 OSS | 2.6k |
 | [awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering) | Curated list of reverse-engineering tools and learning resources. | 🟣 OSS | 2.6k |
-| [Awesome-RL-for-LRMs](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) | A curated list and survey of reinforcement learning for large reasoning models. | 🟣 OSS | 2.5k |
+| [Awesome-Deep-Learning-Papers-For-Search-Recommendation-Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) | Curated deep learning papers for search, recommendation, and advertising. | 🟣 OSS | 2.6k |
 | [Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) | Curated list of papers from the survey Memory in the Age of AI Agents. | 🟣 OSS | 2.5k |
+| [Awesome-RL-for-LRMs](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs) | A curated list and survey of reinforcement learning for large reasoning models. | 🟣 OSS | 2.5k |
 | [Awesome-Model-Quantization](https://github.com/AI-Efficiency/Awesome-Model-Quantization) | A curated list of papers, benchmarks, and tools for model quantization. | 🟣 OSS | 2.5k |
 | [Llmsys-Paperlist](https://github.com/AmberLJC/LLMSys-PaperList) | Curated list of large language model systems research papers. | 🟣 OSS | 2.3k |
 | [KG-LLM-Papers](https://github.com/zjukg/KG-LLM-Papers) | Curated list of papers integrating knowledge graphs and large language models. | 🟣 OSS | 2.2k |
 | [Awesome-Llm-Long-Context-Modeling](https://github.com/Xnhyacinth/Awesome-LLM-Long-Context-Modeling) | Curated papers and blogs on long-context modeling for LLMs. | 🟣 OSS | 2.2k |
 | [awesome-NeRF-and-3DGS-SLAM](https://github.com/3D-Vision-World/awesome-NeRF-and-3DGS-SLAM) | Aggregates papers, code and videos on NeRF and 3D Gaussian Splatting for SLAM. | 🟣 OSS | 2.2k |
 | [Awesome-LM-SSP](https://github.com/CryptoAILab/Awesome-LM-SSP) | A curated reading list for large models safety, security, and privacy. | 🟣 OSS | 2.1k |
-| [Awesome-LLM-Safety](https://github.com/ydyjya/Awesome-LLM-Safety) | Curated list of LLM safety papers, articles and resources. | 🟣 OSS | 1.9k |
 | [AgentsMeetRL](https://github.com/thinkwee/AgentsMeetRL) | Curated list of agentic reinforcement learning papers and projects. | 🟣 OSS | 1.9k |
+| [Awesome-LLM-Safety](https://github.com/ydyjya/Awesome-LLM-Safety) | Curated list of LLM safety papers, articles and resources. | 🟣 OSS | 1.9k |
 | [awesome-ai-security-tools](https://github.com/scadastrangelove/awesome-ai-security-tools) | Curated list of public, research and commercial AI security tools. | 🟣 OSS | 1.8k |
+| [Awesome-LLMs-for-Vulnerability-Detection](https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection) | Curated index of research on LLMs for software vulnerability detection. | 🟣 OSS | 1.8k |
 | [Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision](https://github.com/Kobaayyy/Awesome-CVPR2026-CVPR2025-CVPR2024-CVPR2021-CVPR2020-Low-Level-Vision) | Collection of papers and code for CVPR low-level vision. | 🟣 OSS | 1.8k |
-| [Awesome-LLMs-for-Vulnerability-Detection](https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection) | Curated index of research on LLMs for software vulnerability detection. | 🟣 OSS | 1.7k |
-| [awesome-llm-interpretability](https://github.com/JShollaj/awesome-llm-interpretability) | Curated list of LLM interpretability tools, papers and resources. | 🟣 OSS | 1.7k |
 | [awesome-ai-security](https://github.com/ottosulin/awesome-ai-security) | Curated resources for AI security research. | 🟣 OSS | 1.7k |
+| [awesome-llm-interpretability](https://github.com/JShollaj/awesome-llm-interpretability) | Curated list of LLM interpretability tools, papers and resources. | 🟣 OSS | 1.7k |
 | [Awesome-WAM](https://github.com/OpenMOSS/Awesome-WAM) | Curated collection of papers, explainers, and resources on World Action Models for embodied AI. | 🟣 OSS | 1.6k |
 | [offensive-ai-compilation](https://github.com/jiep/offensive-ai-compilation) | Curated list of resources covering offensive AI and adversarial machine learning. | 🟣 OSS | 1.5k |
 | [awesome-transformers-in-medical-imaging](https://github.com/fahadshamshad/awesome-transformers-in-medical-imaging) | Curated collection of resources on Transformers in medical imaging. | 🟣 OSS | 1.3k |
@@ -164,7 +164,7 @@ More curated lists worth following.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | A list of AI autonomous agents. | 🟣 OSS | 31.3k |
+| [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) | A list of AI autonomous agents. | 🟣 OSS | 31.4k |
 | [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | A trilingual (Traditional Chinese / English / Simplified Chinese) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources. | 🟣 OSS | 9.3k |
 | [awesome-vibe-coding](https://github.com/filipecalegario/awesome-vibe-coding) | Vibe-coding references. | 🟣 OSS | 5.5k |
 | [awesome-agentic-patterns](https://github.com/nibzard/awesome-agentic-patterns) | Curated catalogue of agentic AI design patterns. | 🟣 OSS | 5.1k |
@@ -172,7 +172,7 @@ More curated lists worth following.
 | [awesome-openclaw-usecases-zh](https://github.com/AlexAnys/awesome-openclaw-usecases-zh) | Chinese collection of 50 real-world OpenClaw use cases for office automation, content and ops. | 🟣 OSS | 4.5k |
 | [jules-awesome-list](https://github.com/google-labs-code/jules-awesome-list) | Curated collection of prompts for the Jules coding agent. | 🟣 OSS | 3.2k |
 | [LLMAgentPapers](https://github.com/zjunlp/LLMAgentPapers) | Curated collection of must-read papers on LLM agents. | 🟣 OSS | 3.2k |
-| [awesome-agents](https://github.com/kyrolabs/awesome-agents) | Awesome list of AI Agents. | 🟣 OSS | 3k |
+| [awesome-agents](https://github.com/kyrolabs/awesome-agents) | Awesome list of AI Agents. | 🟣 OSS | 3.1k |
 | [Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers) | Curated survey of papers on large language model agents. | 🟣 OSS | 2.9k |
 | [awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) | A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch. | 🟣 OSS | 2.6k |
 | [awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) | List of agent orchestrators. | 🟣 OSS | 2.6k |
@@ -180,66 +180,66 @@ More curated lists worth following.
 | [Awesome-World-Model](https://github.com/LMD0311/Awesome-World-Model) | Collection of World Models for Autonomous Driving, robotics, and related fields. | 🟣 OSS | 2.3k |
 | [awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026) | The most comprehensive list of AI agents, frameworks & tools in 2026. 300+ resources · 20+ categories · Updated monthly. | 🟣 OSS | 2.1k |
 | [Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) | Curated list of embodied AI and robotics research with large language models. | 🟣 OSS | 1.9k |
-| [best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) 🔌 | Ranked list of 167 AI agent harnesses, plus templates, playbooks, MCP, and learning resources. Rescored weekly. | 🟣 OSS | 1.7k |
+| [best-of-Agent-Harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) 🔌 | Ranked list of 167 AI agent harnesses, plus templates, playbooks, MCP, and learning resources. Rescored weekly. | 🟣 OSS | 1.8k |
 | [awesome-llm-agents](https://github.com/kaushikb11/awesome-llm-agents) | Curated list of LLM agent frameworks. | 🟣 OSS | 1.6k |
 | [awesome-web-agents](https://github.com/steel-dev/awesome-web-agents) | Curated list of tools, frameworks and resources for building AI web agents. | 🟣 OSS | 1.6k |
-| [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) | Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider. | 🟣 OSS | 1.5k |
-| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | Curated list of DeepSeek Harness plugins and tools. | 🟣 OSS | 1.4k |
+| [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) | Curated directory of terminal-native AI coding agents and the harnesses that orchestrate them. Covers open-source tools (Pi, OpenCode, Aider. | 🟣 OSS | 1.6k |
+| [awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | Curated list of DeepSeek Harness plugins and tools. | 🟣 OSS | 1.5k |
 | [awesome-lidar](https://github.com/szenergy/awesome-lidar) | Curated list of LIDAR manufacturers, datasets, algorithms, frameworks and simulators. | 🟣 OSS | 1.4k |
 | [Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG) | A curated list of advanced retrieval augmented generation (RAG) in Large Language Models. | 🟣 OSS | 1.4k |
 | [awesome-claude-design](https://github.com/rohitg00/awesome-claude-design) | Curated DESIGN.md prompts, skills, and resources for Claude Design. | 🟣 OSS | 1.3k |
 | [Awesome-Ai-Sdks](https://github.com/e2b-dev/awesome-ai-sdks) | Curated directory of SDKs and tools for building, monitoring, and deploying autonomous AI agents. | 🟣 OSS | 1.3k |
 | [best-of-jupyter](https://github.com/ml-tooling/best-of-jupyter) | Curated list of Jupyter Notebook, Hub and Lab projects and tools. | 🟣 OSS | 1.3k |
+| [awesome-evals](https://github.com/benchflow-ai/awesome-evals) | Curated library of resources for building and evaluating AI agents with papers, tools and benchmarks. | 🟣 OSS | 1.3k |
 | [free-ai-agents-resources](https://github.com/avinash201199/free-ai-agents-resources) | Free AI agent learning hub with curated repos, tutorials, and courses. | 🟣 OSS | 1.1k |
-| [awesome-evals](https://github.com/benchflow-ai/awesome-evals) | Curated library of resources for building and evaluating AI agents with papers, tools and benchmarks. | 🟣 OSS | 1.1k |
 | [awesome-agent-apis](https://github.com/Anil-matcha/awesome-agent-apis) | Directory of generative-media APIs and third-party agent tools. | 🟣 OSS | 1 |
 
 ## General lists
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | Curated list of interesting and useful GitHub open-source projects. | 🟣 OSS | 48.7k |
-| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | A curated list of plugins for DeepSeek Harness (dsh). | 🟣 OSS | 26.7k |
-| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 74 game-dev skills for AI coding agents - Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LOVE, Roblox. | 🟣 OSS | 15.3k |
+| [GitHubDaily](https://github.com/GitHubDaily/GitHubDaily) | Curated list of interesting and useful GitHub open-source projects. | 🟣 OSS | 48.8k |
+| [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | A curated list of plugins for DeepSeek Harness (dsh). | 🟣 OSS | 27k |
+| [awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | 74 game-dev skills for AI coding agents - Godot, Unity, Unreal, Phaser, PixiJS, three.js, Bevy, pygame, LOVE, Roblox. | 🟣 OSS | 17k |
 | [Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded) | A curated list of awesome embedded programming. | 🟣 OSS | 9.4k |
-| [awesome-blender](https://github.com/agmmnn/awesome-blender) | Curated list of Blender add-ons, extensions, AI tools, and 3D resources. | 🟣 OSS | 8k |
+| [awesome-blender](https://github.com/agmmnn/awesome-blender) | Curated list of Blender add-ons, extensions, AI tools, and 3D resources. | 🟣 OSS | 8.1k |
 | [awesome-chatgpt](https://github.com/sindresorhus/awesome-chatgpt) | Awesome list for ChatGPT and related AI tools. | 🟣 OSS | 6.5k |
 | [awesome-chatgpt-api](https://github.com/reorx/awesome-chatgpt-api) | Curated list of apps and tools that allow users to configure their own API keys. | 🟣 OSS | 6.5k |
-| [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) 🔌 | Curated collection of remote MCP servers. | 🟣 OSS | 5.7k |
+| [awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) 🔌 | Curated collection of remote MCP servers. | 🟣 OSS | 6.3k |
 | [Awesome-REA](https://github.com/reacher-z/Awesome-REA) | A curated list of tools and resources for reverse engineering various platforms. | 🟣 OSS | 4.2k |
 | [ai-for-grant-writing](https://github.com/eseckel/ai-for-grant-writing) | Curated resources for using LLMs to write more competitive grant applications. | 🟣 OSS | 4.2k |
 | [latentbox](https://github.com/latentcat/latentbox) | A collection of awesome-lists for AI, creativity and art. | 🟣 OSS | 2.3k |
-| [awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) | An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps. | 🟣 OSS | 2k |
+| [awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) | An index of the LangChain + LangGraph ecosystem: concepts, projects, tools, templates, and guides for LLM & multi-agent apps. | 🟣 OSS | 2.1k |
 | [awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers) | A curated collection of AI agent research papers released in 2026, covering agent engineering, memory, evaluation, workflows, and autonomous. | 🟣 OSS | 1.9k |
-| [ros-robotics-companies](https://github.com/vmayoral/ros-robotics-companies) | A curated list of robotics companies using the Robot Operating System (ROS and ROS 2). | 🟣 OSS | 1.9k |
 | [awesome-reverse-engineered](https://github.com/alexgaoth/awesome-reverse-engineered) | Curated list of 17,000+ open-source tools built by reverse engineering closed systems. | 🟣 OSS | 1.9k |
+| [ros-robotics-companies](https://github.com/vmayoral/ros-robotics-companies) | A curated list of robotics companies using the Robot Operating System (ROS and ROS 2). | 🟣 OSS | 1.9k |
 | [free-for-life](https://github.com/wdhdev/free-for-life) | A list of free resources for developers. | 🟣 OSS | 1.8k |
 | [awesome-engineering-articles](https://github.com/ashishps1/awesome-engineering-articles) | A curated collection of 300+ engineering blog articles from top tech companies. | 🟣 OSS | 1.5k |
 | [best-of-robot-simulators](https://github.com/knmcguire/best-of-robot-simulators) | A curated best-of list of robot simulators, regenerated weekly. | 🟣 OSS | 1.5k |
 | [awesome-ai-companion](https://github.com/DasterProkio/awesome-ai-companion) | A curated list of open-source AI companions and desktop pets. | 🟣 OSS | 1.4k |
 | [Awesome-Robotics-Manipulation](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) | Comprehensive list of robot manipulation papers, codes, and related websites. | 🟣 OSS | 1.2k |
 | [AwesomeQuadrupedalRobots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots) | An awesome list of quadrupedal robots. | 🟣 OSS | 1.2k |
-| [awesome-ai-persona-skills](https://github.com/momozi1996/awesome-ai-persona-skills) | A continuously updated collection of 100+ persona-distillation skills (celebrities, directors, forum legends, classical texts, anime, workplace, relationships) with… | 🟣 OSS | 1.2k |
 | [Call-for-Reviewers](https://github.com/jiahaoli57/Call-for-Reviewers) | Aggregates 'call for reviewers' links from top CS/ML/AI conferences. | 🟣 OSS | 1.2k |
+| [awesome-ai-persona-skills](https://github.com/momozi1996/awesome-ai-persona-skills) | A continuously updated collection of 100+ persona-distillation skills (celebrities, directors, forum legends, classical texts, anime, workplace, relationships) with… | 🟣 OSS | 1.1k |
 | [awesome-twitter-data](https://github.com/shaypal5/awesome-twitter-data) | A list of Twitter datasets and related resources. | 🟣 OSS | 1.1k |
 | [awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents) 🔌 | Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution. | 🟣 OSS | 1.1k |
-| [awesome-threejs](https://github.com/AxiomeCG/awesome-threejs) | Curated list of ThreeJS resources for creative coding and generative graphics. | 🟣 OSS | 1k |
+| [awesome-threejs](https://github.com/AxiomeCG/awesome-threejs) | Curated list of ThreeJS resources for creative coding and generative graphics. | 🟣 OSS | 1.1k |
 
 ## Skills, MCP & Claude lists
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [awesome-copilot](https://github.com/github/awesome-copilot) | Community instructions, agents, skills and configurations for Copilot. | 🟣 OSS | 42.1k |
-| [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | Curated collection of agent skills from official dev teams and community. | 🟣 OSS | 38.1k |
-| [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Curated list of AI videos created with Claude Opus 5.5 and their prompts. | 🟣 OSS | 17.8k |
+| [awesome-copilot](https://github.com/github/awesome-copilot) | Community instructions, agents, skills and configurations for Copilot. | 🟣 OSS | 42.3k |
+| [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | Curated collection of agent skills from official dev teams and community. | 🟣 OSS | 38.4k |
+| [awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Curated list of AI videos created with Claude Opus 5.5 and their prompts. | 🟣 OSS | 18.1k |
 | [awesome-codex-skills](https://github.com/composio-community/awesome-codex-skills) | Curated list of practical Codex skills for automating CLI and API workflows. | 🟣 OSS | 17.6k |
-| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Curated list of Claude Skills, resources and tools. | 🟣 OSS | 16.1k |
+| [travisvn/awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Curated list of Claude Skills, resources and tools. | 🟣 OSS | 16.2k |
 | [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) 🔌 | Chinese-language curated MCP guides, servers and clients. | 🟣 OSS | 7.9k |
 | [wong2/awesome-mcp-servers](https://github.com/wong2/awesome-mcp-servers) 🔌 | Long-running curated directory of MCP servers and related resources. | 🟣 OSS | 4.4k |
-| [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | Curated collection of skills and toolkits for video generation agents. | 🟣 OSS | 3.9k |
+| [awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | Curated collection of skills and toolkits for video generation agents. | 🟣 OSS | 4.1k |
 | [awesome-claude-plugins](https://github.com/composio-community/awesome-claude-plugins) 🔌 | Curated list of plugins extending Claude Code with custom commands, agents, hooks, and MCP servers. | 🟣 OSS | 2k |
 | [awesome-claude](https://github.com/webfuse-com/awesome-claude) | Curated list of things related to Anthropic Claude. | 🟣 OSS | 1.8k |
 | [awesome-ai-plugins](https://github.com/hashgraph-online/awesome-ai-plugins) | Curated list of AI plugins for assistants like Claude Code, Codex, and Gemini. | 🟣 OSS | 1.2k |
 | [awesome-claude-5-5-videos](https://github.com/athemeroy/awesome-claude-5-5-videos) | Curated list of Claude 5.5 video workflows, demos, prompts, and production evidence. | 🟣 OSS | 1.1k |
 | [awesome-devops-mcp-servers](https://github.com/rohitg00/awesome-devops-mcp-servers) 🔌 | Curated list of MCP servers focused on DevOps tools and capabilities. | 🟣 OSS | 1k |
-| [awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors) | Catalog of Muse integrations and connector skills. | 🟣 OSS | 58 |
+| [awesome-muse-connectors](https://github.com/Anil-matcha/awesome-muse-connectors) | Catalog of Muse integrations and connector skills. | 🟣 OSS | 69 |

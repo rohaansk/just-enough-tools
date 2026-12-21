@@ -22,7 +22,7 @@ Geocoding, routing, weather and travel data.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [geolens](https://github.com/geolens-io/geolens) 🔌 🎖️ | Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS. | 🟣 OSS | 333 |
+| [geolens](https://github.com/geolens-io/geolens) 🔌 🎖️ | Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps and sandboxed SQL over PostGIS. | 🟣 OSS | 335 |
 | [mcp-server-iplocate](https://github.com/iplocate/mcp-server-iplocate) 🔌 🎖️ | Look up IP geolocation and network information, detect proxies and VPNs, and find abuse contacts using IPLocate.io. | 🟣 OSS | 20 |
 | [campertunity/mcp-server](https://github.com/campertunity/mcp-server) 🔌 🎖️ | Search campgrounds worldwide on Campertunity, check availability and get booking links. | 🟣 OSS | 17 |
 | [gondola-mcp](https://github.com/gondola-ai/gondola-mcp) 🔌 🎖️ | Cash and award (points) rates side by side for hotels, flights and rental cars, with cents-per-point valuations, loyalty balances, rate alerts and booking. | 🟣 OSS | 13 |

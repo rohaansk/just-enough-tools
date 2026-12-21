@@ -13,13 +13,13 @@ Email, calendar, chat, docs, tickets: the systems teams already live in.
 | [Gmail API](https://developers.google.com/gmail/api) | Read, draft, search and send mail. | 🟢 Free | — |
 | [Google Calendar API](https://developers.google.com/calendar) | Create, move and query events. | 🟢 Free | — |
 | [Slack API](https://api.slack.com) | Post messages, read channels, react to events. | 🟢 Free | — |
-| [Notion MCP](https://github.com/makenotion/notion-mcp-server) 🔌 | Official MCP server for Notion pages and databases. | 🟣 OSS | 4.7k |
+| [Notion MCP](https://github.com/makenotion/notion-mcp-server) 🔌 | Official MCP server for Notion pages and databases. | 🟣 OSS | 4.8k |
 | [Linear MCP](https://linear.app/docs/mcp) | Official remote MCP server to create and triage issues. | 🟢 Free | — |
 | [Atlassian MCP](https://github.com/atlassian/atlassian-mcp-server) 🔌 | Official remote MCP for Jira and Confluence. | 🟢 Free | 1.2k |
 | [Microsoft Graph](https://learn.microsoft.com/graph/overview) | Outlook, Teams, OneDrive and Office data in one API. | 🔵 Paid | — |
 | [Resend](https://resend.com) | Transactional email API for developers. | 🟡 Free tier | — |
 | [Twilio](https://www.twilio.com) | SMS, WhatsApp and voice messaging. | 🔵 Paid | — |
-| [Cal.com](https://github.com/calcom/cal.com) | Open scheduling infrastructure: availability and bookings. | 🟣 OSS + Cloud | 50.8k |
+| [Cal.com](https://github.com/calcom/cal.com) | Open scheduling infrastructure: availability and bookings. | 🟣 OSS + Cloud | 51k |
 
 **Jump to:** [Productivity, files & business servers](#productivity-files--business-servers) (37) · [MCP server](#mcp-server) (58) · [More tools](#more-tools) (8)
 
@@ -27,55 +27,55 @@ Email, calendar, chat, docs, tickets: the systems teams already live in.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | Office suite built for agents to read, edit and automate documents. | 🟣 OSS | 34k |
+| [OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | Office suite built for agents to read, edit and automate documents. | 🟣 OSS | 34.2k |
 | [univer](https://github.com/dream-num/univer) | Office runtime for agents: spreadsheets, docs, slides and PDF in one place. | 🟣 OSS | 32.7k |
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) 🔌 | Build n8n workflows from Claude, Cursor or Windsurf. | 🟣 OSS | 23.4k |
-| [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🔌 | MCP server that lets AI agents work with Xiaohongshu (RedNote). | 🟣 OSS | 17.7k |
+| [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) 🔌 | MCP server that lets AI agents work with Xiaohongshu (RedNote). | 🟣 OSS | 17.8k |
 | [Baileys](https://github.com/WhiskeySockets/Baileys) | WhatsApp Web API for building messaging agents. | 🟣 OSS | 12k |
-| [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) 🔌 | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills. | 🟣 OSS | 6.7k |
-| [zotero-mcp](https://github.com/54yyyu/zotero-mcp) 🔌 | Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get. | 🟣 OSS | 6.4k |
+| [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) 🔌 | Programmatic access to Gemini Notebook - via command-line interface (CLI), Model Context Protocol (MCP) server, and AI agent skills. | 🟣 OSS | 6.8k |
+| [zotero-mcp](https://github.com/54yyyu/zotero-mcp) 🔌 | Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get. | 🟣 OSS | 6.5k |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) 🔌 | MCP server for Atlassian tools (Confluence, Jira). | 🟣 OSS | 6.2k |
 | [mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) 🔌 | MCP server that interacts with Obsidian via the Obsidian rest API community plugin. | 🟣 OSS | 4.6k |
-| [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) 🔌 | Open-source MCP server for LinkedIn. Give Claude and any MCP-compatible AI agent access to profiles, companies, jobs, and messages. | 🟣 OSS | 4.5k |
+| [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) 🔌 | Open-source MCP server for LinkedIn. Give Claude and any MCP-compatible AI agent access to profiles, companies, jobs, and messages. | 🟣 OSS | 4.6k |
 | [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) 🔌 | A Model Context Protocol server for Excel file manipulation. | 🟣 OSS | 4.4k |
 | [dingtalk-workspace-cli](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli) | Official DingTalk CLI that exposes its product suite to both human users and AI agents. | 🟣 OSS | 4.3k |
 | [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) 🔌 | An MCP server that exposes Google Analytics data and reporting to agents. | 🟣 OSS | 4k |
 | [googleworkspacemcp](https://github.com/taylorwilsdon/google_workspace_mcp) 🔌 | MCP server and CLI for Gmail, Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks and Drive. | 🟣 OSS | 3.7k |
 | [obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) 🔌 | Obsidian plugin that exposes a secure REST API and MCP server for your vault. | 🟣 OSS | 3.3k |
-| [markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) 🔌 | A Model Context Protocol server for converting almost anything to Markdown. | 🟣 OSS | 3k |
 | [korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) 🔌 | MCP server for Korean law: search statutes, precedents and ordinances from the national law database and verify citations directly from your LLM. | 🟣 OSS | 3k |
-| [lanhu-mcp](https://github.com/dsphper/lanhu-mcp) 🔌 | Team-collaboration MCP server designed for the AI coding era: automatically analyzes requirements, writes front-end and back-end code, and downloads design assets. | 🟣 OSS | 2.6k |
+| [markdownify-mcp](https://github.com/zcaceres/markdownify-mcp) 🔌 | A Model Context Protocol server for converting almost anything to Markdown. | 🟣 OSS | 3k |
+| [lanhu-mcp](https://github.com/dsphper/lanhu-mcp) 🔌 | Team-collaboration MCP server designed for the AI coding era: automatically analyzes requirements, writes front-end and back-end code, and downloads design assets. | 🟣 OSS | 2.7k |
 | [12306-mcp](https://github.com/Joooook/12306-mcp) 🔌 | MCP server for searching 12306 train tickets. | 🟣 OSS | 2.6k |
-| [mcp-gsc](https://github.com/AminForou/mcp-gsc) 🔌 | MCP server that gives Claude access to Google Search Console data for SEO work. | 🟣 OSS | 2.4k |
+| [mcp-gsc](https://github.com/AminForou/mcp-gsc) 🔌 | MCP server that gives Claude access to Google Search Console data for SEO work. | 🟣 OSS | 2.5k |
 | [LetsFG](https://github.com/LetsFG/LetsFG) 🔌 🎖️ | Flight and hotel search and booking for agents through an MCP server, CLI and Python/JS SDKs. | 🟣 OSS | 2.3k |
-| [telegram-mcp](https://github.com/chigwell/telegram-mcp) 🔌 | Telegram MCP server enabling chat reading, group management, and messaging via Telethon. | 🟣 OSS | 2.2k |
-| [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) 🔌 | Official Microsoft Learn MCP Server and CLI tool for real-time docs. | 🟣 OSS | 2k |
+| [telegram-mcp](https://github.com/chigwell/telegram-mcp) 🔌 | Telegram MCP server enabling chat reading, group management, and messaging via Telethon. | 🟣 OSS | 2.3k |
+| [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp) 🔌 | Official Microsoft Learn MCP Server and CLI tool for real-time docs. | 🟣 OSS | 2.1k |
 | [slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) 🔌 | Feature-rich Slack MCP server with channels, DMs, and smart history fetch. | 🟣 OSS | 1.9k |
 | [mcpvault](https://github.com/bitbonsai/mcpvault) 🔌 | Lightweight MCP server for safe access to Obsidian vaults. | 🟣 OSS | 1.8k |
-| [garminmcp](https://github.com/Taxuspt/garmin_mcp) 🔌 | MCP server for accessing Garmin data. | 🟣 OSS | 1.6k |
-| [mccarbon](https://github.com/yeqv111/mccarbon) 🔌 | Personal dining carbon footprint estimator powered by McDonald's MCP. | 🟣 OSS | 1.6k |
+| [garminmcp](https://github.com/Taxuspt/garmin_mcp) 🔌 | MCP server for accessing Garmin data. | 🟣 OSS | 1.7k |
 | [keeper.sh](https://github.com/ridafkih/keeper.sh) 🔌 | Calendar sync tool and MCP server for Google, Outlook, iCloud, CalDAV and ICS calendars. | 🟣 OSS | 1.5k |
+| [mccarbon](https://github.com/yeqv111/mccarbon) 🔌 | Personal dining carbon footprint estimator powered by McDonald's MCP. | 🟣 OSS | 1.4k |
 | [meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) 🔌 🗄️ | Meta Ads MCP server for Claude, ChatGPT, Perplexity, and Cursor. | 🟣 OSS | 1.4k |
 | [wenyan-mcp](https://github.com/caol64/wenyan-mcp) 🔌 | MCP server that automatically formats Markdown articles and publishes to WeChat. | 🟣 OSS | 1.4k |
 | [google-ads-mcp](https://github.com/googleads/google-ads-mcp) 🔌 | Official MCP server for the Google Ads API, exposing search, asset, label and account tools to LLMs and AI agents. | 🟣 OSS | 1.3k |
-| [google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) 🔌 | MCP server that lets agents create, read and manage Google Calendar events. | 🟣 OSS | 1.2k |
 | [ms-365-mcp-server](https://github.com/softeria/ms-365-mcp-server) 🔌 | A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office. | 🟣 OSS | 1.2k |
+| [google-calendar-mcp](https://github.com/nspady/google-calendar-mcp) 🔌 | MCP server that lets agents create, read and manage Google Calendar events. | 🟣 OSS | 1.2k |
 | [anymd](https://github.com/SylphxAI/anymd) 🔌 | Converts PDF, Word, Excel, audio, video and web pages to clean Markdown for AI agents as an MCP server. | 🟣 OSS | 1.1k |
 | [work-iq](https://github.com/microsoft/work-iq) 🔌 | An MCP server and CLI for querying Microsoft Work IQ data. | 🟣 OSS | 1.1k |
 | [mcp-google-sheets](https://github.com/xing5/mcp-google-sheets) 🔌 | MCP server for creating and modifying Google Sheets and Drive files. | 🟣 OSS | 1k |
-| [open-agent-email](https://github.com/Anil-matcha/open-agent-email) 🔌 | Self-hosted email infrastructure for AI agents with inboxes, REST and MCP APIs and approvals. | 🟣 OSS | 41 |
+| [open-agent-email](https://github.com/Anil-matcha/open-agent-email) 🔌 | Self-hosted email infrastructure for AI agents with inboxes, REST and MCP APIs and approvals. | 🟣 OSS | 43 |
 
 ## MCP server
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [crosspaste-desktop](https://github.com/CrossPaste/crosspaste-desktop) 🔌 🎖️ | Cross-device clipboard manager: search synced clipboard history, read OCR text from copied images and add new clipboard items. | 🟣 OSS | 2.8k |
-| [line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) 🔌 🎖️ | Integrate with a LINE Official Account. | 🟣 OSS | 818 |
-| [joinly](https://github.com/joinly-ai/joinly) 🔌 | Send bots to browser-based meetings (Zoom, Teams, Google Meet) to gather live transcripts, speak text and post in the meeting chat. | 🟣 OSS | 580 |
-| [workopia-mcp](https://github.com/workopia/workopia-mcp) 🔌 🎖️ | Workopia job search across employer career pages and ATS feeds, plus PDF resume generation, resume tailoring, cover letters and career advice. | 🟣 OSS | 314 |
-| [docs-mcp](https://github.com/cometchat/docs-mcp) 🔌 🎖️ | Search CometChat documentation and get curated implementation bundles for adding real-time chat, voice, video and moderation to apps. | 🟣 OSS | 162 |
-| [discourse-mcp](https://github.com/discourse/discourse-mcp) 🔌 🎖️ | Discourse forum integration: search topics, read posts, manage categories and tags, discover users and interact with communities. | 🟣 OSS | 81 |
-| [postsider](https://github.com/lumizone/postsider) 🔌 🎖️ | Schedule and publish across 33 social media connectors, with draft approvals, analytics, media, notifications and an emergency publishing pause. Install: npx -y… | 🟣 OSS | 38 |
+| [line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) 🔌 🎖️ | Integrate with a LINE Official Account. | 🟣 OSS | 820 |
+| [joinly](https://github.com/joinly-ai/joinly) 🔌 | Send bots to browser-based meetings (Zoom, Teams, Google Meet) to gather live transcripts, speak text and post in the meeting chat. | 🟣 OSS | 583 |
+| [workopia-mcp](https://github.com/workopia/workopia-mcp) 🔌 🎖️ | Workopia job search across employer career pages and ATS feeds, plus PDF resume generation, resume tailoring, cover letters and career advice. | 🟣 OSS | 297 |
+| [docs-mcp](https://github.com/cometchat/docs-mcp) 🔌 🎖️ | Search CometChat documentation and get curated implementation bundles for adding real-time chat, voice, video and moderation to apps. | 🟣 OSS | 165 |
+| [discourse-mcp](https://github.com/discourse/discourse-mcp) 🔌 🎖️ | Discourse forum integration: search topics, read posts, manage categories and tags, discover users and interact with communities. | 🟣 OSS | 83 |
+| [postsider](https://github.com/lumizone/postsider) 🔌 🎖️ | Schedule and publish across 33 social media connectors, with draft approvals, analytics, media, notifications and an emergency publishing pause. Install: npx -y… | 🟣 OSS | 41 |
 | [OfficeAgent.NET](https://github.com/ilia-sokolov/OfficeAgent.NET) 🔌 🎖️ | Edit Word (.docx) files on disk or SharePoint: tracked changes, tables, styles, comments and content controls, validated and previewed before saving. | 🟣 OSS | 32 |
 | [macrocosmos-mcp](https://github.com/macrocosm-os/macrocosmos-mcp) 🔌 🎖️ | Real-time X, Reddit and YouTube data with filtering by search phrase, user and date. | 🟣 OSS | 29 |
 | [upload-post-mcp](https://github.com/Upload-Post/upload-post-mcp) 🔌 🎖️ | Publish, schedule and analyze posts on TikTok, Instagram, YouTube, LinkedIn, Facebook, X, Reddit and more via Upload-Post, including comments and DMs. | 🟣 OSS | 24 |
