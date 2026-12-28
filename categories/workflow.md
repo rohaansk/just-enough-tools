@@ -10,12 +10,12 @@ Visual builders and workflow engines for agent pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [n8n](https://github.com/n8n-io/n8n) | Workflow automation with native AI agent nodes; 400+ integrations. | 🟣 OSS + Cloud | 214.9k |
-| [Dify](https://github.com/langgenius/dify) | Platform for agentic workflows with a visual builder. | 🟣 OSS + Cloud | 163.5k |
-| [Langflow](https://github.com/langflow-ai/langflow) | Visual builder for agents and AI workflows. | 🟣 OSS + Cloud | 157.4k |
+| [n8n](https://github.com/n8n-io/n8n) | Workflow automation with native AI agent nodes; 400+ integrations. | 🟣 OSS + Cloud | 215.8k |
+| [Dify](https://github.com/langgenius/dify) | Platform for agentic workflows with a visual builder. | 🟣 OSS + Cloud | 163.9k |
+| [Langflow](https://github.com/langflow-ai/langflow) | Visual builder for agents and AI workflows. | 🟣 OSS + Cloud | 157.6k |
 | [Flowise](https://github.com/FlowiseAI/Flowise) 🗄️ | Drag-and-drop LLM flows and agents. | 🟣 OSS + Cloud | 55.6k |
-| [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | 🟣 OSS + Cloud | 25.2k |
-| [Activepieces](https://github.com/activepieces/activepieces) 🔌 | Open-source Zapier alternative with MCP support. | 🟣 OSS + Cloud | 26.2k |
+| [Temporal](https://github.com/temporalio/temporal) | Durable execution for long-running agent workflows. | 🟣 OSS + Cloud | 25.3k |
+| [Activepieces](https://github.com/activepieces/activepieces) 🔌 | Open-source Zapier alternative with MCP support. | 🟣 OSS + Cloud | 26.4k |
 
 **Jump to:** [Task queues & schedulers](#task-queues--schedulers) (34) · [AI workflow platforms](#ai-workflow-platforms) (30) · [Data pipeline orchestration](#data-pipeline-orchestration) (23) · [Visual & low-code builders](#visual--low-code-builders) (11) · [BPM & process engines](#bpm--process-engines) (8) · [Durable workflow engines](#durable-workflow-engines) (8) · [CI/CD & event automation](#cicd--event-automation) (6) · [n8n templates & tooling](#n8n-templates--tooling) (6) · [More tools](#more-tools) (21)
 
@@ -23,13 +23,13 @@ Visual builders and workflow engines for agent pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [celery](https://github.com/celery/celery) | Distributed task queue for Python with scheduling and retries. | 🟣 OSS | 29.4k |
+| [celery](https://github.com/celery/celery) | Distributed task queue for Python with scheduling and retries. | 🟣 OSS | 29.5k |
 | [nomad](https://github.com/hashicorp/nomad) | Flexible workload orchestrator for containers and batch jobs. | 🟣 OSS | 17.2k |
 | [bull](https://github.com/OptimalBits/bull) | Premium Redis-backed queue for distributed jobs in Node.js. | 🟣 OSS | 16.3k |
 | [asynq](https://github.com/hibiken/asynq) | Simple, reliable, and efficient distributed task queue in Go. | 🟣 OSS | 13.9k |
 | [sidekiq](https://github.com/sidekiq/sidekiq) | Simple, efficient background processing for Ruby. | 🟣 OSS | 13.6k |
 | [rq](https://github.com/rq/rq) | Simple Redis-backed job queues for Python. | 🟣 OSS | 10.7k |
-| [healthchecks](https://github.com/healthchecks/healthchecks) | Monitor cron jobs and background tasks with dead-man switches. | 🟣 OSS | 10.6k |
+| [healthchecks](https://github.com/healthchecks/healthchecks) | Monitor cron jobs and background tasks with dead-man switches. | 🟣 OSS | 10.7k |
 | [Hangfire](https://github.com/HangfireIO/Hangfire) | Easy background job processing for .NET applications. | 🟣 OSS | 10.2k |
 | [agenda](https://github.com/agenda/agenda) | Lightweight MongoDB-backed job scheduling for Node.js. | 🟣 OSS | 9.7k |
 | [bullmq](https://github.com/taskforcesh/bullmq) | Message queue and batch processing for Node.js and Python. | 🟣 OSS | 9.7k |
@@ -39,7 +39,7 @@ Visual builders and workflow engines for agent pipelines.
 | [rundeck](https://github.com/rundeck/rundeck) | Self-service operations automation and job scheduling. | 🟣 OSS | 6.4k |
 | [faktory](https://github.com/contribsys/faktory) | Language-agnostic persistent background job server. | 🟣 OSS | 6.2k |
 | [huey](https://github.com/coleifer/huey) | A little task queue for Python backed by Redis. | 🟣 OSS | 6.1k |
-| [river](https://github.com/riverqueue/river) | Fast, reliable background jobs for Go on Postgres. | 🟣 OSS | 6k |
+| [river](https://github.com/riverqueue/river) | Fast, reliable background jobs for Go on Postgres. | 🟣 OSS | 6.1k |
 | [Cronicle](https://github.com/jhuckaby/Cronicle) | Distributed task scheduler and runner with a web UI. | 🟣 OSS | 5.9k |
 | [dramatiq](https://github.com/Bogdanp/dramatiq) | Fast and reliable background task processing for Python 3. | 🟣 OSS | 5.3k |
 | [pg-boss](https://github.com/timgit/pg-boss) | Queue jobs in Postgres from Node.js like a boss. | 🟣 OSS | 4.2k |
@@ -62,13 +62,13 @@ Visual builders and workflow engines for agent pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [huginn](https://github.com/huginn/huginn) | Agents that monitor and act on your behalf. | 🟣 OSS | 50.8k |
+| [huginn](https://github.com/huginn/huginn) | Agents that monitor and act on your behalf. | 🟣 OSS | 50.9k |
 | [kestra](https://github.com/kestra-io/kestra) | Declarative orchestration platform with AI steps. | 🟣 OSS | 30.6k |
-| [sim](https://github.com/simstudioai/sim) | Collaborative workspace to build, deploy, and monitor AI agents. | 🟣 OSS | 30.3k |
+| [sim](https://github.com/simstudioai/sim) | Collaborative workspace to build, deploy, and monitor AI agents. | 🟣 OSS | 30.4k |
 | [node-red](https://github.com/node-red/node-red) | Low-code visual programming for event-driven applications. | 🟣 OSS | 24k |
-| [MaxKB](https://github.com/1Panel-dev/MaxKB) | Open-source platform for building enterprise-grade AI agents. | 🟣 OSS | 23.7k |
+| [MaxKB](https://github.com/1Panel-dev/MaxKB) | Open-source platform for building enterprise-grade AI agents. | 🟣 OSS | 23.8k |
 | [automa](https://github.com/AutomaApp/automa) | Browser extension that automates the web with visual blocks. | 🟣 OSS | 21.7k |
-| [Windmill](https://github.com/windmill-labs/windmill) | Open-source developer platform for scripts, workflows and UIs. | 🟣 OSS | 19.2k |
+| [Windmill](https://github.com/windmill-labs/windmill) | Open-source developer platform for scripts, workflows and UIs. | 🟣 OSS | 19.3k |
 | [automatisch](https://github.com/automatisch/automatisch) | Open-source Zapier alternative. | 🟣 OSS | 14.1k |
 | [pipedream](https://github.com/PipedreamHQ/pipedream) | Connect APIs remarkably fast with event-driven workflows. | 🟣 OSS | 11.8k |
 | [typebot.io](https://github.com/baptisteArno/typebot.io) | Self-hostable visual builder for conversational chatbots. | 🟣 OSS | 10.8k |
@@ -91,7 +91,7 @@ Visual builders and workflow engines for agent pipelines.
 | [BubbleLab](https://github.com/bubblelabai/BubbleLab) | Open-core workflow engine for AI agents, runnable and extensible on its own. | 🟣 OSS | 1.1k |
 | [bytechef](https://github.com/bytechefhq/bytechef) | Open-source AI agents and workflow automation platform. | 🟣 OSS | 1.1k |
 | [tersa](https://github.com/vercel-labs/tersa) | An open-source canvas for building AI workflows. | 🟣 OSS | 1.1k |
-| [tongflow](https://github.com/tong-io/tongflow) | Enterprise-level GenAI workflow platform with multi-modal support. | 🟣 OSS | 976 |
+| [tongflow](https://github.com/tong-io/tongflow) | Enterprise-level GenAI workflow platform with multi-modal support. | 🟣 OSS | 975 |
 
 ## Data pipeline orchestration
 
@@ -101,14 +101,14 @@ Visual builders and workflow engines for agent pipelines.
 | [Luigi](https://github.com/spotify/luigi) | Python module for building complex pipelines of batch jobs. | 🟣 OSS | 18.8k |
 | [Dagster](https://github.com/dagster-io/dagster) | Orchestration platform for data, ML, and long-running agent pipelines. | 🟣 OSS | 16.6k |
 | [Dolphinscheduler](https://github.com/apache/dolphinscheduler) | Modern distributed data orchestration platform. | 🟣 OSS | 14.6k |
-| [dbt](https://github.com/dbt-labs/dbt) | Transform data in your warehouse with SQL-based DAG pipelines. | 🟣 OSS | 14.3k |
+| [dbt](https://github.com/dbt-labs/dbt) | Transform data in your warehouse with SQL-based DAG pipelines. | 🟣 OSS | 14.4k |
 | [kedro](https://github.com/kedro-org/kedro) | Toolbox for production-ready, reproducible data science pipelines. | 🟣 OSS | 11.1k |
 | [mage-ai](https://github.com/mage-ai/mage-ai) | Build, run, and manage data pipelines with a notebook UI. | 🟣 OSS | 8.9k |
 | [flyte](https://github.com/flyteorg/flyte) | Dynamic, resilient orchestration for data, models, and compute. | 🟣 OSS | 7.8k |
 | [apache/camel](https://github.com/apache/camel) | Open-source integration framework with 350+ connectors. | 🟣 OSS | 6.5k |
 | [nifi](https://github.com/apache/nifi) | Data integration platform with visual flow-based programming. | 🟣 OSS | 6.4k |
 | [orange3](https://github.com/biolab/orange3) | Visual programming for interactive data analysis and ML. | 🟣 OSS | 5.8k |
-| [dagu](https://github.com/dagucloud/dagu) | Self-hostable workflow orchestrator with a web UI and DAGs. | 🟣 OSS | 4.9k |
+| [dagu](https://github.com/dagucloud/dagu) | Self-hostable workflow orchestrator with a web UI and DAGs. | 🟣 OSS | 5k |
 | [Netflix/maestro](https://github.com/Netflix/maestro) | Netflix's workflow orchestrator for data pipelines. | 🟣 OSS | 3.9k |
 | [nextflow](https://github.com/nextflow-io/nextflow) | DSL for data-driven computational pipelines. | 🟣 OSS | 3.6k |
 | [sqlmesh](https://github.com/SQLMesh/sqlmesh) | Scalable data transformation with backwards-compatible pipelines. | 🟣 OSS | 3.4k |
@@ -128,7 +128,7 @@ Visual builders and workflow engines for agent pipelines.
 | [coze-studio](https://github.com/coze-dev/coze-studio) | An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze. | 🟣 OSS | 21.9k |
 | [Botpress](https://github.com/botpress/botpress) | Open-source hub to build and deploy GPT/LLM agents. | 🟣 OSS | 15k |
 | [Astron](https://github.com/iflytek/astron-agent) 🔌 | Enterprise agentic workflow platform for building multi-agent apps with low-code and MCP. | 🟣 OSS | 9k |
-| [nexent](https://github.com/ModelEngine-Group/nexent) | Zero-code platform for generating AI agents with unified tools, skills, memory and orchestration. | 🟣 OSS | 6.4k |
+| [nexent](https://github.com/ModelEngine-Group/nexent) | Zero-code platform for generating AI agents with unified tools, skills, memory and orchestration. | 🟣 OSS | 6.5k |
 | [comfyuiLLMparty](https://github.com/heshengtao/comfyui_LLM_party) 🔌 | ComfyUI nodes for building LLM agent workflows with MCP, TTS, OCR and local model support. | 🟣 OSS | 2.4k |
 | [oinone-pamirs](https://github.com/oinone/oinone-pamirs) | AI-powered low-code framework for building enterprise intelligent applications. | 🟣 OSS | 2.3k |
 | [DemoGPT](https://github.com/melih-unsal/DemoGPT) | Create agentic apps in a second with your prompts. Everything you need to create an LLM Agent - tools, prompts, frameworks, and models - a. | 🟣 OSS | 1.9k |
@@ -160,18 +160,18 @@ Visual builders and workflow engines for agent pipelines.
 | [hatchet](https://github.com/hatchet-dev/hatchet) | Postgres-backed orchestration engine for durable tasks, DAGs, and AI agents. | 🟣 OSS | 8.5k |
 | [pgdurable](https://github.com/microsoft/pg_durable) | PostgreSQL in-database durable execution for AI workflows. | 🟣 OSS | 2.9k |
 | [dbos-transact-py](https://github.com/dbos-inc/dbos-transact-py) | Database-backed durable workflows for Python. | 🟣 OSS | 1.8k |
-| [durabletask](https://github.com/Azure/durabletask) | Durable Task Framework for long-running .NET orchestrations. | 🟣 OSS | 1.7k |
+| [durabletask](https://github.com/Azure/durabletask) | Durable Task Framework for long-running .NET orchestrations. | 🟣 OSS | 1.8k |
 | [golem](https://github.com/golemcloud/golem) | Agent-native platform for durable AI agents and services. | 🟣 OSS | 1.5k |
 
 ## CI/CD & event automation
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. | 🟣 OSS | 7k |
-| [aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AWS AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents. | 🟣 OSS | 6.7k |
-| [Y2A-Auto](https://github.com/fqscfqj/Y2A-Auto) | Automated tool for migrating YouTube videos to AcFun and Bilibili with AI translation and moderation. | 🟣 OSS | 5.6k |
+| [aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | AWS AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents. | 🟣 OSS | 7.6k |
+| [LoopForge](https://github.com/Tencent/LoopForge) | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. | 🟣 OSS | 7.2k |
+| [Y2A-Auto](https://github.com/fqscfqj/Y2A-Auto) | Automated tool for migrating YouTube videos to AcFun and Bilibili with AI translation and moderation. | 🟣 OSS | 5.7k |
 | [eko](https://github.com/FellouAI/eko) | Eko (Eko Keeps Operating) - Build Production-ready Agentic Workflow with Natural Language - eko.fellou.ai. | 🟣 OSS | 5k |
-| [itsaplan](https://github.com/croffasia/itsaplan) | Planning tool for agent workflows. | 🟣 OSS | 3.4k |
+| [itsaplan](https://github.com/croffasia/itsaplan) | Planning tool for agent workflows. | 🟣 OSS | 3.5k |
 | [tg-signer](https://github.com/amchii/tg-signer) | Automated Telegram tasks including message monitoring, forwarding, and AI replies. | 🟣 OSS | 1.1k |
 
 ## n8n templates & tooling
@@ -179,8 +179,8 @@ Visual builders and workflow engines for agent pipelines.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [n8n-workflows](https://github.com/Zie619/n8n-workflows) | Large searchable archive of n8n workflows. | 🟣 OSS | 57.7k |
-| [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 280+ ready-to-use n8n workflow templates for email, chat, AI agents, RAG and DevOps. | 🟣 OSS | 26.9k |
-| [self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) | Template that sets up a local, self-hosted AI environment for building n8n AI workflows. | 🟣 OSS | 15.4k |
+| [awesome-n8n-templates](https://github.com/enescingoz/awesome-n8n-templates) | 280+ ready-to-use n8n workflow templates for email, chat, AI agents, RAG and DevOps. | 🟣 OSS | 27k |
+| [self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) | Template that sets up a local, self-hosted AI environment for building n8n AI workflows. | 🟣 OSS | 15.5k |
 | [cc-wf-studio](https://github.com/breaking-brake/cc-wf-studio) | Visual workflow editor for Claude Code. | 🟣 OSS | 5.5k |
 | [n8n-ai-automations](https://github.com/lucaswalter/n8n-ai-automations) | Collection of n8n workflows and templates for AI automation and agents. | 🟣 OSS | 1.7k |
 | [n8n-as-code](https://github.com/EtienneLescot/n8n-as-code) | Gives AI agents n8n node schemas and templates to build workflows as code. | 🟣 OSS | 1.7k |
@@ -192,9 +192,9 @@ Visual builders and workflow engines for agent pipelines.
 | [AgentGPT](https://github.com/reworkd/AgentGPT) 🗄️ | Deploy AI agents in the browser with zero local setup required. | 🟣 OSS | 36.3k |
 | [ADAS](https://github.com/ShengranHu/ADAS) | Automated Design of Agentic Systems. github. | 🟣 OSS | 1.7k |
 | [RestGPT](https://github.com/Yifan-Song793/RestGPT) | An LLM-based autonomous agent controlling real-world applications via RESTful APIs. github. | 🟣 OSS | 1.4k |
-| [LazyMind](https://github.com/LazyAGI/LazyMind) | Self-hosted skill runtime for workflows with persisted state and artifacts. | 🟣 OSS | 1.1k |
+| [LazyMind](https://github.com/LazyAGI/LazyMind) | Self-hosted skill runtime for workflows with persisted state and artifacts. | 🟣 OSS | 1.2k |
 | [AgentK](https://github.com/mikekelly/AgentK) | An autoagentic AGI that is self-evolving and modular. github. | 🟣 OSS | 968 |
-| [Kwant](https://github.com/alexsergivan/kwant) | Open-source, self-hosted team of AI agents in one Rust binary with spaces, local models, @mention handoffs and approvals. | 🟣 OSS | 733 |
+| [Kwant](https://github.com/alexsergivan/kwant) | Open-source, self-hosted team of AI agents in one Rust binary with spaces, local models, @mention handoffs and approvals. | 🟣 OSS | 750 |
 | [Amazon Bedrock Agents](https://aws.amazon.com/bedrock/agents) | AWS managed agent service. | — | — |
 | [Azure AI Foundry](https://ai.azure.com) | Full-stack AI platform with agent capabilities. | — | — |
 | [Claude Managed Agents](https://platform.claude.com/docs/en/managed-agents/overview) | Anthropic's hosted agent execution environment (public beta, April 2026). Stateful sessions, built-in sandboxing, and tool execution without managing your own… | — | — |

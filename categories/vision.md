@@ -13,7 +13,7 @@ See and reason about images, screens and video.
 | [OpenAI Vision (GPT models)](https://platform.openai.com/docs/guides/images-vision) | Describe and reason about images. | 🔵 Paid | — |
 | [Gemini API](https://ai.google.dev) | Multimodal model API for images, video, audio and PDFs. | 🟡 Free tier | — |
 | [Roboflow](https://roboflow.com) | Hosted detection and segmentation models and workflows. | 🟡 Free tier | — |
-| [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | Real-time detection, segmentation and tracking. | 🟣 OSS | 64.4k |
+| [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) | Real-time detection, segmentation and tracking. | 🟣 OSS | 64.6k |
 | [OmniParser](https://github.com/microsoft/OmniParser) | Parse screenshots into structured elements for GUI agents. | 🟣 OSS | 25.7k |
 
 **Jump to:** [Detection, segmentation & tracking](#detection-segmentation--tracking) (43) · [Vision-language models](#vision-language-models) (34) · [Depth & 3D reconstruction](#depth--3d-reconstruction) (33) · [Vision libraries & backbones](#vision-libraries--backbones) (33) · [Video understanding & agents](#video-understanding--agents) (13) · [Face analysis](#face-analysis) (9)
@@ -23,14 +23,14 @@ See and reason about images, screens and video.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [yolov5](https://github.com/ultralytics/yolov5) | Object detection, instance segmentation and classification in PyTorch, with training and export. | 🟣 OSS | 58.4k |
-| [supervision](https://github.com/roboflow/supervision) | We write your reusable computer vision tools. | 🟣 OSS | 52.2k |
+| [supervision](https://github.com/roboflow/supervision) | We write your reusable computer vision tools. | 🟣 OSS | 52.3k |
 | [detectron2](https://github.com/facebookresearch/detectron2) | Platform for object detection, segmentation, and visual recognition tasks. | 🟣 OSS | 35k |
 | [sam2](https://github.com/facebookresearch/sam2) | Meta's promptable segmentation for images and video; a vision pipeline staple. | 🟣 OSS | 20.4k |
 | [PaddleDetection](https://github.com/PaddlePaddle/PaddleDetection) | PaddlePaddle toolkit for detection, segmentation, and tracking. | 🟣 OSS | 14.5k |
 | [sam3](https://github.com/facebookresearch/sam3) | Segment Anything Model 3: promptable segmentation for images and video. | 🟣 OSS | 12.6k |
-| [segmentationmodels.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | Segmentation models with 500+ pretrained convolutional and transformer backbones. | 🟣 OSS | 11.8k |
+| [segmentationmodels.pytorch](https://github.com/qubvel-org/segmentation_models.pytorch) | Segmentation models with 500+ pretrained convolutional and transformer backbones. | 🟣 OSS | 11.9k |
 | [yolov3](https://github.com/ultralytics/yolov3) | PyTorch YOLOv3, YOLOv3-SPP and YOLOv3-tiny for object detection, with training and export. | 🟣 OSS | 10.7k |
-| [rf-detr](https://github.com/roboflow/rf-detr) | Real-time detection transformer, SOTA on COCO and built for fine-tuning. | 🟣 OSS | 10.4k |
+| [rf-detr](https://github.com/roboflow/rf-detr) | Real-time detection transformer, SOTA on COCO and built for fine-tuning. | 🟣 OSS | 10.5k |
 | [boxmot](https://github.com/mikel-brostrom/boxmot) | Pluggable state-of-the-art multi-object tracking modules for any detector. | 🟣 OSS | 8.4k |
 | [PyTorch-YOLOv3](https://github.com/eriklindernoren/PyTorch-YOLOv3) | Minimal PyTorch implementation of the YOLOv3 object detection model. | 🟣 OSS | 7.4k |
 | [Track-Anything](https://github.com/gaomingqi/Track-Anything) | Interactive tool for video object tracking and segmentation using foundation models. | 🟣 OSS | 7k |
@@ -41,7 +41,7 @@ See and reason about images, screens and video.
 | [super-gradients](https://github.com/Deci-AI/super-gradients) | Train or fine-tune state-of-the-art computer vision models like YOLO-NAS. | 🟣 OSS | 5.1k |
 | [deep-person-reid](https://github.com/KaiyangZhou/deep-person-reid) | PyTorch library for deep learning person re-identification and metric learning. | 🟣 OSS | 5k |
 | [PersonreIDbaselinepytorch](https://github.com/layumi/Person_reID_baseline_pytorch) | PyTorch baseline for person and vehicle re-identification, with a tutorial. | 🟣 OSS | 4.5k |
-| [segment-geospatial](https://github.com/opengeos/segment-geospatial) | A Python package for segmenting geospatial data with the Segment Anything Model (SAM). | 🟣 OSS | 4.2k |
+| [segment-geospatial](https://github.com/opengeos/segment-geospatial) | A Python package for segmenting geospatial data with the Segment Anything Model (SAM). | 🟣 OSS | 4.3k |
 | [D-FINE](https://github.com/Peterande/D-FINE) | Fine-grained distribution refinement for DETR-style object detectors. | 🟣 OSS | 3.5k |
 | [human](https://github.com/vladmandic/human) | AI-powered 3D face detection, pose tracking, and gesture recognition library. | 🟣 OSS | 3.4k |
 | [TransUNet](https://github.com/Beckschen/TransUNet) | A repository for the TransUNet project for medical image segmentation. | 🟣 OSS | 3.3k |
@@ -70,7 +70,7 @@ See and reason about images, screens and video.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | Pocket-sized multimodal LLM for efficient image and video understanding on phones. | 🟣 OSS | 27.3k |
+| [MiniCPM-V](https://github.com/OpenBMB/MiniCPM-V) | Pocket-sized multimodal LLM for efficient image and video understanding on phones. | 🟣 OSS | 27.5k |
 | [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) | Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud. | 🟣 OSS | 20.4k |
 | [moondream](https://github.com/m87-labs/moondream) | Tiny vision-language model for fast image understanding on any device. | 🟣 OSS | 10.2k |
 | [minimind-v](https://github.com/jingyaogong/minimind-v) | Train a small vision-language model from scratch in a couple of hours. | 🟣 OSS | 9k |
@@ -82,7 +82,7 @@ See and reason about images, screens and video.
 | [mmf](https://github.com/facebookresearch/mmf) | A modular framework for vision and language multimodal research. | 🟣 OSS | 5.6k |
 | [SpatialLM](https://github.com/manycore-research/SpatialLM) | A model for structured indoor modeling and spatial intelligence. | 🟣 OSS | 5.2k |
 | [LLaVA-NeXT](https://github.com/LLaVA-VL/LLaVA-NeXT) | Open-source large multimodal models for image and video understanding. | 🟣 OSS | 4.7k |
-| [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) | Omni-modal model understanding text, audio, images, video and generating speech. | 🟣 OSS | 4.1k |
+| [Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni) | Omni-modal model understanding text, audio, images, video and generating speech. | 🟣 OSS | 4.2k |
 | [Eagle](https://github.com/NVlabs/Eagle) | Frontier vision-language models trained with data-centric strategies. | 🟣 OSS | 3.9k |
 | [VILA](https://github.com/NVlabs/VILA) | Vision-language models for multimodal AI across edge, data center, and cloud. | 🟣 OSS | 3.9k |
 | [Skywork-R1V](https://github.com/SkyworkAI/Skywork-R1V) | Multimodal reasoning model series for vision-language tasks. | 🟣 OSS | 3.2k |
@@ -91,12 +91,12 @@ See and reason about images, screens and video.
 | [GLM-V](https://github.com/zai-org/GLM-V) | GLM-4.6V, 4.5V and 4.1V-Thinking vision-language models for multimodal reasoning. | 🟣 OSS | 2.4k |
 | [LLaVA-CoT](https://github.com/PKU-YuanGroup/LLaVA-CoT) | A visual language model designed for spontaneous and systematic reasoning. | 🟣 OSS | 2.1k |
 | [Show-o](https://github.com/showlab/Show-o) | A unified transformer model for multimodal understanding and generation. | 🟣 OSS | 2k |
-| [Magma](https://github.com/microsoft/Magma) | Foundation model for multimodal AI agents acting in digital worlds. | 🟣 OSS | 1.9k |
+| [Magma](https://github.com/microsoft/Magma) | Foundation model for multimodal AI agents acting in digital worlds. | 🟣 OSS | 2k |
 | [Emu](https://github.com/baaivision/Emu) | Generative multimodal models and foundation training framework. | 🟣 OSS | 1.8k |
 | [Sa2VA](https://github.com/bytedance/Sa2VA) | Official code for the Sa2VA pixel-level multimodal LLM and related SAMTok and VRT work. | 🟣 OSS | 1.7k |
 | [Emu3.5](https://github.com/baaivision/Emu3.5) | Suite of native multimodal models designed to understand images, text, and videos. | 🟣 OSS | 1.6k |
 | [ATH-MaaS/Ovis](https://github.com/ATH-MaaS/Ovis) | Multimodal LLM architecture structurally aligning visual and textual embeddings. | 🟣 OSS | 1.5k |
-| [WeVisOne-VL](https://github.com/Tencent/WeVisOne-VL) | Vision-language model for object-level and pixel-level perception tasks. | 🟣 OSS | 1.4k |
+| [WeVisOne-VL](https://github.com/Tencent/WeVisOne-VL) | Vision-language model for object-level and pixel-level perception tasks. | 🟣 OSS | 1.5k |
 | [Motus](https://github.com/thu-ml/Motus) | Official code for Motus: A unified latent action world model for robotic manipulation. | 🟣 OSS | 1.3k |
 | [zed-sdk](https://github.com/stereolabs/zed-sdk) | Spatial perception framework for robots and smart spaces. | 🟣 OSS | 1.3k |
 | [GeoIntel](https://github.com/atiilla/GeoIntel) | AI-powered geo-location analysis of photos using Google's Gemini API. | 🟣 OSS | 1.2k |
@@ -110,25 +110,25 @@ See and reason about images, screens and video.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [lingbot-map](https://github.com/Robbyant/lingbot-map) | Geometric context transformer for streaming 3D reconstruction. | 🟣 OSS | 19.7k |
-| [vggt](https://github.com/facebookresearch/vggt) | Transformer inferring cameras, depth, and 3D tracks from any views. | 🟣 OSS | 14.8k |
+| [vggt](https://github.com/facebookresearch/vggt) | Transformer inferring cameras, depth, and 3D tracks from any views. | 🟣 OSS | 14.9k |
 | [Open3D](https://github.com/isl-org/Open3D) | Modern library for 3D data processing and visualization. | 🟣 OSS | 14.4k |
-| [colmap](https://github.com/colmap/colmap) | Structure-from-motion and multi-view stereo reconstruction pipeline. | 🟣 OSS | 13.5k |
+| [colmap](https://github.com/colmap/colmap) | Structure-from-motion and multi-view stereo reconstruction pipeline. | 🟣 OSS | 13.6k |
 | [Meshroom](https://github.com/alicevision/Meshroom) | Node-based photogrammetry software for 3D reconstruction built on AliceVision. | 🟣 OSS | 13.2k |
 | [pytorch3d](https://github.com/facebookresearch/pytorch3d) | Reusable components for deep learning with 3D data. | 🟣 OSS | 10k |
-| [ml-sharp](https://github.com/apple-aiml-research/ml-sharp) | Monocular view synthesis from a single image in under a second. | 🟣 OSS | 9.5k |
+| [ml-sharp](https://github.com/apple-aiml-research/ml-sharp) | Monocular view synthesis from a single image in under a second. | 🟣 OSS | 9.9k |
 | [Depth-Anything-V2](https://github.com/DepthAnything/Depth-Anything-V2) | Capable foundation model for monocular depth estimation. | 🟣 OSS | 9.4k |
 | [TripoSR](https://github.com/VAST-AI-Research/TripoSR) | Fast 3D object reconstruction from a single image. | 🟣 OSS | 7.8k |
-| [Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3) | Depth and geometry from any views with a single plain transformer. | 🟣 OSS | 6.8k |
+| [Depth-Anything-3](https://github.com/ByteDance-Seed/Depth-Anything-3) | Depth and geometry from any views with a single plain transformer. | 🟣 OSS | 6.9k |
 | [openMVG](https://github.com/openMVG/openMVG) | C++ multiple view geometry library for 3D computer vision and Structure from Motion. | 🟣 OSS | 6.6k |
 | [gsplat](https://github.com/nerfstudio-project/gsplat) | CUDA-accelerated Gaussian splatting rasterization library. | 🟣 OSS | 6.1k |
 | [ml-depth-pro](https://github.com/apple-aiml-research/ml-depth-pro) | Sharp monocular metric depth in under a second. | 🟣 OSS | 5.8k |
 | [monodepth2](https://github.com/nianticlabs/monodepth2) | Monocular depth estimation from a single image, ICCV 2019 reference implementation. | 🟣 OSS | 4.5k |
 | [FoundationPose](https://github.com/NVlabs/FoundationPose) | Unified 6D pose estimation and tracking of novel objects. | 🟣 OSS | 3.8k |
 | [AliceVision](https://github.com/alicevision/AliceVision) | 3D computer vision framework for photogrammetry, structure from motion and camera tracking. | 🟣 OSS | 3.6k |
-| [Marigold](https://github.com/prs-eth/Marigold) | Diffusion-based monocular depth estimation repurposing image generators. | 🟣 OSS | 3.3k |
 | [MoGe](https://github.com/microsoft/MoGe) | Accurate monocular geometry estimation for open-domain images. | 🟣 OSS | 3.3k |
-| [spirula-studio](https://github.com/harry7557558/spirula-studio) | Cross-vendor 3D Gaussian Splatting trainer from video to mesh. | 🟣 OSS | 3k |
-| [3dgrut](https://github.com/nv-tlabs/3dgrut) | Ray tracing and hybrid rasterization of Gaussian particles for 3D reconstruction. | 🟣 OSS | 2.5k |
+| [Marigold](https://github.com/prs-eth/Marigold) | Diffusion-based monocular depth estimation repurposing image generators. | 🟣 OSS | 3.3k |
+| [spirula-studio](https://github.com/harry7557558/spirula-studio) | Cross-vendor 3D Gaussian Splatting trainer from video to mesh. | 🟣 OSS | 3.1k |
+| [3dgrut](https://github.com/nv-tlabs/3dgrut) | Ray tracing and hybrid rasterization of Gaussian particles for 3D reconstruction. | 🟣 OSS | 2.6k |
 | [LidarAISolution](https://github.com/NVIDIA-AI-IOT/Lidar_AI_Solution) | GPU-accelerated LiDAR/camera deep learning networks (PointPillars, CenterPoint, BEVFusion) for 3D perception. | 🟣 OSS | 1.9k |
 | [BundleSDF](https://github.com/NVlabs/BundleSDF) | Neural 6-DoF object tracking and 3D reconstruction from a CVPR 2023 paper. | 🟣 OSS | 1.4k |
 | [depth-anything.cpp](https://github.com/localai-org/depth-anything.cpp) | From-scratch C++17/ggml port of Depth Anything 2 and 3. | 🟣 OSS | 1.4k |
@@ -147,33 +147,33 @@ See and reason about images, screens and video.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [opencv](https://github.com/opencv/opencv) | Open source computer vision library for image processing and video analysis. | 🟣 OSS | 92.1k |
+| [opencv](https://github.com/opencv/opencv) | Open source computer vision library for image processing and video analysis. | 🟣 OSS | 92.2k |
 | [pytorch-image-models](https://github.com/huggingface/pytorch-image-models) | Largest collection of PyTorch image backbones with pretrained weights. | 🟣 OSS | 37.4k |
-| [CLIP](https://github.com/openai/CLIP) | Contrastive image-text model; the backbone of most multimodal retrieval. | 🟣 OSS | 34.7k |
+| [CLIP](https://github.com/openai/CLIP) | Contrastive image-text model; the backbone of most multimodal retrieval. | 🟣 OSS | 34.8k |
 | [vision](https://github.com/pytorch/vision) | Datasets, transforms, and models for computer vision. | 🟣 OSS | 18.1k |
 | [openclip](https://github.com/mlfoundations/open_clip) | Open-source implementation of CLIP with many pretrained weights. | 🟣 OSS | 14.3k |
-| [dinov2](https://github.com/facebookresearch/dinov2) | Meta's self-supervised vision foundation model for visual perception backbones. | 🟣 OSS | 13.6k |
+| [dinov2](https://github.com/facebookresearch/dinov2) | Meta's self-supervised vision foundation model for visual perception backbones. | 🟣 OSS | 13.7k |
 | [visiontransformer](https://github.com/google-research/vision_transformer) | Reference code and pretrained checkpoints for Vision Transformer image models. | 🟣 OSS | 12.8k |
 | [kornia](https://github.com/kornia/kornia) | Differentiable geometric computer vision library. | 🟣 OSS | 12.6k |
-| [rerun](https://github.com/rerun-io/rerun) | Visualize, query, and stream multimodal robotics and vision data. | 🟣 OSS | 12k |
+| [rerun](https://github.com/rerun-io/rerun) | Visualize, query, and stream multimodal robotics and vision data. | 🟣 OSS | 12.1k |
 | [dinov3](https://github.com/facebookresearch/dinov3) | Self-supervised vision transformer for dense visual features. | 🟣 OSS | 12k |
 | [gocv](https://github.com/hybridgroup/gocv) | Go package for computer vision using OpenCV 4, with DNN, CUDA and OpenVINO support. | 🟣 OSS | 7.5k |
 | [ccv](https://github.com/liuliu/ccv) | C-based, cached computer vision library. | 🟣 OSS | 7.3k |
 | [scikit-image](https://github.com/scikit-image/scikit-image) | Image processing library for Python. | 🟣 OSS | 6.7k |
 | [mmcv](https://github.com/open-mmlab/mmcv) | OpenMMLab computer vision foundation library. | 🟣 OSS | 6.5k |
-| [LightGlue](https://github.com/cvg/LightGlue) | Local feature matching model from ICCV 2023. | 🟣 OSS | 4.9k |
+| [LightGlue](https://github.com/cvg/LightGlue) | Local feature matching model from ICCV 2023. | 🟣 OSS | 5k |
 | [Hierarchical-Localization](https://github.com/cvg/Hierarchical-Localization) | Visual localization library with deep learning. | 🟣 OSS | 4.3k |
-| [starVLA](https://github.com/starVLA/starVLA) | A Lego-like codebase for vision-language-action model developing. | 🟣 OSS | 4k |
-| [sam-3d-body](https://github.com/facebookresearch/sam-3d-body) | The repository provides code for running inference with the SAM 3D Body Model (3DB). | 🟣 OSS | 3.9k |
+| [sam-3d-body](https://github.com/facebookresearch/sam-3d-body) | The repository provides code for running inference with the SAM 3D Body Model (3DB). | 🟣 OSS | 4.2k |
+| [starVLA](https://github.com/starVLA/starVLA) | A Lego-like codebase for vision-language-action model developing. | 🟣 OSS | 4.1k |
 | [scenic](https://github.com/google-research/scenic) | JAX library for computer vision research, with attention and vision-transformer models. | 🟣 OSS | 3.9k |
 | [pytorchvideo](https://github.com/facebookresearch/pytorchvideo) | Deep learning library for video understanding research. | 🟣 OSS | 3.6k |
-| [Pointcept](https://github.com/Pointcept/Pointcept) | A codebase for point cloud perception research. | 🟣 OSS | 3.3k |
+| [Pointcept](https://github.com/Pointcept/Pointcept) | A codebase for point cloud perception research. | 🟣 OSS | 3.4k |
 | [openvins](https://github.com/rpng/open_vins) | Open source visual-inertial navigation research platform for SLAM and sensor calibration. | 🟣 OSS | 3.2k |
 | [colpali](https://github.com/illuin-tech/colpali) | Train and run ColPali/ColQwen visual document retrieval models. | 🟣 OSS | 2.9k |
 | [clip-retrieval](https://github.com/rom1504/clip-retrieval) | Compute CLIP embeddings and build billion-scale image search. | 🟣 OSS | 2.8k |
 | [raster-vision](https://github.com/azavea/raster-vision) | Open-source framework for deep learning on satellite and aerial imagery. | 🟣 OSS | 2.3k |
 | [ml-cvnets](https://github.com/apple-aiml-research/ml-cvnets) | Library for training and evaluating computer vision networks with modular components. | 🟣 OSS | 2k |
-| [multimodal](https://github.com/facebookresearch/multimodal) | PyTorch library for training multimodal multi-task models at scale. | 🟣 OSS | 1.8k |
+| [multimodal](https://github.com/facebookresearch/multimodal) | PyTorch library for training multimodal multi-task models at scale. | 🟣 OSS | 1.7k |
 | [PhysGaussian](https://github.com/XPandora/PhysGaussian) | Physics-integrated 3D Gaussians for generative dynamics. | 🟣 OSS | 1.5k |
 | [VIGA](https://github.com/Fugtemypt123/VIGA) | VIGA: Vision-as-Inverse-Graphics Agent. | 🟣 OSS | 1.4k |
 | [dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | Vision tools for DeepSeek Harness agents with pixel-level capabilities. | 🟣 OSS | 1.3k |
@@ -193,11 +193,11 @@ See and reason about images, screens and video.
 | [claude-real-video](https://github.com/HUANGCHIHHUNGLeo/claude-real-video) | Extracts scene-aware, deduplicated frames and a transcript so an LLM can watch a video. | 🟣 OSS | 2.5k |
 | [InternVideo](https://github.com/OpenGVLab/InternVideo) | Video foundation models and data for multimodal understanding. | 🟣 OSS | 2.4k |
 | [VideoAgent](https://github.com/HKUDS/VideoAgent) | Agentic framework for video understanding, editing and creation. | 🟣 OSS | 2.3k |
-| [video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | GPU-accelerated blueprint for video search and summarization agents. | 🟣 OSS | 2k |
+| [video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | GPU-accelerated blueprint for video search and summarization agents. | 🟣 OSS | 2.1k |
 | [Director](https://github.com/video-db/Director) | Framework for building AI video agents and video workflows. | 🟣 OSS | 1.6k |
 | [unblink](https://github.com/zapdos-labs/unblink) | Camera and NVR monitoring driven by Vision-Language Models. | 🟣 OSS | 1.5k |
-| [Video-ChatGPT](https://github.com/mbzuai-oryx/Video-ChatGPT) | Video conversation model generating dialogue about video content. | 🟣 OSS | 1.5k |
 | [SeedVR](https://github.com/ByteDance-Seed/SeedVR) | Research repository for SeedVR and SeedVR2 video and image restoration models. | 🟣 OSS | 1.5k |
+| [Video-ChatGPT](https://github.com/mbzuai-oryx/Video-ChatGPT) | Video conversation model generating dialogue about video content. | 🟣 OSS | 1.5k |
 
 ## Face analysis
 

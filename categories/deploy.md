@@ -22,18 +22,18 @@ Host, serve, scale and secure agents in production.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [FastChat](https://github.com/lm-sys/FastChat) | Open platform for training, serving, and evaluating large language models. | 🟣 OSS | 39.5k |
+| [FastChat](https://github.com/lm-sys/FastChat) | Open platform for training, serving, and evaluating large language models. | 🟣 OSS | 39.6k |
 | [onnx](https://github.com/onnx/onnx) | Open standard format for portable, interoperable ML models. | 🟣 OSS | 21.9k |
 | [triton-inference-server/server](https://github.com/triton-inference-server/server) | NVIDIA's multi-framework inference server with dynamic batching and ensembles. | 🟣 OSS | 11.2k |
-| [inference](https://github.com/xorbitsai/inference) | Unified production API to serve LLMs, embeddings, and multimodal models. | 🟣 OSS | 9.7k |
+| [inference](https://github.com/xorbitsai/inference) | Unified production API to serve LLMs, embeddings, and multimodal models. | 🟣 OSS | 9.8k |
 | [cog](https://github.com/replicate/cog) | Containers for machine learning: package models reproducibly behind an API. | 🟣 OSS | 9.5k |
 | [BentoML](https://github.com/bentoml/BentoML) | Build and serve model inference APIs, job queues, and multi-model pipelines. | 🟣 OSS | 9k |
-| [dynamo](https://github.com/ai-dynamo/dynamo) | Datacenter-scale distributed inference serving framework from NVIDIA. | 🟣 OSS | 8.7k |
+| [dynamo](https://github.com/ai-dynamo/dynamo) | Datacenter-scale distributed inference serving framework from NVIDIA. | 🟣 OSS | 8.8k |
 | [ogx](https://github.com/ogx-ai/ogx) | OpenAI-compatible agentic API server; run any model on any infrastructure. | 🟣 OSS | 8.5k |
 | [lmdeploy](https://github.com/InternLM/lmdeploy) | Toolkit for compressing, deploying, and serving LLMs at high throughput. | 🟣 OSS | 8.2k |
 | [serving](https://github.com/tensorflow/serving) | Flexible, high-performance serving system for machine learning models. | 🟣 OSS | 6.4k |
-| [kserve](https://github.com/kserve/kserve) | Standardized serverless inference platform on Kubernetes for predictive and generative AI. | 🟣 OSS | 6.3k |
-| [llm-d](https://github.com/llm-d/llm-d) | Kubernetes-native distributed LLM inference with state-of-the-art performance. | 🟣 OSS | 5.5k |
+| [kserve](https://github.com/kserve/kserve) | Standardized serverless inference platform on Kubernetes for predictive and generative AI. | 🟣 OSS | 6.4k |
+| [llm-d](https://github.com/llm-d/llm-d) | Kubernetes-native distributed LLM inference with state-of-the-art performance. | 🟣 OSS | 5.6k |
 | [aibrix](https://github.com/vllm-project/aibrix) | Cost-efficient, pluggable infrastructure components for GenAI inference. | 🟣 OSS | 5.3k |
 | [CTranslate2](https://github.com/OpenNMT/CTranslate2) | Fast inference engine for Transformer models in C++ and Python. | 🟣 OSS | 4.8k |
 | [seldon-core](https://github.com/SeldonIO/seldon-core) | MLOps framework to package, deploy, monitor, and manage production ML models. | 🟣 OSS | 4.8k |
@@ -52,8 +52,8 @@ Host, serve, scale and secure agents in production.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Airflow](https://github.com/apache/airflow) | The de-facto platform for orchestrating ML and data pipelines in production. | 🟣 OSS | 48k |
-| [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | 🟣 OSS | 44.6k |
+| [Airflow](https://github.com/apache/airflow) | The de-facto platform for orchestrating ML and data pipelines in production. | 🟣 OSS | 48.1k |
+| [ray](https://github.com/ray-project/ray) | Ray is an AI compute engine. Ray consists of a core distributed runtime and a set of AI Libraries for accelerating ML workloads. | 🟣 OSS | 44.7k |
 | [Argo-Workflows](https://github.com/argoproj/argo-workflows) | Kubernetes-native workflow engine for orchestrating ML and agent pipelines. | 🟣 OSS | 17.2k |
 | [kubeflow](https://github.com/kubeflow/kubeflow) | Machine Learning Toolkit for Kubernetes. | 🟣 OSS | 16k |
 | [skypilot](https://github.com/skypilot-org/skypilot) | Multi-cloud AI compute orchestration for training and serving. | 🟣 OSS | 11k |
@@ -68,7 +68,7 @@ Host, serve, scale and secure agents in production.
 | [csghub](https://github.com/OpenCSGs/csghub) | Open-source platform for managing LLMs, datasets, and AI assets with Hugging Face compatibility. | 🟣 OSS | 4.1k |
 | [FedML](https://github.com/FedML-AI/FedML) | Unified library for distributed training, model serving, and federated learning. | 🟣 OSS | 4.1k |
 | [polyaxon](https://github.com/polyaxon/polyaxon) | AI orchestration and control plane for ML workloads. | 🟣 OSS | 3.8k |
-| [dstack](https://github.com/dstackai/dstack) | Orchestrate training and inference across GPU clouds, K8s, and bare metal. | 🟣 OSS | 2.3k |
+| [dstack](https://github.com/dstackai/dstack) | Orchestrate training and inference across GPU clouds, K8s, and bare metal. | 🟣 OSS | 2.4k |
 | [tfx](https://github.com/tensorflow/tfx) | End-to-end platform for deploying production ML pipelines. | 🟣 OSS | 2.2k |
 | [mlrun](https://github.com/mlrun/mlrun) | MLOps platform for continuous ML applications across their lifecycle. | 🟣 OSS | 1.7k |
 | [kitops](https://github.com/kitops-ml/kitops) | CNCF tool for packaging and versioning AI/ML models, datasets and code as OCI artifacts. | 🟣 OSS | 1.5k |
@@ -80,17 +80,17 @@ Host, serve, scale and secure agents in production.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [sealos](https://github.com/labring/sealos) | Kubernetes-based cloud platform that deploys projects from GitHub or an AI coding agent. | 🟣 OSS | 18.4k |
-| [floorplan](https://github.com/haydenschmitty/floorplan) | See how your app actually fits together: an interactive, plain-English map of your codebase, drawn by Claude or Codex. | 🟣 OSS | 8.6k |
-| [vapi-network](https://github.com/vAPI-Network/vapi-network) | Buyer-controlled client for x402 API payments in USDC on Base, so agents can pay for APIs. | 🟣 OSS | 6.7k |
-| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 🟣 OSS | 6.6k |
+| [reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. | 🟣 OSS | 14.5k |
+| [floorplan](https://github.com/haydenschmitty/floorplan) | See how your app actually fits together: an interactive, plain-English map of your codebase, drawn by Claude or Codex. | 🟣 OSS | 8.7k |
+| [vapi-network](https://github.com/vAPI-Network/vapi-network) | Buyer-controlled client for x402 API payments in USDC on Base, so agents can pay for APIs. | 🟣 OSS | 6.9k |
 | [claude-swap](https://github.com/realiti4/claude-swap) | Switch between multiple Claude Code accounts, with automatic rate-limit rotation, usage dashboard, and parallel sessions. | 🟣 OSS | 5.5k |
+| [cli-printing-press](https://github.com/mvanhorn/cli-printing-press) | Finds every API's hidden identity, absorbs competing tools' features, then builds the GOAT CLI, designed for AI agents first. | 🟣 OSS | 5.2k |
 | [peon-ping](https://github.com/PeonPing/peon-ping) | Warcraft III Peon voice notifications for Claude Code, Codex, IDEs and any AI agent, so you can stop babysitting your terminal. | 🟣 OSS | 5.1k |
-| [cli-printing-press](https://github.com/mvanhorn/cli-printing-press) | Finds every API's hidden identity, absorbs competing tools' features, then builds the GOAT CLI, designed for AI agents first. | 🟣 OSS | 5.1k |
-| [gortex](https://github.com/zzet/gortex) | High-performance code-intelligence engine for AI agents and IDEs, supporting 257 languages across multiple repositories. | 🟣 OSS | 3k |
+| [gortex](https://github.com/zzet/gortex) | High-performance code-intelligence engine for AI agents and IDEs, supporting 257 languages across multiple repositories. | 🟣 OSS | 3.1k |
 | [Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | A lightweight, cross-platform IDE for the AI era, with on-demand tools and services. | 🟣 OSS | 3k |
 | [uniterm](https://github.com/ys-ll/uniterm) | All-in-one terminal covering 30+ protocols (SSH, RDP, SFTP, databases, Kubernetes) with a built-in AI assistant. | 🟣 OSS | 1.5k |
 | [pgschema](https://github.com/pgplex/pgschema) | Terraform-style, declarative Postgres schema migration. Agent friendly. | 🟣 OSS | 1.1k |
-| [unigit-ecosystem](https://github.com/adtexterry-lgtm/unigit-ecosystem) | UNIGIT public brand and ecosystem hub: AI should work for everyone. | 🟣 OSS | 752 |
+| [unigit-ecosystem](https://github.com/adtexterry-lgtm/unigit-ecosystem) | UNIGIT public brand and ecosystem hub: AI should work for everyone. | 🟣 OSS | 629 |
 
 ## Kubernetes for AI workloads
 
@@ -114,7 +114,7 @@ Host, serve, scale and secure agents in production.
 | [conductor](https://github.com/conductor-oss/conductor) | Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents. | 🟣 OSS | 32.6k |
 | [loopx](https://github.com/loopx-project/loopx) | Control plane with durable state kernel for long-horizon agents. | 🟣 OSS | 6.9k |
 | [julep](https://github.com/julep-ai/julep) | Durable, composable AI agents with crash-and-resume flows. | 🟣 OSS | 6.6k |
-| [inngest](https://github.com/inngest/inngest) | Event-driven durable functions with first-class AI step support. | 🟣 OSS | 6.1k |
+| [inngest](https://github.com/inngest/inngest) | Event-driven durable functions with first-class AI step support. | 🟣 OSS | 6.2k |
 | [restate](https://github.com/restatedev/restate) | Resilient applications with durable workflows that tolerate any failure. | 🟣 OSS | 4.9k |
 | [agent-foundation](https://github.com/converge-ai-labs/agent-foundation) | Platform to build, run, and manage AI agents at scale with durable execution. | 🟣 OSS | 2.5k |
 | [rivet-dev/agents](https://github.com/rivet-dev/agents) | Runs each agent as a durable process whose memory survives restarts. | 🟣 OSS | 1.7k |
@@ -125,9 +125,9 @@ Host, serve, scale and secure agents in production.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of. | 🟣 OSS | 29.3k |
-| [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a. | 🟣 OSS | 24k |
-| [optuna](https://github.com/optuna/optuna) | Automatic hyperparameter optimization framework for ML. | 🟣 OSS | 15.2k |
+| [mlflow](https://github.com/mlflow/mlflow) | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of. | 🟣 OSS | 30.7k |
+| [marimo](https://github.com/marimo-team/marimo) | A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a. | 🟣 OSS | 24.1k |
+| [optuna](https://github.com/optuna/optuna) | Automatic hyperparameter optimization framework for ML. | 🟣 OSS | 15.3k |
 | [wandb](https://github.com/wandb/wandb) | The AI developer platform. Use Weights & Biases to train and fine-tune models, and manage models from experimentation to production. | 🟣 OSS | 11.4k |
 | [clearml](https://github.com/clearml/clearml) | ClearML - Auto-Magical CI/CD to streamline your AI workload. Experiment Management, Data. | 🟣 OSS | 7k |
 | [aim](https://github.com/aimhubio/aim) | Self-hostable experiment tracker built for high-volume run comparison. | 🟣 OSS | 6.3k |
@@ -142,7 +142,7 @@ Host, serve, scale and secure agents in production.
 | [fission](https://github.com/fission/fission) | Fast and simple serverless functions for Kubernetes. | 🟣 OSS | 9k |
 | [nuclio](https://github.com/nuclio/nuclio) | High-performance serverless event and data processing platform. | 🟣 OSS | 5.8k |
 | [tau](https://github.com/taubyte/tau) | Fullstack workspace for humans and machines. | 🟣 OSS | 5.2k |
-| [open-compute](https://github.com/elliothux/open-compute) | A self-hosted platform providing Cloudflare Workers-compatible runtime services. | 🟣 OSS | 4.6k |
+| [open-compute](https://github.com/elliothux/open-compute) | A self-hosted platform providing Cloudflare Workers-compatible runtime services. | 🟣 OSS | 5k |
 
 ## GitOps, CI & dev environments
 

@@ -11,12 +11,12 @@ Store and search embeddings for retrieval and long-term memory.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Pinecone](https://www.pinecone.io) | Fully managed serverless vector database. | 🟡 Free tier | — |
-| [Qdrant](https://github.com/qdrant/qdrant) | High-performance vector search engine in Rust. | 🟣 OSS + Cloud | 36.1k |
+| [Qdrant](https://github.com/qdrant/qdrant) | High-performance vector search engine in Rust. | 🟣 OSS + Cloud | 36.2k |
 | [Weaviate](https://github.com/weaviate/weaviate) | Vector database with hybrid search and built-in vectorizers. | 🟣 OSS + Cloud | 17k |
-| [Chroma](https://github.com/chroma-core/chroma) | Simple embedding database for AI apps. | 🟣 OSS + Cloud | 29.9k |
-| [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database built for scale. | 🟣 OSS + Cloud | 46.9k |
+| [Chroma](https://github.com/chroma-core/chroma) | Simple embedding database for AI apps. | 🟣 OSS + Cloud | 30k |
+| [Milvus](https://github.com/milvus-io/milvus) | Cloud-native vector database built for scale. | 🟣 OSS + Cloud | 47k |
 | [pgvector](https://github.com/pgvector/pgvector) | Vector similarity search inside Postgres. | 🟣 OSS | 24.1k |
-| [LanceDB](https://github.com/lancedb/lancedb) | Embedded, serverless multimodal vector database. | 🟣 OSS + Cloud | 12.1k |
+| [LanceDB](https://github.com/lancedb/lancedb) | Embedded, serverless multimodal vector database. | 🟣 OSS + Cloud | 12.2k |
 
 **Jump to:** [Vector databases](#vector-databases) (16) · [Vector search libraries](#vector-search-libraries) (13) · [More tools](#more-tools) (3)
 
@@ -37,8 +37,8 @@ Store and search embeddings for retrieval and long-term memory.
 | [dingo](https://github.com/dingodb/dingo) | A multi-modal vector database supporting upserts and vector queries. | 🟣 OSS | 1.7k |
 | [ColiVara](https://github.com/tjmlabs/ColiVara) | Stores, searches, and retrieves documents by visual embedding using vision models instead of text chunking. | 🟣 OSS | 1.5k |
 | [qdrant-client](https://github.com/qdrant/qdrant-client) | Python client library for interacting with the Qdrant vector search engine. | 🟣 OSS | 1.4k |
-| [kividb](https://github.com/kividbio/kividb) | High-performance Redis alternative with built-in full-text and vector search. | 🟣 OSS | 1.4k |
 | [EmbedAnything](https://github.com/StarlightSearch/EmbedAnything) | Rust-based vector database and RAG inference engine for ingestion, indexing, and retrieval. | 🟣 OSS | 1.4k |
+| [kividb](https://github.com/kividbio/kividb) | High-performance Redis alternative with built-in full-text and vector search. | 🟣 OSS | 1.1k |
 | [chromem-go](https://github.com/philippgille/chromem-go) | Embeddable vector database for Go with a Chroma-like interface. | 🟣 OSS | 1.1k |
 
 ## Vector search libraries
@@ -56,13 +56,13 @@ Store and search embeddings for retrieval and long-term memory.
 | [grepai](https://github.com/yoanbernabeu/grepai) | Local semantic search and call-graph tool for AI agents, written in C. | 🟣 OSS | 2k |
 | [jvector](https://github.com/datastax/jvector) | Embedded vector search library for Java with approximate nearest-neighbor indexes. | 🟣 OSS | 1.8k |
 | [voyager](https://github.com/spotify/voyager) | Approximate nearest-neighbor search library for Python and Java. | 🟣 OSS | 1.6k |
-| [sqlite-vector](https://github.com/sqliteai/sqlite-vector) | SQLite-Vector: cross-platform, ultra-efficient SQLite extension. | 🟣 OSS | 1.2k |
-| [osgrep](https://github.com/Ryandonofrio3/osgrep) | Semantic search library for AI agents using embeddings and ColBERT. | 🟣 OSS | 1.1k |
+| [sqlite-vector](https://github.com/sqliteai/sqlite-vector) | SQLite-Vector: cross-platform, ultra-efficient SQLite extension. | 🟣 OSS | 1.3k |
+| [osgrep](https://github.com/Ryandonofrio3/osgrep) | Semantic search library for AI agents using embeddings and ColBERT. | 🟣 OSS | 1.2k |
 
 ## More tools
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) 🔌 🎖️ | Official MCP server for Pinecone indexes and docs. | 🟡 Free tier | 73 |
+| [Pinecone MCP](https://github.com/pinecone-io/pinecone-mcp) 🔌 🎖️ | Official MCP server for Pinecone indexes and docs. | 🟡 Free tier | 72 |
 | [Azure AI Search](https://azure.microsoft.com/products/ai-services/ai-search) | Enterprise search with vector + hybrid capabilities. | — | — |
 | [turbopuffer](https://turbopuffer.com) | Serverless vector and full-text search built on object storage. | 🔵 Paid | — |

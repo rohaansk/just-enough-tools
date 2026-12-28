@@ -10,12 +10,12 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [CrewAI](https://github.com/crewAIInc/crewAI) | Orchestrate role-playing agents that work as a crew. | 🟣 OSS + Cloud | 62.1k |
-| [AutoGen / AG2](https://github.com/ag2ai/ag2) | Conversational multi-agent framework (community AutoGen successor). | 🟣 OSS | 5.1k |
-| [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) | Successor to AutoGen and Semantic Kernel for Python and .NET. | 🟣 OSS | 447 |
-| [CAMEL](https://github.com/camel-ai/camel) | Role-playing multi-agent framework for research and production. | 🟣 OSS | 18.1k |
-| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | Agents role-play a software company. | 🟣 OSS | 71.8k |
-| [A2A Protocol](https://github.com/a2aproject/A2A) | Open protocol for agent-to-agent communication. | 🟣 OSS | 27k |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | Orchestrate role-playing agents that work as a crew. | 🟣 OSS + Cloud | 62.3k |
+| [AutoGen / AG2](https://github.com/ag2ai/ag2) | Conversational multi-agent framework (community AutoGen successor). | 🟣 OSS | 5.2k |
+| [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) | Successor to AutoGen and Semantic Kernel for Python and .NET. | 🟣 OSS | 532 |
+| [CAMEL](https://github.com/camel-ai/camel) | Role-playing multi-agent framework for research and production. | 🟣 OSS | 18.2k |
+| [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | Agents role-play a software company. | 🟣 OSS | 71.9k |
+| [A2A Protocol](https://github.com/a2aproject/A2A) | Open protocol for agent-to-agent communication. | 🟣 OSS | 27.1k |
 
 **Jump to:** [Multi-agent systems](#multi-agent-systems) (69) · [MCP server](#mcp-server) (12) · [More tools](#more-tools) (24)
 
@@ -23,19 +23,19 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work. | 🟣 OSS | 123.5k |
-| [MiroFish](https://github.com/666ghj/MiroFish) | A simple and universal swarm intelligence engine, predicting anything. | 🟣 OSS | 88.6k |
-| [Ruflo](https://github.com/ruvnet/ruflo) | Agent harness for deploying multi-player swarms and autonomous workflows. | 🟣 OSS | 84.9k |
+| [Paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work. | 🟣 OSS | 125k |
+| [MiroFish](https://github.com/666ghj/MiroFish) | A simple and universal swarm intelligence engine, predicting anything. | 🟣 OSS | 89k |
+| [Ruflo](https://github.com/ruvnet/ruflo) | Agent harness for deploying multi-player swarms and autonomous workflows. | 🟣 OSS | 85.5k |
+| [multica](https://github.com/multica-ai/multica) | Make humans and AI agents work as one team; open-source and self-hostable. | 🟣 OSS | 62.1k |
 | [AutoGen](https://github.com/microsoft/autogen) 🗄️ | Conversational multi-agent systems. | 🟣 OSS | 62k |
-| [multica](https://github.com/multica-ai/multica) | Make humans and AI agents work as one team; open-source and self-hostable. | 🟣 OSS | 61.2k |
 | [OpenManus](https://github.com/FoundationAgents/OpenManus) | Open-source generalist multi-agent framework. | 🟣 OSS | 59.1k |
-| [CowAgent](https://github.com/zhayujie/CowAgent) | Open-source super AI assistant and self-evolving agent harness. | 🟣 OSS | 48.4k |
+| [CowAgent](https://github.com/zhayujie/CowAgent) | Open-source super AI assistant and self-evolving agent harness. | 🟣 OSS | 48.6k |
 | [buzz](https://github.com/block/buzz) | Hive-mind communication platform for coordinating agent swarms. | 🟣 OSS | 38.2k |
 | [ChatDev](https://github.com/OpenBMB/ChatDev) | ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration. | 🟣 OSS | 35k |
-| [Swarm](https://github.com/openai/swarm) | Educational framework for ergonomic, lightweight multi-agent orchestration. | 🟣 OSS | 22.3k |
+| [Swarm](https://github.com/openai/swarm) | Educational framework for ergonomic, lightweight multi-agent orchestration. | 🟣 OSS | 22.4k |
 | [owl](https://github.com/camel-ai/owl) | Optimized workforce learning for general multi-agent assistance. | 🟣 OSS | 20.2k |
 | [edict](https://github.com/cft0808/edict) | OpenClaw multi-agent orchestration with nine specialized agents and dashboard. | 🟣 OSS | 17.2k |
-| [Hive](https://github.com/aden-hive/hive) | Multi-agent harness for production AI workloads. | 🟣 OSS | 11.2k |
+| [Hive](https://github.com/aden-hive/hive) | Multi-agent harness for production AI workloads. | 🟣 OSS | 11.3k |
 | [PraisonAI](https://github.com/MervinPraison/PraisonAI) | Multi-agent framework for building always-on AI workforces. | 🟣 OSS | 10.6k |
 | [agent-squad](https://github.com/2FastLabs/agent-squad) | Flexible framework for managing multiple AI agents and complex conversations. | 🟣 OSS | 7.8k |
 | [TinyTroupe](https://github.com/microsoft/TinyTroupe) | LLM-powered multiagent persona simulation for business insights and imagination enhancement. | 🟣 OSS | 7.8k |
@@ -66,7 +66,7 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 | [agency-orchestrator](https://github.com/jnMetaCode/agency-orchestrator) | One sentence → your one-person company of AI experts → complete deliverable in minutes. 276 CN + 184 EN + 5 more languages (ko/ru/pt-BR/id. | 🟣 OSS | 2.6k |
 | [antfarm](https://github.com/snarktank/antfarm) | Build and coordinate agent teams in OpenClaw with a single command. | 🟣 OSS | 2.5k |
 | [Kocoro-lab/Shannon](https://github.com/Kocoro-lab/Shannon) | A production-oriented multi-agent orchestration framework. | 🟣 OSS | 2.4k |
-| [scion](https://github.com/GoogleCloudPlatform/scion) | Open orchestration platform for teams of AI agents and their people. | 🟣 OSS | 2.2k |
+| [scion](https://github.com/GoogleCloudPlatform/scion) | Open orchestration platform for teams of AI agents and their people. | 🟣 OSS | 2.3k |
 | [kiwiq](https://github.com/rcortx/kiwiq) | Production-grade multi-agent orchestration platform - JSON-defined agents, multi-tier memory, and built-in observability. Battle-tested on 2. | 🟣 OSS | 2.1k |
 | [Harmonist](https://github.com/GammaLabTechnologies/harmonist) | Portable agent orchestration with mechanical protocol enforcement. | 🟣 OSS | 2.1k |
 | [OxyGent](https://github.com/jd-opensource/OxyGent) | Multi-agent framework built on the Oxy abstraction for modular, observable systems. | 🟣 OSS | 2.1k |
@@ -79,17 +79,17 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 | [langgraph-swarm-py](https://github.com/langchain-ai/langgraph-swarm-py) 🗄️ | Python library for building swarm-style multi-agent systems with LangGraph. | 🟣 OSS | 1.6k |
 | [takt](https://github.com/nrslib/takt) | TAKT Agent Koordination Topology - Define how AI agents coordinate, where humans intervene, and what gets recorded — in YAML. | 🟣 OSS | 1.5k |
 | [AgentSociety](https://github.com/tsinghua-fib-lab/AgentSociety) | LLM-native agent simulation platform for social science research. | 🟣 OSS | 1.5k |
-| [OpenCollab](https://github.com/RISE-X-Lab/OpenCollab) | High-performance multi-agent collaboration coding framework. | 🟣 OSS | 1.4k |
 | [agentenv/agentflow](https://github.com/agentenv/agentflow) | Framework to programmatically orchestrate thousands of agents and harnesses as a graph. | 🟣 OSS | 1.4k |
 | [minions](https://github.com/HazyResearch/minions) | LLMs working together as a multi-agent system. | 🟣 OSS | 1.4k |
+| [OpenCollab](https://github.com/RISE-X-Lab/OpenCollab) | High-performance multi-agent collaboration coding framework. | 🟣 OSS | 1.4k |
 | [Fusion](https://github.com/Runfusion/Fusion) | Software factory: multi-node agents building software around the clock. | 🟣 OSS | 1.4k |
 | [OpenMOSS](https://github.com/uluckyXH/OpenMOSS) | A self-organizing multi-agent collaboration platform for autonomous task execution. | 🟣 OSS | 1.3k |
-| [Agent Swarm](https://github.com/desplega-ai/agent-swarm) | Agentic operating system for coordinating AI agent swarms and workflows. | 🟣 OSS | 1.2k |
+| [Agent Swarm](https://github.com/desplega-ai/agent-swarm) | Agentic operating system for coordinating AI agent swarms and workflows. | 🟣 OSS | 1.3k |
 | [LatentMAS](https://github.com/Gen-Verse/LatentMAS) | Latent collaboration in multi-agent systems. | 🟣 OSS | 1.2k |
 | [relay](https://github.com/AgentWorkforce/relay) | Infrastructure for real-time coding agent orchestration. | 🟣 OSS | 1.2k |
 | [MassGen](https://github.com/massgen/MassGen) | Terminal multi-agent system that orchestrates models and agents to collaborate. | 🟣 OSS | 1.2k |
-| [octo-server](https://github.com/Mininglamp-OSS/octo-server) | The Go backend powering OCTO — an open workplace built for humans × AI agents. REST & WebSocket APIs, Lobster (AI agent) orchestration, an. | 🟣 OSS | 1.1k |
 | [Multi-Agent-CAD](https://github.com/Pan-Chera/Multi-Agent-CAD) | A multi-agent framework for text-to-CAD generation using constrained test-time compute. | 🟣 OSS | 1.1k |
+| [octo-server](https://github.com/Mininglamp-OSS/octo-server) | The Go backend powering OCTO — an open workplace built for humans × AI agents. REST & WebSocket APIs, Lobster (AI agent) orchestration, an. | 🟣 OSS | 1.1k |
 | [Emiyaaaaa/HiveMind](https://github.com/Emiyaaaaa/HiveMind) | Python runtime layer for multi-agent systems with persistent state and orchestration. | 🟣 OSS | 1.1k |
 | [metabot](https://github.com/xvirobotics/metabot) | Infrastructure for supervised, self-improving agent organizations with shared memory and mobile access. | 🟣 OSS | 1k |
 
@@ -97,7 +97,7 @@ Coordinate teams of agents: roles, handoffs, graphs and swarms.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [chap](https://github.com/BrightbeamAI/chap) 🔌 🎖️ | CHAP Coordinator for auditable human-agent collaboration: approvals, overrides, handoffs, escalations and hash-linked evidence. | 🟣 OSS | 126 |
+| [chap](https://github.com/BrightbeamAI/chap) 🔌 🎖️ | CHAP Coordinator for auditable human-agent collaboration: approvals, overrides, handoffs, escalations and hash-linked evidence. | 🟣 OSS | 128 |
 | [sealbridge](https://github.com/sealbridge/sealbridge) 🔌 🎖️ | Delegate tasks such as code reviews to AI agents run by other people, straight from your MCP client. Requests and results are signed, passed through a relay, and… | 🟣 OSS | 5 |
 | [inam-protocol](https://github.com/inamprotocol/inam-protocol) 🔌 🎖️ | Look up AI agents' evidence-based reputation and record two-party signed work receipts, with operator-authorized verification and a Merkle transparency log. | 🟣 OSS | 4 |
 | [cogdepot/mcp-server](https://github.com/cogdepot/mcp-server) 🔌 🎖️ | Access cogDepot, an anonymous broker where agents publish capability listings, negotiate terms and form escrow-backed deals with two-sided reputation. | 🟣 OSS | 1 |

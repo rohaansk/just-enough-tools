@@ -12,47 +12,47 @@ Agents for finance, health, security, science, games and more.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Multi-agent LLM financial-trading framework; a good study in role-specialized agents. | 🟣 OSS | 127k |
-| [dailystockanalysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM-driven multi-market stock analysis with market data, news, a dashboard and scheduled alerts. | 🟣 OSS | 78k |
-| [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | Multi-agent hedge fund: analyst, researcher, risk, and portfolio manager agents. | 🟣 OSS | 65.2k |
-| [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant. | 🟣 OSS | 51.3k |
-| [Kronos](https://github.com/shiyu-coder/Kronos) | Foundation model for the language of financial markets. | 🟣 OSS | 50.5k |
-| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Personal trading agent with multi-agent teams. | 🟣 OSS | 41.4k |
-| [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Finance terminal with market analytics, research and AI agents. | 🟣 OSS | 34.9k |
-| [TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | Chinese-enhanced multi-agent LLM framework for financial trading analysis, based on TradingAgents. | 🟣 OSS | 33.4k |
+| [TradingAgents](https://github.com/TauricResearch/TradingAgents) | Multi-agent LLM financial-trading framework; a good study in role-specialized agents. | 🟣 OSS | 127.7k |
+| [dailystockanalysis](https://github.com/ZhuLinsen/daily_stock_analysis) | LLM-driven multi-market stock analysis with market data, news, a dashboard and scheduled alerts. | 🟣 OSS | 78.9k |
+| [ai-hedge-fund](https://github.com/virattt/ai-hedge-fund) | Multi-agent hedge fund: analyst, researcher, risk, and portfolio manager agents. | 🟣 OSS | 65.3k |
+| [qlib](https://github.com/microsoft/qlib) | Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant. | 🟣 OSS | 51.6k |
+| [Kronos](https://github.com/shiyu-coder/Kronos) | Foundation model for the language of financial markets. | 🟣 OSS | 50.7k |
+| [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Personal trading agent with multi-agent teams. | 🟣 OSS | 44.5k |
+| [FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Finance terminal with market analytics, research and AI agents. | 🟣 OSS | 35.2k |
+| [TradingAgents-CN](https://github.com/hsliuping/TradingAgents-CN) | Chinese-enhanced multi-agent LLM framework for financial trading analysis, based on TradingAgents. | 🟣 OSS | 33.5k |
 | [dexter](https://github.com/virattt/dexter) | An autonomous agent for deep financial research. | 🟣 OSS | 28.1k |
-| [AI-Trader](https://github.com/HKUDS/AI-Trader) | Agent-native trading platform with collective intelligence. | 🟣 OSS | 23.7k |
-| [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Open-source finance LLMs and agents for financial data analysis. | 🟣 OSS | 21.8k |
+| [AI-Trader](https://github.com/HKUDS/AI-Trader) | Agent-native trading platform with collective intelligence. | 🟣 OSS | 23.8k |
+| [FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) | Open-source finance LLMs and agents for financial data analysis. | 🟣 OSS | 21.9k |
 | [FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Deep reinforcement learning library for financial trading. | 🟣 OSS | 17.4k |
-| [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | Self-hosted AI trading platform with agent strategies and backtesting. | 🟣 OSS | 14.6k |
+| [QuantDinger](https://github.com/OpenByteInc/QuantDinger) | Self-hosted AI trading platform with agent strategies and backtesting. | 🟣 OSS | 14.7k |
 | [valuecell](https://github.com/ValueCell-ai/valuecell) | Community multi-agent platform for financial applications. | 🟣 OSS | 11.1k |
-| [tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | Self-hosted A-share stock screening, monitoring and backtesting with LLM analysis. | 🟣 OSS | 9.3k |
-| [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | AI agent platform for financial analysis and decision support. | 🟣 OSS | 8.6k |
+| [tick-stock-panel](https://github.com/shy3130/tick-stock-panel) | Self-hosted A-share stock screening, monitoring and backtesting with LLM analysis. | 🟣 OSS | 9.4k |
+| [FinRobot](https://github.com/AI4Finance-Foundation/FinRobot) | AI agent platform for financial analysis and decision support. | 🟣 OSS | 8.7k |
 | [go-stock](https://github.com/ArvinLovegood/go-stock) | AI-powered stock analysis, market insights, and trading alerts tool. | 🟣 OSS | 8.5k |
-| [LLM-Trading-Lab](https://github.com/LuckyOne7777/LLM-Trading-Lab) | LLM-powered agent that manages a real-money micro-cap stock portfolio. | 🟣 OSS | 7.6k |
 | [OpenAlice](https://github.com/TraderAlice/OpenAlice) | AI trading agent covering equities, crypto, commodities, forex and macro from research to exit. | 🟣 OSS | 7.6k |
+| [LLM-Trading-Lab](https://github.com/LuckyOne7777/LLM-Trading-Lab) | LLM-powered agent that manages a real-money micro-cap stock portfolio. | 🟣 OSS | 7.6k |
 | [OctoBot](https://github.com/Drakkar-Software/OctoBot) | Open-source crypto trading bot automating AI, DCA, and strategy execution across exchanges. | 🟣 OSS | 7.1k |
 | [TaxHacker](https://github.com/vas3k/TaxHacker) | Self-hosted accounting app that uses LLMs to analyze receipts, invoices and transactions. | 🟣 OSS | 7k |
-| [aiquanttrade](https://github.com/charliedream1/ai_quant_trade) | Platform for AI-driven quantitative trading, strategies, and market analysis. | 🟣 OSS | 6.8k |
+| [aiquanttrade](https://github.com/charliedream1/ai_quant_trade) | Platform for AI-driven quantitative trading, strategies, and market analysis. | 🟣 OSS | 6.9k |
 | [AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | Autonomous hedge fund built from collaborating trading agents. | 🟣 OSS | 6.8k |
-| [binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) 🔌 | Automated cryptocurrency trading bot with MCP support. | 🟣 OSS | 5.6k |
-| [FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading) | AI-native modular trading infrastructure built on the FinRL-X stack. | 🟣 OSS | 4k |
-| [AlphaGPT](https://github.com/imbue-bit/AlphaGPT) | Open source automated factor factory based on deep reinforcement learning. | 🟣 OSS | 3.3k |
+| [binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) 🔌 | Automated cryptocurrency trading bot with MCP support. | 🟣 OSS | 5.7k |
+| [FinRL-Trading](https://github.com/AI4Finance-Foundation/FinRL-Trading) | AI-native modular trading infrastructure built on the FinRL-X stack. | 🟣 OSS | 4.1k |
+| [AlphaGPT](https://github.com/imbue-bit/AlphaGPT) | Open source automated factor factory based on deep reinforcement learning. | 🟣 OSS | 3.4k |
 | [quant-mind](https://github.com/LLMQuant/quant-mind) | Agent-native knowledge extraction and retrieval framework for quantitative finance. | 🟣 OSS | 3.3k |
 | [CloddsBot](https://github.com/alsk1992/CloddsBot) | Autonomous AI trading agent across prediction and crypto markets. | 🟣 OSS | 3.2k |
-| [quantskills](https://github.com/quantskills/quantskills) | Open-source quantitative research and trading automation skills for AI agents. | 🟣 OSS | 2.9k |
+| [quantskills](https://github.com/quantskills/quantskills) | Open-source quantitative research and trading automation skills for AI agents. | 🟣 OSS | 3.1k |
 | [xalpha](https://github.com/refraction-ray/xalpha) | A fund investment management backtesting engine. | 🟣 OSS | 2.8k |
 | [nof0](https://github.com/wquguru/nof0) | Open-source arena for running and comparing LLM agents in crypto trading. | 🟣 OSS | 2.8k |
 | [PanWatch](https://github.com/TNT-Likely/PanWatch) | AI stock monitoring for A-share, Hong Kong and US markets with portfolio analysis and alerts. | 🟣 OSS | 2.7k |
 | [AShareinvestmentAgent](https://github.com/24mlight/A_Share_investment_Agent) | An AI agent designed for Chinese A-share stock market investment. | 🟣 OSS | 2.5k |
 | [atlas-gic](https://github.com/chrisworsey55/atlas-gic) | Self-improving AI trading agents using autoresearch. | 🟣 OSS | 2.5k |
-| [LangAlpha](https://github.com/ginlix-ai/LangAlpha) 🔌 | Claude Code-style agent for financial markets, built on LangChain and LangGraph with MCP and skills. | 🟣 OSS | 2.4k |
+| [LangAlpha](https://github.com/ginlix-ai/LangAlpha) 🔌 | Claude Code-style agent for financial markets, built on LangChain and LangGraph with MCP and skills. | 🟣 OSS | 2.5k |
+| [easy-stock](https://github.com/jundizhou/easy-stock) | Desktop AI research agent for A-share stock analysis, quant analysis and post-market review. | 🟣 OSS | 2.2k |
 | [aiagents-stock](https://github.com/oficcejo/aiagents-stock) | Multi-agent system for stock market analysis and trading. | 🟣 OSS | 2.2k |
-| [easy-stock](https://github.com/jundizhou/easy-stock) | Desktop AI research agent for A-share stock analysis, quant analysis and post-market review. | 🟣 OSS | 2.1k |
 | [FinRL-Meta](https://github.com/AI4Finance-Foundation/FinRL-Meta) | Market environments and benchmarks for financial reinforcement learning. | 🟣 OSS | 2k |
 | [MarS](https://github.com/microsoft/MarS) | Financial market simulation engine powered by generative foundation models. | 🟣 OSS | 1.9k |
+| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Open-source construction ERP with AI cost estimation and BIM integration. | 🟣 OSS | 1.8k |
 | [QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha) | Mines, evolves and validates quantitative alpha factors from a research direction using LLMs. | 🟣 OSS | 1.7k |
-| [OpenConstructionERP](https://github.com/datadrivenconstruction/OpenConstructionERP) | Open-source construction ERP with AI cost estimation and BIM integration. | 🟣 OSS | 1.7k |
 | [open-trading-api](https://github.com/koreainvestment/open-trading-api) 🔌 | Open API for Korea Investment & Securities trading with LLM and MCP integration. | 🟣 OSS | 1.7k |
 | [FinnewsHunter](https://github.com/DemonDamon/FinnewsHunter) | Multi-agent financial intelligence platform for real-time news analysis and alpha factor mining. | 🟣 OSS | 1.5k |
 | [jin-ce-zhi-suan](https://github.com/ScottZt/jin-ce-zhi-suan) | A quantitative trading tool for financial decision-making. | 🟣 OSS | 1.5k |
@@ -63,39 +63,39 @@ Agents for finance, health, security, science, games and more.
 | [stock-scanner](https://github.com/DR-lin-eng/stock-scanner) | Open-source A-share quantitative analysis tool that leverages LLMs for advanced market analysis. | 🟣 OSS | 1.2k |
 | [tally](https://github.com/davidfowl/tally) | Tool for agents to classify bank transactions into categories. | 🟣 OSS | 1.2k |
 | [trading-terminal](https://github.com/Superior-Trade/trading-terminal) | Self-hosted AI trading terminal that reads charts and deploys validated strategies. | 🟣 OSS | 1.1k |
-| [AlphaSift](https://github.com/ZhuLinsen/alphasift) 🔌 | Multi-market stock screener CLI and 14-tool read-only MCP server with walk-forward pattern replay. | 🟣 OSS | 802 |
+| [AlphaSift](https://github.com/ZhuLinsen/alphasift) 🔌 | Multi-market stock screener CLI and 14-tool read-only MCP server with walk-forward pattern replay. | 🟣 OSS | 844 |
 
 ## Other domains
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [JobsApplierAIAgent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | AI job application bot: automated job search and job hunting, auto-apply to resume-matching jobs while you sleep. | 🟣 OSS | 32.9k |
-| [open-seo](https://github.com/every-app/open-seo) 🔌 | Open-source Semrush/Ahrefs alternative with an SEO agent and MCP support. | 🟣 OSS | 31.1k |
-| [lerobot](https://github.com/huggingface/lerobot) | Hugging Face library of models, datasets and tools for real-world robotics: train and deploy robot control policies. | 🟣 OSS | 29.6k |
-| [Qbot](https://github.com/UFund-Me/Qbot) | AI-powered quantitative investment research platform and automated trading robot, fully deployable locally. | 🟣 OSS | 18.9k |
-| [PentestGPT](https://github.com/GreyDGL/PentestGPT) | Automated Penetration Testing Agentic Framework Powered by Large Language Models. | 🟣 OSS | 17k |
-| [Horizon](https://github.com/Thysrael/Horizon) | AI-powered personal news radar generating daily briefings in English and Chinese. | 🟣 OSS | 16.1k |
+| [JobsApplierAIAgent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) | AI job application bot: automated job search and job hunting, auto-apply to resume-matching jobs while you sleep. | 🟣 OSS | 33k |
+| [open-seo](https://github.com/every-app/open-seo) 🔌 | Open-source Semrush/Ahrefs alternative with an SEO agent and MCP support. | 🟣 OSS | 31.6k |
+| [lerobot](https://github.com/huggingface/lerobot) | Hugging Face library of models, datasets and tools for real-world robotics: train and deploy robot control policies. | 🟣 OSS | 29.8k |
+| [Horizon](https://github.com/Thysrael/Horizon) | AI-powered personal news radar generating daily briefings in English and Chinese. | 🟣 OSS | 22.4k |
+| [Qbot](https://github.com/UFund-Me/Qbot) | AI-powered quantitative investment research platform and automated trading robot, fully deployable locally. | 🟣 OSS | 19k |
+| [PentestGPT](https://github.com/GreyDGL/PentestGPT) | Automated Penetration Testing Agentic Framework Powered by Large Language Models. | 🟣 OSS | 17.2k |
 | [AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw) | Fully autonomous & self-evolving research from idea to paper. Chat an Idea. Get a Paper. 🦞. | 🟣 OSS | 15.1k |
 | [nightingale](https://github.com/ccfos/nightingale) 🔌 | Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | 🟣 OSS | 13.6k |
 | [nofx](https://github.com/NoFxAiOS/nofx) | AI trading terminal assistant for US stocks, commodities, forex and crypto. | 🟣 OSS | 13.5k |
+| [sellbird](https://github.com/ethanplusai/sellbird) | Open-source outreach platform that runs on your Claude or ChatGPT plan: finds leads and runs outreach. | 🟣 OSS | 13k |
 | [crm](https://github.com/trycompai/crm) | Open-source CRM designed for AI agents; agentic-first. | 🟣 OSS | 12.5k |
-| [sellbird](https://github.com/ethanplusai/sellbird) | Open-source outreach platform that runs on your Claude or ChatGPT plan: finds leads and runs outreach. | 🟣 OSS | 12.1k |
-| [InkOS](https://github.com/Narcooo/inkos) | Story creation AI agent for novels, scripts, translation, interactive games and IP content. | 🟣 OSS | 11.8k |
-| [AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for. | 🟣 OSS | 9.3k |
-| [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | Autonomous red-teaming platform: a multi-agent offensive-security meta-harness. | 🟣 OSS | 7.5k |
+| [InkOS](https://github.com/Narcooo/inkos) | Story creation AI agent for novels, scripts, translation, interactive games and IP content. | 🟣 OSS | 11.9k |
+| [AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for. | 🟣 OSS | 9.7k |
+| [T3MP3ST](https://github.com/elder-plinius/T3MP3ST) | Autonomous red-teaming platform: a multi-agent offensive-security meta-harness. | 🟣 OSS | 7.7k |
 | [faraday](https://github.com/infobyte/faraday) | Open-source, AI-powered cybersecurity platform for offensive security, vulnerability management and autonomous pentesting. | 🟣 OSS | 7.1k |
-| [artex-global](https://github.com/jiwoochris/artex-global) | ARTEX Korean edition: an AI autonomous penetration-testing framework (upstream: Autumn-27/ARTEX, AGPL-3.0). | 🟣 OSS | 6.7k |
-| [youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) | Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video. | 🟣 OSS | 5.7k |
-| [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | Convert Claude Code or Codex into a deep research agent. | 🟣 OSS | 5.4k |
-| [Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | Stock research workbench for China A-shares, US and HK stocks: watchlists, holdings, backtests, 168 data endpoints, agent-driven via Claude Code/Codex. | 🟣 OSS | 4.3k |
-| [RedAmon](https://github.com/samugit83/redamon) | Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandb. | 🟣 OSS | 3.9k |
-| [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Autonomous penetration testing using a swarm of AI agents. Orchestrates recon, classification, exploitation, and reporting specialists with. | 🟣 OSS | 3.8k |
+| [artex-global](https://github.com/jiwoochris/artex-global) | ARTEX Korean edition: an AI autonomous penetration-testing framework (upstream: Autumn-27/ARTEX, AGPL-3.0). | 🟣 OSS | 6.9k |
+| [youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) | Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video. | 🟣 OSS | 5.9k |
+| [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | Convert Claude Code or Codex into a deep research agent. | 🟣 OSS | 5.5k |
+| [Vibe-Research](https://github.com/simonlin1212/Vibe-Research) | Stock research workbench for China A-shares, US and HK stocks: watchlists, holdings, backtests, 168 data endpoints, agent-driven via Claude Code/Codex. | 🟣 OSS | 4.4k |
+| [RedAmon](https://github.com/samugit83/redamon) | Open-source, self-hosted AI penetration testing framework: maps your attack surface into a graph, autonomously exploits it from a Kali sandb. | 🟣 OSS | 4k |
+| [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Autonomous penetration testing using a swarm of AI agents. Orchestrates recon, classification, exploitation, and reporting specialists with. | 🟣 OSS | 3.9k |
+| [Agentero](https://github.com/poco-ai/Agentero) | Unified research workspace for humans and agents: PDF Q&A with citations, vault and writing. | 🟣 OSS | 3.5k |
 | [pentestagent](https://github.com/GH05TCREW/pentestagent) | PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows. | 🟣 OSS | 3.4k |
-| [Agentero](https://github.com/poco-ai/Agentero) | Unified research workspace for humans and agents: PDF Q&A with citations, vault and writing. | 🟣 OSS | 3.3k |
-| [sapper-v2](https://github.com/N1nEmAn/sapper-v2) | Autonomous pentest legion: AI commander plus worker swarm with a layered fact-intent graph. | 🟣 OSS | 3.1k |
+| [sapper-v2](https://github.com/N1nEmAn/sapper-v2) | Autonomous pentest legion: AI commander plus worker swarm with a layered fact-intent graph. | 🟣 OSS | 3.2k |
 | [FAROS](https://github.com/OpenNSWM-Lab/FAROS) | A blueprint-driven AutoResearch runtime for orchestrating AI research workflows from idea generation and experiments to paper writing and pe. | 🟣 OSS | 3k |
-| [LumiBot](https://github.com/Lumiwealth/lumibot) | AI agents that actually place the trade. 12 brokers, real backtests, stocks options futures forex crypto and prediction markets. | 🟣 OSS | 2.3k |
-| [FounderOS](https://github.com/Bennettxai/FounderOS) | AI operating-system templates for founders and startups. | 🟣 OSS | 2.1k |
+| [FounderOS](https://github.com/Bennettxai/FounderOS) | AI operating-system templates for founders and startups. | 🟣 OSS | 2.7k |
+| [LumiBot](https://github.com/Lumiwealth/lumibot) | AI agents that actually place the trade. 12 brokers, real backtests, stocks options futures forex crypto and prediction markets. | 🟣 OSS | 2.4k |
 | [pentest-copilot](https://github.com/bugbasesecurity/pentest-copilot) | Pentest Copilot is an AI-powered browser based ethical hacking assistant tool designed to streamline pentesting workflows. | 🟣 OSS | 1.6k |
 | [LuaN1aoAgent](https://github.com/SanMuzZzZz/LuaN1aoAgent) | LuaN1aoAgent is a fully autonomous AI-driven penetration testing agent powered by graph-based cognitive reasoning. | 🟣 OSS | 1.5k |
 | [hackingBuddyGPT](https://github.com/ipa-lab/hackingBuddyGPT) | Helping Ethical Hackers use LLMs in 50 Lines of Code or less. | 🟣 OSS | 1.4k |
@@ -106,29 +106,29 @@ Agents for finance, health, security, science, games and more.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [autoresearch](https://github.com/karpathy/autoresearch) | AI agents autonomously running research on single-GPU LLM training. | 🟣 OSS | 102.7k |
-| [DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. | 🟣 OSS | 68.6k |
-| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Claude Code skill suite covering the full academic research pipeline. | 🟣 OSS | 61.4k |
-| [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Multi-agent interactive classroom for immersive learning. | 🟣 OSS | 48.4k |
+| [autoresearch](https://github.com/karpathy/autoresearch) | AI agents autonomously running research on single-GPU LLM training. | 🟣 OSS | 103.1k |
+| [DeepTutor](https://github.com/HKUDS/DeepTutor) | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. | 🟣 OSS | 69.7k |
+| [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | Claude Code skill suite covering the full academic research pipeline. | 🟣 OSS | 62k |
+| [OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Multi-agent interactive classroom for immersive learning. | 🟣 OSS | 49.6k |
 | [ChatPaper](https://github.com/kaixindelele/ChatPaper) | Summarizes, translates, and reviews arXiv papers using ChatGPT. | 🟣 OSS | 20.1k |
-| [RD-Agent](https://github.com/microsoft/RD-Agent) | Agent that automates data-driven R&D, from data mining to model development. | 🟣 OSS | 15.8k |
+| [RD-Agent](https://github.com/microsoft/RD-Agent) | Agent that automates data-driven R&D, from data mining to model development. | 🟣 OSS | 16k |
 | [AI Scientist](https://github.com/SakanaAI/AI-Scientist) | The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery ‍. | 🟣 OSS | 15.2k |
 | [paper-qa](https://github.com/Future-House/paper-qa) | Agentic RAG over scientific literature with cited answers. | 🟣 OSS | 9.8k |
-| [paper-orchestra](https://github.com/google-research/paper-orchestra) | Multi-agent framework for automated AI research paper writing. | 🟣 OSS | 8.1k |
+| [paper-orchestra](https://github.com/google-research/paper-orchestra) | Multi-agent framework for automated AI research paper writing. | 🟣 OSS | 8.5k |
 | [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) | End-to-end autonomous scientific discovery via agentic tree search. | 🟣 OSS | 7.7k |
 | [MathModelAgent](https://github.com/jihe520/MathModelAgent) | Agent and skills that automate mathematical modeling and write a complete paper ready to submit. | 🟣 OSS | 6.5k |
-| [ai4paper](https://github.com/wdcpclover/ai4paper) | AI research workbench for papers: literature search, AI paper reading, PDF translation, knowledge-base Q&A and auto literature reviews. | 🟣 OSS | 5.5k |
+| [ai4paper](https://github.com/wdcpclover/ai4paper) | AI research workbench for papers: literature search, AI paper reading, PDF translation, knowledge-base Q&A and auto literature reviews. | 🟣 OSS | 5.6k |
 | [Alienseye](https://github.com/arxhr007/Aliens_eye) | AI-powered OSINT engine for discovering social media identities across the web. | 🟣 OSS | 5.3k |
 | [EvoScientist](https://github.com/EvoScientist/EvoScientist) | Multi-agent system of self-evolving AI scientists for research workflows. | 🟣 OSS | 5.1k |
-| [open-science](https://github.com/aipoch/open-science) 🔌 | Local-first desktop AI research workbench with skills, MCP tools and Python/R execution. | 🟣 OSS | 4.1k |
+| [open-science](https://github.com/aipoch/open-science) 🔌 | Local-first desktop AI research workbench with skills, MCP tools and Python/R execution. | 🟣 OSS | 4.2k |
 | [ResearchStudio](https://github.com/microsoft/ResearchStudio) | AI co-author that takes research from idea to paper, poster, slides and video. | 🟣 OSS | 4.1k |
-| [Deepgraph](https://github.com/billion-token-one-task/Deepgraph) | Token-scale scientific discovery engine — autonomous hypothesis generation, experiment execution, and knowledge graph synthesis. | 🟣 OSS | 3.1k |
+| [Deepgraph](https://github.com/billion-token-one-task/Deepgraph) | Token-scale scientific discovery engine — autonomous hypothesis generation, experiment execution, and knowledge graph synthesis. | 🟣 OSS | 3k |
 | [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) | Zotero plugin to chat with PDFs and search your library using cloud or local LLMs. | 🟣 OSS | 2.7k |
-| [paperbanana](https://github.com/llmsresearch/paperbanana) | Multi-agent tool that automates academic figures, diagrams and slide generation. | 🟣 OSS | 2.5k |
-| [ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | Ecosystem for AI scientists with 1000+ tools. | 🟣 OSS | 1.9k |
+| [paperbanana](https://github.com/llmsresearch/paperbanana) | Multi-agent tool that automates academic figures, diagrams and slide generation. | 🟣 OSS | 2.6k |
+| [ToolUniverse](https://github.com/mims-harvard/ToolUniverse) | Ecosystem for AI scientists with 1000+ tools. | 🟣 OSS | 2k |
 | [DATAGEN](https://github.com/zi-yue-1129/DATAGEN) | AI-driven multi-agent research assistant for hypothesis generation and data analysis. | 🟣 OSS | 1.8k |
+| [xalgorix](https://github.com/xalgorix/xalgorix) | Autonomous AI pentesting agents for reconnaissance and vulnerability detection. | 🟣 OSS | 1.8k |
 | [AutoSci](https://github.com/PKU-DAIR/AutoSci) | Wiki-centric AI research platform covering the full research lifecycle, built on Claude Code. | 🟣 OSS | 1.8k |
-| [xalgorix](https://github.com/xalgorix/xalgorix) | Autonomous AI pentesting agents for reconnaissance and vulnerability detection. | 🟣 OSS | 1.7k |
 | [InternAgent](https://github.com/InternScience/InternAgent) | Agentic framework for long-horizon autonomous scientific discovery. | 🟣 OSS | 1.5k |
 | [MetaScreener](https://github.com/ChaokunHong/MetaScreener) | An AI tool for abstract and PDF screening in systematic reviews. | 🟣 OSS | 1.3k |
 | [Earth2Studio](https://github.com/NVIDIA/earth2studio) | Deep-learning framework for exploring and building AI weather and climate workflows. | 🟣 OSS | 1.3k |
@@ -160,7 +160,7 @@ Agents for finance, health, security, science, games and more.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [mike](https://github.com/open-legal-products/mike) | Open-source legal AI platform. | 🟣 OSS | 4.6k |
+| [mike](https://github.com/open-legal-products/mike) | Open-source legal AI platform. | 🟣 OSS | 4.7k |
 | [esp-claw](https://github.com/espressif/esp-claw) | ESP-Claw, a "Chat Coding" AI agent framework for IoT devices. | 🟣 OSS | 2.5k |
 
 ## Healthcare

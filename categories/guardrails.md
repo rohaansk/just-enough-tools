@@ -11,11 +11,11 @@ Validate inputs and outputs, enforce schemas and policies.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validators for LLM inputs and outputs. | 🟣 OSS | 7.7k |
-| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable rails for conversational systems. | 🟣 OSS | 7.7k |
+| [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable rails for conversational systems. | 🟣 OSS | 7.9k |
 | [Instructor](https://github.com/567-labs/instructor) | Structured outputs from LLMs with Pydantic. | 🟣 OSS | 14.2k |
 | [Outlines](https://github.com/dottxt-ai/outlines) | Guaranteed structured generation. | 🟣 OSS | 16.1k |
 | [LLM Guard](https://github.com/protectai/llm-guard) 🗄️ | Security toolkit: prompt-injection and PII scanners. | 🟣 OSS | 3.2k |
-| [garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner for red-teaming. | 🟣 OSS | 11.5k |
+| [garak](https://github.com/NVIDIA/garak) | LLM vulnerability scanner for red-teaming. | 🟣 OSS | 13.6k |
 
 **Jump to:** [Security & red-teaming](#security--red-teaming) (20) · [Guardrails](#guardrails) (19) · [Red-teaming & security scanners](#red-teaming--security-scanners) (18) · [Structured output](#structured-output) (11) · [Model supply-chain security](#model-supply-chain-security) (3) · [Prompt injection defense](#prompt-injection-defense) (3) · [Fairness & governance](#fairness--governance) (2) · [MCP server](#mcp-server) (29) · [More tools](#more-tools) (21)
 
@@ -23,13 +23,13 @@ Validate inputs and outputs, enforce schemas and policies.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [iFixAi](https://github.com/ifixai-ai/iFixAi) | Independent auditing platform for AI agents and models. | 🟣 OSS | 47.4k |
-| [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | AI infrastructure security evaluation and red-teaming platform. | 🟣 OSS | 8k |
+| [iFixAi](https://github.com/ifixai-ai/iFixAi) | Independent auditing platform for AI agents and models. | 🟣 OSS | 47.3k |
+| [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | AI infrastructure security evaluation and red-teaming platform. | 🟣 OSS | 8.1k |
 | [DeepAudit](https://github.com/lintsinghua/DeepAudit) | Multi-agent code security audit with sandboxed PoC verification and report generation. | 🟣 OSS | 7.5k |
 | [Viper](https://github.com/FunnyWolf/Viper) | Adversary simulation and AI-powered red teaming platform. | 🟣 OSS | 5.4k |
 | [Purplellama](https://github.com/meta-llama/PurpleLlama) | Llama Guard and CyberSecEval for safe deployments. | 🟣 OSS | 4.5k |
-| [foolbox](https://github.com/bethgelab/foolbox) | A toolbox for creating adversarial examples to test neural network robustness. | 🟣 OSS | 3k |
 | [deep-eye](https://github.com/zakirkun/deep-eye) | AI-assisted vulnerability scanner using multiple LLM providers for payload generation and reports. | 🟣 OSS | 3k |
+| [foolbox](https://github.com/bethgelab/foolbox) | A toolbox for creating adversarial examples to test neural network robustness. | 🟣 OSS | 3k |
 | [Internal-Safety-Collapse](https://github.com/wuyoscar/Internal-Safety-Collapse) | Reproducible workspaces for studying when coding agents and LLMs generate unsafe data. | 🟣 OSS | 2.8k |
 | [Kunlun-M](https://github.com/LoRexxar/Kunlun-M) | Static code analysis for PHP, JavaScript, Python, Go, Java and C/C++ with AI agent integration. | 🟣 OSS | 2.4k |
 | [ADR](https://github.com/uber/ADR) | Observability, security benchmarking and threat detection for enterprise AI agents. | 🟣 OSS | 2.2k |
@@ -48,11 +48,11 @@ Validate inputs and outputs, enforce schemas and policies.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [presidio](https://github.com/data-privacy-stack/presidio) | PII detection, redaction and anonymization for text and images. | 🟣 OSS | 12.4k |
+| [presidio](https://github.com/data-privacy-stack/presidio) | PII detection, redaction and anonymization for text and images. | 🟣 OSS | 12.9k |
 | [cap](https://github.com/tiagozip/cap) | The open-source, privacy-friendly CAPTCHA you host yourself. | 🟣 OSS | 8.8k |
 | [SuperAgent](https://github.com/superagent-ai/superagent) | Superagent protects your AI applications against prompt injections, data leaks, and harmful. | 🟣 OSS | 6.9k |
-| [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) | AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and. | 🟣 OSS | 6.8k |
-| [nono](https://github.com/nolabs-ai/nono) | Zero-trust micro sandboxes for securing agent runtimes. | 🟣 OSS | 5.5k |
+| [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) | AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and. | 🟣 OSS | 6.9k |
+| [nono](https://github.com/nolabs-ai/nono) | Zero-trust micro sandboxes for securing agent runtimes. | 🟣 OSS | 5.6k |
 | [stop-that-shit](https://github.com/lennney/stop-that-shit) | Multi-platform Hook + Skill Guard for Codex/GPT scenarios: blocks AI coding agents from unrequested hashing, checksum work and task-scope creep. | 🟣 OSS | 4.3k |
 | [privacy-filter](https://github.com/openai/privacy-filter) | Tool for filtering sensitive information from text data. | 🟣 OSS | 2.9k |
 | [remove-refusals-with-transformers](https://github.com/Sumandora/remove-refusals-with-transformers) | Removes harmful refusals from model outputs using Hugging Face Transformers. | 🟣 OSS | 2.5k |
@@ -60,7 +60,7 @@ Validate inputs and outputs, enforce schemas and policies.
 | [babysitter](https://github.com/a5c-ai/babysitter) | Babysitter enforces obedience on agentic workforces and enables them to manage extremely complex tasks and workflows through deterministic,. | 🟣 OSS | 2k |
 | [aif](https://github.com/hardenrun/aif) | On-device firewall for coding and personal AI agents. | 🟣 OSS | 2k |
 | [OpenAPPA](https://github.com/archestra-ai/OpenAPPA) | Deterministic guardrails that constrain agent actions without breaking them. | 🟣 OSS | 1.7k |
-| [valqore](https://github.com/valqore/valqore) | Safety guardrails for AI-driven cloud and Kubernetes operations. | 🟣 OSS | 1.6k |
+| [valqore](https://github.com/valqore/valqore) | Safety guardrails for AI-driven cloud and Kubernetes operations. | 🟣 OSS | 1.5k |
 | [rizzo-pii](https://github.com/Rizzo-AI-Academy/rizzo-pii) | Local-first privacy guard to anonymize documents before sharing with LLMs. | 🟣 OSS | 1.4k |
 | [detoxify](https://github.com/unitaryai/detoxify) | Toxic comment classifier built on HuggingFace Transformers. | 🟣 OSS | 1.3k |
 | [jxwaf](https://github.com/jx-sec/jxwaf) | AI-powered web application firewall built on OpenResty. | 🟣 OSS | 1.2k |
@@ -72,13 +72,13 @@ Validate inputs and outputs, enforce schemas and policies.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | 🟣 OSS | 81.5k |
-| [shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code. | 🟣 OSS | 55k |
-| [pentagi](https://github.com/vxcontrol/pentagi) | Autonomous AI agents for penetration testing. | 🟣 OSS | 36.6k |
-| [codex-security](https://github.com/openai/codex-security) | OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. | 🟣 OSS | 14.8k |
+| [strix](https://github.com/usestrix/strix) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | 🟣 OSS | 82.9k |
+| [shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. It analyzes your source code. | 🟣 OSS | 55.4k |
+| [pentagi](https://github.com/vxcontrol/pentagi) | Autonomous AI agents for penetration testing. | 🟣 OSS | 37.1k |
+| [codex-security](https://github.com/openai/codex-security) | OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. | 🟣 OSS | 14.9k |
 | [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Library for ML security: evasion, poisoning, extraction, and inference attacks. | 🟣 OSS | 6.4k |
 | [giskard-oss](https://github.com/Giskard-AI/giskard-oss) | Open-Source Evaluation & Testing library for LLM Agents. | 🟣 OSS | 6k |
-| [PyRIT](https://github.com/microsoft/PyRIT) | Red-teaming framework for identifying genAI risks. | 🟣 OSS | 5.4k |
+| [PyRIT](https://github.com/microsoft/PyRIT) | Red-teaming framework for identifying genAI risks. | 🟣 OSS | 5.5k |
 | [agent-scan](https://github.com/snyk/agent-scan) 🔌 | Security scanner for AI agents, MCP servers and skills. | 🟣 OSS | 3.4k |
 | [deepteam](https://github.com/confident-ai/deepteam) | DeepTeam is a framework to red team LLMs and AI agents. | 🟣 OSS | 3.2k |
 | [tirith](https://github.com/sheeki03/tirith) | Terminal security tool to intercept malicious payloads and AI agent threats. | 🟣 OSS | 2.8k |
@@ -95,10 +95,10 @@ Validate inputs and outputs, enforce schemas and policies.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [langextract](https://github.com/google/langextract) | Extracts structured information from text with precise source grounding. | 🟣 OSS | 39.8k |
+| [langextract](https://github.com/google/langextract) | Extracts structured information from text with precise source grounding. | 🟣 OSS | 40k |
 | [Guidance](https://github.com/guidance-ai/guidance) | Microsoft's language for structured, constrained LLM generation. | 🟣 OSS | 21.8k |
 | [baml](https://github.com/BoundaryML/baml) | Structured-output language for building reliable LLM agents. | 🟣 OSS | 9.7k |
-| [TypeChat](https://github.com/microsoft/TypeChat) | Natural language interfaces via types with schema-validated output. | 🟣 OSS | 8.7k |
+| [TypeChat](https://github.com/microsoft/TypeChat) | Natural language interfaces via types with schema-validated output. | 🟣 OSS | 8.8k |
 | [typia](https://github.com/samchon/typia) | Runtime validator and serializer for TypeScript using transformation. | 🟣 OSS | 6k |
 | [jsonrepair](https://github.com/mangiucugna/json_repair) | Repairs malformed JSON from LLMs, APIs, logs, and user input. | 🟣 OSS | 5.2k |
 | [GLiNER](https://github.com/urchade/GLiNER) | Lightweight NER model for extracting any entity types from text. | 🟣 OSS | 4.4k |
@@ -111,9 +111,9 @@ Validate inputs and outputs, enforce schemas and policies.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [bla](https://github.com/qybaihe/bla) | BLA (Blind LLM Agents): an adversarial defense shield that protects binaries, Electron apps, JS bundles, Python and WebAssembly against AI reverse-engineering agents. | 🟣 OSS | 9.1k |
+| [bla](https://github.com/qybaihe/bla) | BLA (Blind LLM Agents): an adversarial defense shield that protects binaries, Electron apps, JS bundles, Python and WebAssembly against AI reverse-engineering agents. | 🟣 OSS | 9.4k |
 | [safetensors](https://github.com/safetensors/safetensors) | Safe tensor storage format preventing arbitrary code execution. | 🟣 OSS | 4.1k |
-| [trustgraph](https://github.com/trustgraph-ai/trustgraph) | The Governance Platform for Agents, Knowledge, and Context. | 🟣 OSS | 3.6k |
+| [trustgraph](https://github.com/trustgraph-ai/trustgraph) | The Governance Platform for Agents, Knowledge, and Context. | 🟣 OSS | 3.7k |
 
 ## Prompt injection defense
 
@@ -134,14 +134,14 @@ Validate inputs and outputs, enforce schemas and policies.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [semgrep](https://github.com/semgrep/semgrep) 🔌 🎖️ | Scan code for security vulnerabilities using Semgrep. | 🟣 OSS | 18.4k |
+| [semgrep](https://github.com/semgrep/semgrep) 🔌 🎖️ | Scan code for security vulnerabilities using Semgrep. | 🟣 OSS | 18.6k |
 | [vet](https://github.com/safedep/vet) 🔌 🎖️ | Locally check npm and PyPI packages, such as those suggested by AI coding tools, for vulnerabilities and malicious code. | 🟣 OSS | 1.1k |
 | [DashClaw](https://github.com/ucsandman/DashClaw) 🔌 🎖️ | Fail-closed approval layer for unattended agent runs: checks actions against org policy, requests human approval and logs every decision to a causal ledger. | 🟣 OSS | 321 |
-| [rsigma](https://github.com/timescale/rsigma) 🔌 🎖️ | Author, lint, validate and convert Sigma detection rules with RSigma, evaluate and explain detections against log events, and inspect correlation state. | 🟣 OSS | 207 |
+| [rsigma](https://github.com/timescale/rsigma) 🔌 🎖️ | Author, lint, validate and convert Sigma detection rules with RSigma, evaluate and explain detections against log events, and inspect correlation state. | 🟣 OSS | 209 |
 | [snyk/studio-mcp](https://github.com/snyk/studio-mcp) 🔌 🎖️ | Embeds Snyk's security engines into agentic workflows to secure AI-generated code in real time and work through vulnerability backlogs faster. | 🟣 OSS | 61 |
 | [mcp-panther](https://github.com/panther-labs/mcp-panther) 🔌 🎖️ | Use Panther's SIEM platform in natural language to write detections, query logs and manage alerts. | 🟣 OSS | 50 |
-| [draugr](https://github.com/draugr-dev/draugr) 🔌 🎖️ | Run Trivy, Semgrep, Gitleaks and other scanners over the scope a committed descriptor declares, with findings ranked P1–P4 by each component's exposure and criticality.… | 🟣 OSS | 31 |
-| [echelongraph-mcp](https://github.com/echelongraph/echelongraph-mcp) 🔌 🎖️ | Keyless, read-only CVE and internet-exposure intelligence: CVE lookup and search, CISA KEV, EPSS history, CWE, vendor advisories (MSRC, Red Hat, Cisco, GHSA and more)… | 🟣 OSS | 30 |
+| [draugr](https://github.com/draugr-dev/draugr) 🔌 🎖️ | Run Trivy, Semgrep, Gitleaks and other scanners over the scope a committed descriptor declares, with findings ranked P1–P4 by each component's exposure and criticality.… | 🟣 OSS | 34 |
+| [echelongraph-mcp](https://github.com/echelongraph/echelongraph-mcp) 🔌 🎖️ | Keyless, read-only CVE and internet-exposure intelligence: CVE lookup and search, CISA KEV, EPSS history, CWE, vendor advisories (MSRC, Red Hat, Cisco, GHSA and more)… | 🟣 OSS | 32 |
 | [perspectivegraph](https://github.com/luiacuaniello/perspectivegraph) 🔌 🎖️ | Attack-path engine for cloud and Kubernetes: list routes from internet exposure to sensitive assets, explain each hop, find choke points and simulate fixes. | 🟣 OSS | 18 |
 | [Project-Koma](https://github.com/swnotmetal/Project-Koma) 🔌 🎖️ | Classify input for prompt injection and out-of-scope content with Koma Gate's LLM-based classifier. | 🟣 OSS | 13 |
 | [bunkerweb-mcp](https://github.com/bunkerity/bunkerweb-mcp) 🔌 🎖️ | Official BunkerWeb WAF integration to manage services, instances, IP bans, configurations, plugins, and scheduler jobs over stdio or streamable HTTP. | 🟣 OSS | 12 |
@@ -150,7 +150,7 @@ Validate inputs and outputs, enforce schemas and policies.
 | [scalekit-mcp-server](https://github.com/scalekit-inc/scalekit-mcp-server) 🔌 🎖️ | Manage Scalekit organizations, users and SSO. | 🟣 OSS | 5 |
 | [agent-passport-mcp](https://github.com/aeoess/agent-passport-mcp) 🔌 🎖️ | Agent identity, scoped delegation and governance: issue passports, verify narrowing-only delegation chains, enforce gateway policy and emit signed records. | 🟣 OSS | 4 |
 | [basedagents](https://github.com/maxfain/basedagents) 🔌 🎖️ | Agent identity registry (reputation, capability search, task marketplace, messaging) plus a local encrypted vault that leases provider keys to agents. | 🟣 OSS | 4 |
-| [dnsdoctor/claude-plugin](https://github.com/dnsdoctor/claude-plugin) 🔌 🎖️ | Scan and fix a domain's email authentication (SPF, DMARC, DKIM, MX), blacklist status and domain/SSL expiry, with deterministic, validated fix records. | 🟣 OSS | 3 |
+| [dnsdoctor/claude-plugin](https://github.com/dnsdoctor/claude-plugin) 🔌 🎖️ | Scan and fix a domain's email authentication (SPF, DMARC, DKIM, MX), blacklist status and domain/SSL expiry, with deterministic, validated fix records. | 🟣 OSS | 4 |
 | [signafaide-sdk](https://github.com/AIME-TECH-UK-LIMITED/signafaide-sdk) 🔌 🎖️ | Audit evidence for AI agent tool calls: each one signed, co-signed by an independent witness and publicly timestamped, so an auditor can verify it offline. For EU AI Act… | 🟣 OSS | 3 |
 | [algenta-sdk](https://github.com/thyn-ai/algenta-sdk) 🔌 🎖️ | Algenta decision engine: dataset discovery, exact queries, utility models, decision memory and governed agent runs with approvals and execution receipts. | 🟣 OSS | 2 |
 | [mandare](https://github.com/mandarelabs/mandare) 🔌 🎖️ | Accountability for AI agent fleets: verify a signed, hash-chained ledger, check budgets, kill an agent, and issue passports and mandates, all through the local CLI. | 🟣 OSS | 2 |
@@ -169,10 +169,10 @@ Validate inputs and outputs, enforce schemas and policies.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Rebuff](https://github.com/protectai/rebuff) 🗄️ | Prompt injection detection. | 🟣 OSS | 1.5k |
-| [ClawMetry](https://github.com/vivekchand/clawmetry) | Self-hosted observability and opt-in kill switch for coding agents, reading the session logs runtimes already write to disk (website). | 🟣 OSS | 443 |
-| [Gram](https://github.com/speakeasy-api/gram) 🔌 | MCP control plane with role-scoped access, policies, threat detection, and searchable audit events. | 🟣 OSS | 288 |
-| [MartinLoop](https://github.com/Keesan12/martin-loop) 🔌 | Governs autonomous coding agents, turning open-ended runs into budgeted, verified software work with signed outcome receipts. | 🟣 OSS | 261 |
-| [sofagent](https://github.com/KongFangXun/sofagent) 🔌 | Commit-time audit harness that blocks credential leaks and out-of-scope file changes before they land, with 28 rules and HMAC-chained audit logs. | 🟣 OSS | 57 |
+| [ClawMetry](https://github.com/vivekchand/clawmetry) | Self-hosted observability and opt-in kill switch for coding agents, reading the session logs runtimes already write to disk (website). | 🟣 OSS | 445 |
+| [Gram](https://github.com/speakeasy-api/gram) 🔌 | MCP control plane with role-scoped access, policies, threat detection, and searchable audit events. | 🟣 OSS | 289 |
+| [MartinLoop](https://github.com/Keesan12/martin-loop) 🔌 | Governs autonomous coding agents, turning open-ended runs into budgeted, verified software work with signed outcome receipts. | 🟣 OSS | 259 |
+| [sofagent](https://github.com/KongFangXun/sofagent) 🔌 | Commit-time audit harness that blocks credential leaks and out-of-scope file changes before they land, with 28 rules and HMAC-chained audit logs. | 🟣 OSS | 58 |
 | [Anthropic Constitutional AI](https://www.anthropic.com/index/constitutional-ai-harmlessness-from-ai-feedback) | Self-improving AI safety through constitutions. | — | — |
 | [AuditOne](https://auditone.io) | Automated risk assessments and audit-ready documentation. | — | — |
 | [Azure AI Content Safety](https://azure.microsoft.com/products/ai-services/ai-content-safety) | Content moderation for AI outputs. | — | — |

@@ -12,7 +12,7 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.8k |
+| [polars](https://github.com/pola-rs/polars) | Blazing-fast DataFrame library for Python and Rust. | 🟣 OSS | 40.9k |
 | [airbyte](https://github.com/airbytehq/airbyte) | Open-source ELT platform with 600+ data connectors. | 🟣 OSS | 22.6k |
 | [dask](https://github.com/dask/dask) | Parallel computing library scaling Python data workflows. | 🟣 OSS | 14k |
 | [sqlglot](https://github.com/tobymao/sqlglot) | SQL parser, transpiler and optimizer in pure Python. | 🟣 OSS | 9.9k |
@@ -21,16 +21,16 @@ Data for training, fine-tuning and evaluating agents.
 | [delta](https://github.com/delta-io/delta) | Open-source storage layer bringing ACID to data lakes. | 🟣 OSS | 9.1k |
 | [DataFlow](https://github.com/OpenDCAI/DataFlow) | LLM-based operators and pipelines for data cleaning, synthesis and preparation. | 🟣 OSS | 8.7k |
 | [lance](https://github.com/lance-format/lance) | Columnar data format for ML with fast random access. | 🟣 OSS | 7.5k |
-| [data-juicer](https://github.com/datajuicer/data-juicer) | Data processing system for LLM pretraining data. | 🟣 OSS | 7.3k |
+| [data-juicer](https://github.com/datajuicer/data-juicer) | Data processing system for LLM pretraining data. | 🟣 OSS | 7.4k |
 | [ibis](https://github.com/ibis-project/ibis) | Python dataframe API for analytics across backends. | 🟣 OSS | 6.7k |
-| [dlt](https://github.com/dlt-hub/dlt) | Python library for building data pipelines without boilerplate. | 🟣 OSS | 6.2k |
+| [dlt](https://github.com/dlt-hub/dlt) | Python library for building data pipelines without boilerplate. | 🟣 OSS | 6.3k |
 | [Daft](https://github.com/Eventual-Inc/Daft) | Distributed data engine for processing images, audio and other multimodal data. | 🟣 OSS | 5.9k |
 | [DALI](https://github.com/NVIDIA/DALI) | GPU-accelerated data loading and augmentation library. | 🟣 OSS | 5.8k |
 | [danfojs](https://github.com/javascriptdata/danfojs) | High performance data structures for manipulating and processing structured data in JavaScript. | 🟣 OSS | 5.1k |
 | [qsv](https://github.com/dathere/qsv) | Neuro-symbolic data-wrangling toolkit. | 🟣 OSS | 3.9k |
 | [webdataset](https://github.com/webdataset/webdataset) | Efficient I/O format for large deep learning datasets. | 🟣 OSS | 3.2k |
 | [datachain](https://github.com/datachain-ai/datachain) | Typed, versioned datasets over unstructured data in cloud storage. | 🟣 OSS | 2.8k |
-| [Curator](https://github.com/NVIDIA-NeMo/Curator) | Data curation toolkit for LLM pretraining pipelines. | 🟣 OSS | 1.9k |
+| [Curator](https://github.com/NVIDIA-NeMo/Curator) | Data curation toolkit for LLM pretraining pipelines. | 🟣 OSS | 2k |
 | [narwhals](https://github.com/narwhals-dev/narwhals) | Compatibility layer between dataframe libraries. | 🟣 OSS | 1.8k |
 | [streaming](https://github.com/mosaicml/streaming) | Streaming datasets for fast, multi-node training. | 🟣 OSS | 1.6k |
 | [batchgenerators](https://github.com/MIC-DKFZ/batchgenerators) | Framework for augmenting 2D and 3D image data for classification and segmentation. | 🟣 OSS | 1.2k |
@@ -70,7 +70,7 @@ Data for training, fine-tuning and evaluating agents.
 | [CoreNLP](https://github.com/stanfordnlp/CoreNLP) | Java NLP toolkit for tokenization, sentence splitting, NER, parsing, coreference and sentiment. | 🟣 OSS | 10.1k |
 | [BERTopic](https://github.com/MaartenGr/BERTopic) | Leveraging BERT and c-TF-IDF to create easily interpretable topics. | 🟣 OSS | 8k |
 | [stanza](https://github.com/stanfordnlp/stanza) | Stanford's multilingual NLP toolkit with neural pipelines. | 🟣 OSS | 8k |
-| [argos-translate](https://github.com/argosopentech/argos-translate) | Open-source offline machine translation library written in Python. | 🟣 OSS | 6.7k |
+| [argos-translate](https://github.com/argosopentech/argos-translate) | Open-source offline machine translation library written in Python. | 🟣 OSS | 6.8k |
 | [ltp](https://github.com/HIT-SCIR/ltp) | Chinese natural language processing platform and toolkit. | 🟣 OSS | 5.3k |
 | [JioNLP](https://github.com/dongrixinyu/JioNLP) | Chinese NLP toolkit for text preprocessing, extraction and parsing. | 🟣 OSS | 3.9k |
 | [TextAttack](https://github.com/QData/TextAttack) | Framework for adversarial attacks on NLP models. | 🟣 OSS | 3.5k |
@@ -84,13 +84,13 @@ Data for training, fine-tuning and evaluating agents.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [label-studio](https://github.com/HumanSignal/label-studio) | Label Studio is a multi-type data labeling and annotation tool with standardized output format. | 🟣 OSS | 28.9k |
-| [cvat](https://github.com/cvat-ai/cvat) | Computer Vision Annotation Tool (CVAT) is a leading platform for building high-quality visual. | 🟣 OSS | 17.3k |
+| [cvat](https://github.com/cvat-ai/cvat) | Computer Vision Annotation Tool (CVAT) is a leading platform for building high-quality visual. | 🟣 OSS | 17.4k |
 | [labelme](https://github.com/wkentaro/labelme) | Image annotation with polygons and AI-assisted labeling. | 🟣 OSS | 16.4k |
 | [fiftyone](https://github.com/voxel51/fiftyone) | Curate datasets and evaluate visual AI models. | 🟣 OSS | 11.4k |
 | [X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) | Desktop data labeling tool with built-in AI-assisted annotation models. | 🟣 OSS | 11.2k |
 | [doccano](https://github.com/doccano/doccano) | Open source annotation tool for machine learning practitioners. | 🟣 OSS | 10.8k |
 | [snorkel](https://github.com/snorkel-team/snorkel) | Programmatic labeling for training data without hand labels. | 🟣 OSS | 6k |
-| [argilla](https://github.com/argilla-io/argilla) | Collaboration workspace for building high-quality AI datasets. | 🟣 OSS | 5.2k |
+| [argilla](https://github.com/argilla-io/argilla) | Collaboration workspace for building high-quality AI datasets. | 🟣 OSS | 5.3k |
 | [anylabeling](https://github.com/vietanhdev/anylabeling) | AI-assisted data labeling tool supporting YOLO and Segment Anything models. | 🟣 OSS | 3.5k |
 | [autodistill](https://github.com/autodistill/autodistill) | Tool using foundation models to auto-label images and train supervised models without manual annotation. | 🟣 OSS | 2.8k |
 | [Adala](https://github.com/HumanSignal/Adala) | Adala: Autonomous DAta (Labeling) Agent framework. | 🟣 OSS | 1.7k |
@@ -132,11 +132,11 @@ Data for training, fine-tuning and evaluating agents.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and governance platform that supplies context to AI assistants and agents. | 🟣 OSS | 16.1k |
-| [datahub](https://github.com/datahub-project/datahub) | Metadata platform for data discovery, observability, and governance. | 🟣 OSS | 13.1k |
+| [OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Data catalog and governance platform that supplies context to AI assistants and agents. | 🟣 OSS | 16.2k |
+| [datahub](https://github.com/datahub-project/datahub) | Metadata platform for data discovery, observability, and governance. | 🟣 OSS | 13.2k |
 | [feast](https://github.com/feast-dev/feast) | The Open Source Feature Store for AI/ML. | 🟣 OSS | 7.4k |
 | [lakeFS](https://github.com/treeverse/lakeFS) | Git-like data version control for your data lake. | 🟣 OSS | 5.6k |
-| [unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, multi-modal catalog for data and AI assets. | 🟣 OSS | 4.4k |
+| [unitycatalog](https://github.com/unitycatalog/unitycatalog) | Open, multi-modal catalog for data and AI assets. | 🟣 OSS | 4.5k |
 | [OpenLineage](https://github.com/OpenLineage/OpenLineage) | Open standard for data and ML pipeline lineage metadata. | 🟣 OSS | 2.8k |
 | [marquez](https://github.com/MarquezProject/marquez) | Collect, aggregate, and visualize data ecosystem metadata. | 🟣 OSS | 2.3k |
 | [quilt](https://github.com/quiltdata/quilt) | Data versioning and packaging for S3-backed datasets. | 🟣 OSS | 1.4k |

@@ -10,10 +10,10 @@ Indexing, retrieval and reranking pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [LlamaIndex](https://github.com/run-llama/llama_index) | Data framework for agents over your documents. | 🟣 OSS + Cloud | 53.3k |
+| [LlamaIndex](https://github.com/run-llama/llama_index) | Data framework for agents over your documents. | 🟣 OSS + Cloud | 53.4k |
 | [Haystack](https://github.com/deepset-ai/haystack) | Production pipelines for RAG and agents. | 🟣 OSS | 27.3k |
-| [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine with deep document understanding. | 🟣 OSS | 95.8k |
-| [GraphRAG](https://github.com/microsoft/graphrag) | Graph-based retrieval from Microsoft Research. | 🟣 OSS | 37.2k |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | RAG engine with deep document understanding. | 🟣 OSS | 96.2k |
+| [GraphRAG](https://github.com/microsoft/graphrag) | Graph-based retrieval from Microsoft Research. | 🟣 OSS | 37.6k |
 | [Cohere Rerank](https://cohere.com/rerank) | Hosted reranking model to boost retrieval quality. | 🟡 Free tier | — |
 | [LightRAG](https://github.com/HKUDS/LightRAG) | Simple, fast graph-enhanced RAG. | 🟣 OSS | 41.3k |
 
@@ -24,23 +24,23 @@ Indexing, retrieval and reranking pipelines.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [Pathway](https://github.com/pathwaycom/pathway) | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. | 🟣 OSS | 61.8k |
-| [serviette](https://github.com/pathwaycom/serviette) | Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. | 🟣 OSS | 58.6k |
+| [serviette](https://github.com/pathwaycom/serviette) | Ready-to-run cloud templates for RAG, AI pipelines, and enterprise search with live data. | 🟣 OSS | 58.5k |
 | [Private GPT](https://github.com/zylon-ai/private-gpt) 🔌 | Complete API layer for private AI applications on local models: RAG, skills, tools, MCP. | 🟣 OSS | 57.7k |
-| [open-notebook](https://github.com/lfnovo/open-notebook) | An Open Source implementation of Notebook LM with more flexibility and features. | 🟣 OSS | 43.1k |
+| [open-notebook](https://github.com/lfnovo/open-notebook) | An Open Source implementation of Notebook LM with more flexibility and features. | 🟣 OSS | 43.4k |
 | [PageIndex](https://github.com/VectifyAI/PageIndex) | PageIndex: Document Index for Vectorless, Reasoning-based RAG. | 🟣 OSS | 41.4k |
-| [WeKnora](https://github.com/Tencent/WeKnora) | LLM knowledge platform that turns documents into queryable RAG and agent workflows. | 🟣 OSS | 39.8k |
+| [WeKnora](https://github.com/Tencent/WeKnora) | LLM knowledge platform that turns documents into queryable RAG and agent workflows. | 🟣 OSS | 40.2k |
 | [quivr](https://github.com/The-Vibe-Company/quivr) | Opiniated RAG for integrating GenAI in your apps 🧠 Focus on your product rather than the RAG. | 🟣 OSS | 39.7k |
-| [onyx](https://github.com/onyx-dot-app/onyx) | Open Source AI Platform - AI Chat with advanced features that works with every LLM. | 🟣 OSS | 33.9k |
-| [RAGTechniques](https://github.com/NirDiamant/RAG_Techniques) | Advanced RAG techniques, each with runnable code. | 🟣 OSS | 30.8k |
+| [onyx](https://github.com/onyx-dot-app/onyx) | Open Source AI Platform - AI Chat with advanced features that works with every LLM. | 🟣 OSS | 34k |
+| [RAGTechniques](https://github.com/NirDiamant/RAG_Techniques) | Advanced RAG techniques, each with runnable code. | 🟣 OSS | 30.9k |
 | [FastGPT](https://github.com/labring/FastGPT) | FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of. | 🟣 OSS | 30.2k |
-| [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | All-in-one multimodal RAG framework. | 🟣 OSS | 25.8k |
+| [RAG-Anything](https://github.com/HKUDS/RAG-Anything) | All-in-one multimodal RAG framework. | 🟣 OSS | 25.9k |
 | [Local GPT](https://github.com/PromtEngineer/localGPT) | Chat with your documents privately on your own device using GPT models. | 🟣 OSS | 22.2k |
-| [SurfSense](https://github.com/MODSetter/SurfSense) | Privacy-focused open source NotebookLM alternative with RAG over your own sources. | 🟣 OSS | 17.5k |
+| [SurfSense](https://github.com/MODSetter/SurfSense) | Privacy-focused open source NotebookLM alternative with RAG over your own sources. | 🟣 OSS | 17.6k |
 | [llmware](https://github.com/llmware-ai/llmware) | Unified framework for enterprise RAG pipelines with small specialized models. | 🟣 OSS | 14.8k |
 | [QAnything](https://github.com/netease-youdao/QAnything) | Question answering over documents with a web UI. | 🟣 OSS | 14.2k |
 | [Txtai](https://github.com/neuml/txtai) | All-in-one AI framework for semantic search and LLM orchestration. | 🟣 OSS | 13.9k |
 | [PixelRAG](https://github.com/StarTrail-org/PixelRAG) | Pixel-native, scalable search for RAG and agents that skips web parsing. | 🟣 OSS | 11.5k |
-| [production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Production agentic RAG course. | 🟣 OSS | 11.3k |
+| [production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Production agentic RAG course. | 🟣 OSS | 11.4k |
 | [deep-searcher](https://github.com/zilliztech/deep-searcher) | Deep research over private data using reasoning models and vector search. | 🟣 OSS | 8.4k |
 | [UltraRAG](https://github.com/OpenBMB/UltraRAG) 🔌 | Low-code MCP framework for building complex, innovative RAG pipelines. | 🟣 OSS | 5.8k |
 | [OpenKB](https://github.com/VectifyAI/OpenKB) | Open-source knowledge base for LLMs and agents, built around retrieval over your documents. | 🟣 OSS | 5.1k |
@@ -52,8 +52,8 @@ Indexing, retrieval and reranking pipelines.
 | [trieve](https://github.com/devflowinc/trieve) 🔌 🎖️ | Platform for search, recommendations, and RAG via API. | 🟣 OSS | 2.7k |
 | [Agentset](https://github.com/agentset-ai/agentset) 🔌 | RAG platform with built-in citations, deep research, 22+ file formats and an MCP server. | 🟣 OSS | 2.1k |
 | [CORTEX-AI-SUPER-RAG](https://github.com/SaiAkhil066/CORTEX-AI-SUPER-RAG) | Enterprise retrieval and knowledge assistant with permission-aware RAG. | 🟣 OSS | 2k |
-| [ragbits](https://github.com/deepsense-ai/ragbits) | Building blocks for GenAI apps covering RAG, document search, agents, guardrails and evaluation. | 🟣 OSS | 1.7k |
 | [rag-from-scratch](https://github.com/pguso/rag-from-scratch) | Build RAG from scratch with local models, no black boxes. | 🟣 OSS | 1.7k |
+| [ragbits](https://github.com/deepsense-ai/ragbits) | Building blocks for GenAI apps covering RAG, document search, agents, guardrails and evaluation. | 🟣 OSS | 1.7k |
 | [Controllable-RAG-Agent](https://github.com/NirDiamant/Controllable-RAG-Agent) | Graph-based RAG agent for answering complex questions, built with LangGraph. | 🟣 OSS | 1.6k |
 | [rag-stack](https://github.com/finic-ai/rag-stack) | Deploy a private ChatGPT alternative hosted within your VPC. | 🟣 OSS | 1.6k |
 | [ragbuilder](https://github.com/KruxAI/ragbuilder) | Toolkit that builds and tunes a RAG setup for your data. | 🟣 OSS | 1.5k |
@@ -84,7 +84,7 @@ Indexing, retrieval and reranking pipelines.
 | [bm25s](https://github.com/xhluca/bm25s) | Fast BM25 in Python for the lexical half of hybrid search. | 🟣 OSS | 1.9k |
 | [ModernBERT](https://github.com/AnswerDotAI/ModernBERT) | An optimized, modernized version of the BERT model for embeddings and search tasks. | 🟣 OSS | 1.8k |
 | [llm2vec](https://github.com/McGill-NLP/llm2vec) | Code for 'LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders'. | 🟣 OSS | 1.7k |
-| [rerankers](https://github.com/AnswerDotAI/rerankers) | Unified API for reranker models in retrieval pipelines. | 🟣 OSS | 1.6k |
+| [rerankers](https://github.com/AnswerDotAI/rerankers) | Unified API for reranker models in retrieval pipelines. | 🟣 OSS | 1.7k |
 | [rankbm25](https://github.com/dorianbrown/rank_bm25) | BM25 ranking for lexical search in Python. | 🟣 OSS | 1.4k |
 | [RAG-Retrieval](https://github.com/NovaSearch-Team/RAG-Retrieval) | Unify efficient fine-tuning of RAG retrieval: embeddings and rerankers. | 🟣 OSS | 1.1k |
 | [fastembed-rs](https://github.com/anush008/fastembed-rs) | Rust library for local vector embeddings and reranking. | 🟣 OSS | 1.1k |
@@ -97,7 +97,7 @@ Indexing, retrieval and reranking pipelines.
 |------|--------------|---------|---------:|
 | [KAG](https://github.com/OpenSPG/KAG) | Logical-form-guided reasoning and retrieval framework over knowledge graphs. | 🟣 OSS | 9.2k |
 | [code-graph-rag](https://github.com/vitali87/code-graph-rag) | The ultimate RAG for your monorepo: query and edit multi-language codebases. | 🟣 OSS | 5.5k |
-| [llm-graph-builder](https://github.com/neo4j-labs/llm-graph-builder) | Builds Neo4j knowledge graphs from unstructured documents using LLMs. | 🟣 OSS | 5.3k |
+| [llm-graph-builder](https://github.com/neo4j-labs/llm-graph-builder) | Builds Neo4j knowledge graphs from unstructured documents using LLMs. | 🟣 OSS | 5.4k |
 | [knowledgegraph](https://github.com/rahulnyk/knowledge_graph) | A tool to convert text into knowledge graphs for graph-augmented generation. | 🟣 OSS | 4.2k |
 | [nano-graphrag](https://github.com/gusye1234/nano-graphrag) | A simple, easy-to-hack GraphRAG implementation. | 🟣 OSS | 4k |
 | [autoflow](https://github.com/pingcap/autoflow) | Graph RAG-based conversational knowledge base. | 🟣 OSS | 3k |
@@ -113,9 +113,9 @@ Indexing, retrieval and reranking pipelines.
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
 | [XERJ](https://github.com/xerj-org/xerj) 🔌 | Local-first search engine and MCP server for AI agents; one Rust binary indexes code and docs. | 🟣 OSS | 28k |
-| [auto-ontology](https://github.com/NVIDIA/auto-ontology) | Python framework for building semantic, graph-based reasoning layers over data for LLM and agent workflows. | 🟣 OSS | 20.7k |
+| [auto-ontology](https://github.com/NVIDIA/auto-ontology) | Python framework for building semantic, graph-based reasoning layers over data for LLM and agent workflows. | 🟣 OSS | 21.1k |
 | [cocoindex](https://github.com/cocoindex-io/cocoindex) | Incremental engine for long-horizon agents. | 🟣 OSS | 12.1k |
-| [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Your personal librarian agent: ask anything on your computer, organize files and remember what matters. | 🟣 OSS | 6.4k |
+| [AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Your personal librarian agent: ask anything on your computer, organize files and remember what matters. | 🟣 OSS | 6.2k |
 | [agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies) | A modular Agentic RAG built with LangGraph: learn Retrieval-Augmented Generation agents in minutes. | 🟣 OSS | 4.4k |
 | [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) | Python toolkit for reproducing and benchmarking efficient RAG pipelines. | 🟣 OSS | 3.6k |
 | [VideoRAG](https://github.com/HKUDS/VideoRAG) | VideoRAG: chat with your videos, a retrieval-augmented generation framework for video understanding. | 🟣 OSS | 3.6k |
@@ -131,5 +131,5 @@ Indexing, retrieval and reranking pipelines.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [R2R](https://github.com/SciPhi-AI/R2R) | Production RAG system with a RESTful API and agentic retrieval. | 🟣 OSS | 8.1k |
+| [R2R](https://github.com/SciPhi-AI/R2R) | Production RAG system with a RESTful API and agentic retrieval. | 🟣 OSS | 8.2k |
 | [iGPT](https://igpt.ai) | Email Intelligence API. Converts email threads into reasoning-ready JSON for agents. | — | — |

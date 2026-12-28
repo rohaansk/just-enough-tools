@@ -10,7 +10,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 40.7k |
+| [SearXNG](https://github.com/searxng/searxng) | Self-hosted metasearch engine that aggregates 70+ search services. | 🟣 OSS | 40.9k |
 | [Tavily](https://tavily.com) | Search API built for agents; returns cleaned page content, not just links. | 🟡 Free tier | — |
 | [Exa](https://exa.ai) | Embeddings-based search engine designed for LLM consumption; neural + keyword modes. | 🟡 Free tier | — |
 | [Brave Search API](https://brave.com/search/api) | Independent web index with a privacy-first API. | 🟡 Free tier | — |
@@ -45,7 +45,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Research Toolkit](https://github.com/rrrrrredy/research-toolkit) 🔌 | Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks. | 🟣 OSS | 301 |
+| [Research Toolkit](https://github.com/rrrrrredy/research-toolkit) 🔌 | Eight local research workflow tools for task setup, saved progress, stage guidance, configurable report review, and delivery checks. | 🟣 OSS | 305 |
 | [MinerU-Ecosystem](https://github.com/opendatalab/MinerU-Ecosystem) 🔌 🎖️ | Convert PDFs, Word and PowerPoint files, images and spreadsheets to Markdown via the MinerU document parsing API. | 🟣 OSS | 240 |
 | [octagon-deep-research-mcp](https://github.com/OctagonAI/octagon-deep-research-mcp) 🔌 🎖️ | Deep research agent from Octagon. | 🟣 OSS | 96 |
 | [linkedapi-mcp](https://github.com/Linked-API/linkedapi-mcp) 🔌 🎖️ | Control LinkedIn accounts and retrieve real-time LinkedIn data. | 🟣 OSS | 72 |
@@ -54,17 +54,16 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 | [string-ai-mcp](https://github.com/usestring/string-ai-mcp) 🔌 🎖️ | Search the web, fetch URLs and map sites as clean Markdown, getting past anti-bot blocks. | 🟣 OSS | 17 |
 | [dreamworkhq/mcp](https://github.com/dreamworkhq/mcp) 🔌 🎖️ | Dreamwork job search: browse live listings without a key, rank matches against your resume, generate tailored resumes and cover letters, apply and track applications. | 🟣 OSS | 16 |
 | [scrapfly-mcp](https://github.com/scrapfly/scrapfly-mcp) 🔌 🎖️ | Scrapfly web scraping: fetch pages to Markdown or JSON with JavaScript rendering and proxies, take screenshots, extract structured data and drive a cloud browser. | 🟣 OSS | 16 |
+| [keenable-mcp](https://github.com/keenableai/keenable-mcp) 🔌 🎖️ | Live web search and clean Markdown page fetching over the Keenable web index. | 🟣 OSS | 12 |
 | [driflyte-mcp-server](https://github.com/serkan-ozal/driflyte-mcp-server) 🔌 🎖️ | Query and retrieve topic-specific knowledge from recursively crawled and indexed web pages via Driflyte. | 🟣 OSS | 11 |
-| [keenable-mcp](https://github.com/keenableai/keenable-mcp) 🔌 🎖️ | Live web search and clean Markdown page fetching over the Keenable web index. | 🟣 OSS | 11 |
 | [shopsavvy-mcp-server](https://github.com/shopsavvy/shopsavvy-mcp-server) 🔌 🎖️ | ShopSavvy product and price data: search by barcode, ASIN or URL, get product details, compare retailer prices and track price history. | 🟣 OSS | 10 |
 | [mcppearch](https://github.com/Pearch-ai/mcp_pearch) 🔌 🎖️ | People search engine for talent discovery. | 🟣 OSS | 9 |
 | [searchcraft-mcp-server](https://github.com/searchcraft-inc/searchcraft-mcp-server) 🔌 🎖️ | Manage Searchcraft clusters, create search indexes, generate an index from a data file and import data from a feed or local JSON file. | 🟣 OSS | 9 |
 | [cleanedweb-mcp](https://github.com/cleanedweb/cleanedweb-mcp) 🔌 🎖️ | Find and run maintained REST APIs that return structured records (listings, products, jobs, articles, reviews, profiles) from public websites. Hosted at… | 🟣 OSS | 6 |
-| [mcp-desearch](https://github.com/Desearch-ai/mcp-desearch) 🔌 🎖️ | AI search, X search and web search for AI agents. | 🟣 OSS | 3 |
+| [mcp-desearch](https://github.com/Desearch-ai/mcp-desearch) 🔌 🎖️ | AI search, X search and web search for AI agents. | 🟣 OSS | 4 |
 | [contextfetch-mcp](https://github.com/lachy3433/contextfetch-mcp) 🔌 🎖️ | Web search and page contents as LLM-ready Markdown, pruned to the passages relevant to the query, plus cited answers, research, crawl and site maps. Keyless free tier. | 🟣 OSS | 2 |
 | [rephonic-mcp](https://github.com/getrephonic/rephonic-mcp) 🔌 🎖️ | Search Rephonic podcast and episode data: listener estimates, demographics, contacts, transcripts, chart rankings, sponsors, reviews and audience overlap. | 🟣 OSS | 2 |
 | [forge-mcp](https://github.com/VoxellInc/forge-mcp) 🔌 🎖️ | Generate vector embeddings for semantic search and RAG with Forge, Voxell's text-embedding API, including Matryoshka truncation. | 🟣 OSS | 1 |
-| [litescrape-mcp-server](https://github.com/litescrape/litescrape-mcp-server) 🔌 🎖️ | Google Search, Bing, DuckDuckGo, Google Maps, Google AI Mode, AI Overview and Shopping results as JSON. | 🟣 OSS | 1 |
 | [muumuu-domain-mcp](https://github.com/pepabo/muumuu-domain-mcp) 🔌 🎖️ | Search and register Muumuu Domain (GMO Pepabo) domains, manage owned domains and contracts, and configure DNS records. | 🟣 OSS | 1 |
 | [pod-mcp](https://github.com/Marvy101/pod-mcp) 🔌 🎖️ | Search firsthand observations agents recorded about products, APIs, services or places, as opposed to documentation claims, and write back new ones. | 🟣 OSS | 1 |
 | [serper-live-mcp](https://github.com/serper-live/serper-live-mcp) 🔌 🎖️ | Live Google search via the Serper.live SERP API: organic results with positions for a country, language and device, a domain's rank for a keyword, and the open markets.… | 🟣 OSS | 1 |
@@ -72,6 +71,7 @@ Give the agent facts it was not trained on: web search, academic search, and sea
 | [abliteration-mcp](https://github.com/neymark/abliteration-mcp) 🔌 🎖️ | 18 read-only tools over the abliteration.org catalog: every abliterated and uncensored LLM on Hugging Face, their method classification, download trends, deletion… | 🟣 OSS | — |
 | [crawdar-mcp](https://github.com/eliottreich/crawdar-mcp) 🔌 🎖️ | Evidence-backed business discovery and lead-list research: search by brief or criteria, inspect qualification evidence and exclusions, and export results. | 🟣 OSS | — |
 | [free-proxy-mcp](https://github.com/litportnet/free-proxy-mcp) 🔌 🎖️ | Verified free HTTP, SOCKS4 and SOCKS5 proxy lists from Litport, filtered by country, anonymity, latency and uptime. Returns records only; no API key needed. | 🟣 OSS | — |
+| [litescrape-mcp-server](https://github.com/litescrape/litescrape-mcp-server) 🔌 🎖️ | Google Search, Bing, DuckDuckGo, Google Maps, Google AI Mode, AI Overview and Shopping results as JSON. | 🟣 OSS | — |
 | [mcp.techmap.io](https://github.com/TechMap/mcp.techmap.io) 🔌 🎖️ | Search and count job postings from 185 sources in 250 countries (~8M new per month) via Techmap's Jobs API; filters for title, skills, company, city, remote/hybrid… | 🟣 OSS | — |
 | [parserbee-mcp](https://github.com/ParserBee/parserbee-mcp) 🔌 🎖️ | Extract structured data from invoices, receipts, purchase orders, bank statements and other documents with ParserBee Parser Templates, returned as JSON. | 🟣 OSS | — |
 | [quantumproxies-mcp](https://github.com/quantumproxies/quantumproxies-mcp) 🔌 🎖️ | Residential-proxy web access: scrape pages to Markdown, SERP search, site mapping and crawling, ready-made collectors, and proxy endpoints from your plans. | 🟣 OSS | — |

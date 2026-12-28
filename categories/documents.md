@@ -10,13 +10,13 @@ Read PDFs, Office files and images; write outputs back to disk.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Docling](https://github.com/docling-project/docling) | Convert PDFs, Office files and images into structured documents for gen-AI. | 🟣 OSS | 72.2k |
-| [MarkItDown](https://github.com/microsoft/markitdown) 🔌 🎖️ | Convert files and Office documents to Markdown. | 🟣 OSS | 203.3k |
+| [Docling](https://github.com/docling-project/docling) | Convert PDFs, Office files and images into structured documents for gen-AI. | 🟣 OSS | 72.5k |
+| [MarkItDown](https://github.com/microsoft/markitdown) 🔌 🎖️ | Convert files and Office documents to Markdown. | 🟣 OSS | 205.1k |
 | [Unstructured](https://github.com/Unstructured-IO/unstructured) | ETL for unstructured documents into LLM-ready chunks. | 🟣 OSS + Cloud | 16k |
 | [LlamaParse](https://www.llamaindex.ai/llamaparse) | GenAI-native document parser for complex PDFs and tables. | 🟡 Free tier | — |
-| [MinerU](https://github.com/opendatalab/MinerU) | High-quality PDF to Markdown/JSON conversion. | 🟣 OSS | 85.5k |
-| [Marker](https://github.com/datalab-to/marker) | Convert PDFs to markdown and JSON quickly and accurately. | 🟣 OSS | 41.3k |
-| [Filesystem MCP server](https://github.com/modelcontextprotocol/servers) 🔌 | Reference MCP server for scoped file read/write. | 🟣 OSS | 93.1k |
+| [MinerU](https://github.com/opendatalab/MinerU) | High-quality PDF to Markdown/JSON conversion. | 🟣 OSS | 88k |
+| [Marker](https://github.com/datalab-to/marker) | Convert PDFs to markdown and JSON quickly and accurately. | 🟣 OSS | 41.4k |
+| [Filesystem MCP server](https://github.com/modelcontextprotocol/servers) 🔌 | Reference MCP server for scoped file read/write. | 🟣 OSS | 93.3k |
 | [Reducto](https://reducto.ai) | Document parsing, extraction and splitting API for complex enterprise files. | 🔵 Paid | — |
 
 **Jump to:** [OCR](#ocr) (43) · [Document parsing & conversion](#document-parsing--conversion) (38) · [Structured extraction](#structured-extraction) (14) · [PDF libraries](#pdf-libraries) (13) · [Chunking & data pipelines](#chunking--data-pipelines) (8) · [Media ingestion](#media-ingestion) (5) · [Framework built-in tools](#framework-built-in-tools) (4) · [MCP server](#mcp-server) (3) · [More tools](#more-tools) (2)
@@ -25,12 +25,12 @@ Read PDFs, Office files and images; write outputs back to disk.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Multilingual OCR toolkit. | 🟣 OSS | 94.8k |
-| [tesseract](https://github.com/tesseract-ocr/tesseract) | Tesseract Open Source OCR Engine (main repository). | 🟣 OSS | 78k |
+| [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) | Multilingual OCR toolkit. | 🟣 OSS | 95.1k |
+| [tesseract](https://github.com/tesseract-ocr/tesseract) | Tesseract Open Source OCR Engine (main repository). | 🟣 OSS | 78.1k |
 | [tesseract.js](https://github.com/naptha/tesseract.js) | Pure Javascript OCR for more than 100 Languages. | 🟣 OSS | 38.9k |
 | [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) | OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched. | 🟣 OSS | 35.6k |
-| [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Baidu OCR model for one-shot parsing of long documents. | 🟣 OSS | 33.8k |
-| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | Ready-to-use OCR with 80+ supported languages and writing scripts. | 🟣 OSS | 30.2k |
+| [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Baidu OCR model for one-shot parsing of long documents. | 🟣 OSS | 33.9k |
+| [EasyOCR](https://github.com/JaidedAI/EasyOCR) | Ready-to-use OCR with 80+ supported languages and writing scripts. | 🟣 OSS | 30.3k |
 | [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | Contexts Optical Compression. | 🟣 OSS | 24.3k |
 | [Surya](https://github.com/datalab-to/surya) | High-accuracy open OCR model with layout, reading order, and table recognition in 90+ languages. | 🟣 OSS | 21.7k |
 | [chandra](https://github.com/datalab-to/chandra) | OCR model for complex tables, forms and handwriting with full layout. | 🟣 OSS | 12.9k |
@@ -42,8 +42,8 @@ Read PDFs, Office files and images; write outputs back to disk.
 | [GLM-OCR](https://github.com/zai-org/GLM-OCR) | Accurate and fast multimodal OCR model for document understanding. | 🟣 OSS | 7.6k |
 | [doctr](https://github.com/mindee/doctr) | Deep-learning OCR library for document text recognition. | 🟣 OSS | 6.5k |
 | [pytesseract](https://github.com/madmaze/pytesseract) | A Python wrapper for Google Tesseract. | 🟣 OSS | 6.4k |
-| [Text-Grab](https://github.com/TheJoeFin/Text-Grab) | Windows OCR tool for quickly grabbing text, with an optional background process. | 🟣 OSS | 5.1k |
-| [DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) | Vision-based optical character recognition model with visual causal flow. | 🟣 OSS | 3.7k |
+| [Text-Grab](https://github.com/TheJoeFin/Text-Grab) | Windows OCR tool for quickly grabbing text, with an optional background process. | 🟣 OSS | 5.2k |
+| [DeepSeek-OCR-2](https://github.com/deepseek-ai/DeepSeek-OCR-2) | Vision-based optical character recognition model with visual causal flow. | 🟣 OSS | 3.8k |
 | [gosseract](https://github.com/otiai10/gosseract) | Go package for OCR using Tesseract C++ library. | 🟣 OSS | 3.1k |
 | [tesseract-ocr-for-php](https://github.com/thiagoalessio/tesseract-ocr-for-php) | PHP wrapper for the Tesseract OCR engine. | 🟣 OSS | 3k |
 | [llmaidedocr](https://github.com/Dicklesworthstone/llm_aided_ocr) | Uses LLMs to correct Tesseract OCR errors and format scanned PDFs as markdown. | 🟣 OSS | 3k |
@@ -58,8 +58,8 @@ Read PDFs, Office files and images; write outputs back to disk.
 | [HunyuanOCR](https://github.com/Tencent-Hunyuan/HunyuanOCR) | Lightweight OCR vision-language model from Tencent Hunyuan. | 🟣 OSS | 2.1k |
 | [iOS-OCR-Server](https://github.com/riddleling/iOS-OCR-Server) | IOS app that serves OCR over HTTP using Apple's Vision framework. | 🟣 OSS | 2.1k |
 | [gImageReader](https://github.com/manisandro/gImageReader) | A Gtk/Qt front-end to tesseract-ocr. | 🟣 OSS | 2k |
-| [PandaOCR.Pro](https://github.com/miaomiaosoft/PandaOCR.Pro) | Multi-engine OCR tool for text recognition, translation, and image processing. | 🟣 OSS | 1.9k |
 | [ocrs](https://github.com/robertknight/ocrs) | Rust library and CLI tool for fast OCR from images. | 🟣 OSS | 1.9k |
+| [PandaOCR.Pro](https://github.com/miaomiaosoft/PandaOCR.Pro) | Multi-engine OCR tool for text recognition, translation, and image processing. | 🟣 OSS | 1.9k |
 | [AdvancedLiterateMachinery](https://github.com/AlibabaResearch/AdvancedLiterateMachinery) | Collection of OCR and document intelligence algorithms and ideas. | 🟣 OSS | 1.8k |
 | [yomitoku](https://github.com/kotaro-kinoshita/yomitoku) | Japanese document image analysis package with OCR and layout analysis. | 🟣 OSS | 1.7k |
 | [OpenOCR](https://github.com/Topdu/OpenOCR) | Open-source OCR and document parsing toolkit with training and evaluation benchmarks. | 🟣 OSS | 1.5k |
@@ -73,20 +73,20 @@ Read PDFs, Office files and images; write outputs back to disk.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Self-hosted document management with OCR. | 🟣 OSS | 49.5k |
-| [pandoc](https://github.com/jgm/pandoc) | Universal markup converter. | 🟣 OSS | 47.3k |
-| [opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | PDF parser that outputs AI-ready structured data. | 🟣 OSS | 30.7k |
+| [paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | Self-hosted document management with OCR. | 🟣 OSS | 50k |
+| [pandoc](https://github.com/jgm/pandoc) | Universal markup converter. | 🟣 OSS | 47.4k |
+| [opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | PDF parser that outputs AI-ready structured data. | 🟣 OSS | 30.8k |
 | [anydoc](https://github.com/firecrawl/anydoc) | Rust converter for Word, PowerPoint, Excel, EPUB, CSV and PDF to clean Markdown. | 🟣 OSS | 24.1k |
-| [pdf-inspector](https://github.com/firecrawl/pdf-inspector) | Rust library for PDF classification and fast text extraction. | 🟣 OSS | 20.4k |
+| [pdf-inspector](https://github.com/firecrawl/pdf-inspector) | Rust library for PDF classification and fast text extraction. | 🟣 OSS | 20.5k |
 | [olmocr](https://github.com/allenai/olmocr) | Toolkit for linearizing PDFs for LLM datasets/training. | 🟣 OSS | 19.9k |
-| [gotenberg](https://github.com/gotenberg/gotenberg) | Docker API for converting documents to PDF. | 🟣 OSS | 13.8k |
+| [gotenberg](https://github.com/gotenberg/gotenberg) | Docker API for converting documents to PDF. | 🟣 OSS | 13.9k |
 | [liteparse](https://github.com/run-llama/liteparse) | Fast open source document parser from LlamaIndex. | 🟣 OSS | 13.8k |
 | [BabelDOC](https://github.com/funstory-ai/BabelDOC) | Document translator for files such as PDFs. | 🟣 OSS | 10k |
 | [WeasyPrint](https://github.com/Kozea/WeasyPrint) | Convert HTML and CSS to PDF. | 🟣 OSS | 9.9k |
-| [xberg](https://github.com/xberg-io/xberg) | Rust-core document intelligence extracting text, tables, and metadata. | 🟣 OSS | 9.7k |
+| [xberg](https://github.com/xberg-io/xberg) | Rust-core document intelligence extracting text, tables, and metadata. | 🟣 OSS | 9.8k |
 | [omniparse](https://github.com/adithya-s-k/omniparse) | Ingest, parse, and optimize any data format for GenAI frameworks. | 🟣 OSS | 7.9k |
 | [megaparse](https://github.com/The-Vibe-Company/megaparse) | File parser that converts PDFs, Docx and PowerPoint into LLM-ready format. | 🟣 OSS | 7.4k |
-| [pdf-craft](https://github.com/oomol-lab/pdf-craft) | Converts PDF files into other formats such as Markdown and EPUB. | 🟣 OSS | 6.9k |
+| [pdf-craft](https://github.com/oomol-lab/pdf-craft) | Converts PDF files into other formats such as Markdown and EPUB. | 🟣 OSS | 7k |
 | [Parsr](https://github.com/axa-group/Parsr) | A tool that transforms PDFs, documents, and images into enriched structured data. | 🟣 OSS | 6.2k |
 | [tika](https://github.com/apache/tika) | Toolkit detecting and extracting metadata and text from 1000+ file types. | 🟣 OSS | 4.2k |
 | [chunkr](https://github.com/lumina-ai-inc/chunkr) | Vision infrastructure for converting complex documents into LLM-ready data. | 🟣 OSS | 4.2k |
@@ -103,8 +103,8 @@ Read PDFs, Office files and images; write outputs back to disk.
 | [deepseekocrapp](https://github.com/rdumasia303/deepseek_ocr_app) | Quick app for DeepSeek OCR. | 🟣 OSS | 1.9k |
 | [ebook-GPT-translator](https://github.com/jesselau76/ebook-GPT-translator) | Enjoy reading with your favorite style. | 🟣 OSS | 1.7k |
 | [tika-python](https://github.com/chrismattmann/tika-python) | Python client for Apache Tika that extracts text and metadata from documents. | 🟣 OSS | 1.7k |
-| [ebook-to-mindmap](https://github.com/SSShooter/ebook-to-mindmap) | AI-powered summaries by extracting content from EPUB and PDF. | 🟣 OSS | 1.5k |
-| [easyread](https://github.com/Edwardxlai/easyread) | Translate English PDF papers to Chinese with side-by-side view and AI Q&A. | 🟣 OSS | 1.5k |
+| [easyread](https://github.com/Edwardxlai/easyread) | Translate English PDF papers to Chinese with side-by-side view and AI Q&A. | 🟣 OSS | 1.6k |
+| [ebook-to-mindmap](https://github.com/SSShooter/ebook-to-mindmap) | AI-powered summaries by extracting content from EPUB and PDF. | 🟣 OSS | 1.6k |
 | [docling-api](https://github.com/drmingler/docling-api) | Deployable backend server that converts PDFs, Office files, HTML and images to Markdown. | 🟣 OSS | 1.5k |
 | [sourcey](https://github.com/sourcey/sourcey) 🔌 | Documentation generator from OpenAPI, MCP, Doxygen, and Markdown. | 🟣 OSS | 1.4k |
 | [PaddleOCR2Pytorch](https://github.com/frotms/PaddleOCR2Pytorch) | Run PaddleOCR models in PyTorch. | 🟣 OSS | 1.2k |
@@ -122,8 +122,8 @@ Read PDFs, Office files and images; write outputs back to disk.
 | [grobid](https://github.com/grobidOrg/grobid) | Machine learning for extracting structured data from scholarly documents. | 🟣 OSS | 5.3k |
 | [docetl](https://github.com/ucbepic/docetl) | A system for agentic LLM-powered data processing and ETL. | 🟣 OSS | 4.4k |
 | [WebPlotDigitizer](https://github.com/automeris-io/WebPlotDigitizer) | Computer vision tool to extract numerical data from plot images. | 🟣 OSS | 3.2k |
-| [text-extract-api](https://github.com/CatchTheTornado/text-extract-api) | API to extract text from documents and images into JSON or Markdown. | 🟣 OSS | 3.2k |
-| [NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever) | Scalable document content and metadata extraction microservice for downstream generative applications. | 🟣 OSS | 3k |
+| [text-extract-api](https://github.com/CatchTheTornado/text-extract-api) 🗄️ | API to extract text from documents and images into JSON or Markdown. | 🟣 OSS | 3.2k |
+| [NeMo-Retriever](https://github.com/NVIDIA/NeMo-Retriever) | Scalable document content and metadata extraction microservice for downstream generative applications. | 🟣 OSS | 3.1k |
 | [instill-core](https://github.com/instill-ai/instill-core) | Instill Core is a full-stack AI infrastructure tool for data, model and pipeline. | 🟣 OSS | 2.3k |
 | [contextgem](https://github.com/shcherbak-ai/contextgem) | Extracts structured data and insights from documents using LLMs and decision models. | 🟣 OSS | 2.1k |
 | [docext](https://github.com/NanoNets/docext) | OCR-free unstructured data extraction and markdown conversion toolkit. | 🟣 OSS | 2.1k |
@@ -135,25 +135,25 @@ Read PDFs, Office files and images; write outputs back to disk.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 1 PDF Application on GitHub that lets you edit PDFs on any device anywhere. | 🟣 OSS | 99.4k |
+| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | 1 PDF Application on GitHub that lets you edit PDFs on any device anywhere. | 🟣 OSS | 100.1k |
 | [pdf.js](https://github.com/mozilla/pdf.js) | PDF rendering in the browser with JavaScript. | 🟣 OSS | 54.3k |
-| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | AI-powered PDF translation preserving layout; supports Google, DeepL, Ollama, OpenAI. | 🟣 OSS | 39.2k |
+| [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | AI-powered PDF translation preserving layout; supports Google, DeepL, Ollama, OpenAI. | 🟣 OSS | 39.3k |
 | [PyMuPDF](https://github.com/pymupdf/PyMuPDF) | High-performance Python library for PDF data extraction and manipulation. | 🟣 OSS | 11.4k |
 | [pdfplumber](https://github.com/jsvine/pdfplumber) | Plumb PDFs for detailed character, rectangle, and table extraction. | 🟣 OSS | 11k |
-| [pypdf](https://github.com/py-pdf/pypdf) | Pure-Python PDF library for splitting, merging, cropping, and transforming pages. | 🟣 OSS | 10.3k |
-| [pdfcpu](https://github.com/pdfcpu/pdfcpu) | PDF tooling for Go and the command line. | 🟣 OSS | 8.9k |
+| [pypdf](https://github.com/py-pdf/pypdf) | Pure-Python PDF library for splitting, merging, cropping, and transforming pages. | 🟣 OSS | 10.4k |
+| [pdfcpu](https://github.com/pdfcpu/pdfcpu) | PDF tooling for Go and the command line. | 🟣 OSS | 9k |
 | [pdfminer.six](https://github.com/pdfminer/pdfminer.six) | Community maintained fork of pdfminer - we fathom PDF. | 🟣 OSS | 7.1k |
 | [qpdf](https://github.com/qpdf/qpdf) | Qpdf: A content-preserving PDF document transformer. | 🟣 OSS | 5.7k |
 | [OpenPDF](https://github.com/LibrePDF/OpenPDF) | Open-source Java PDF library. | 🟣 OSS | 4.4k |
 | [camelot](https://github.com/camelot-dev/camelot) | A Python library to extract tabular data from PDFs. | 🟣 OSS | 3.9k |
-| [pdfbox](https://github.com/apache/pdfbox) | Java library for working with PDF documents. | 🟣 OSS | 3.1k |
-| [pikepdf](https://github.com/pikepdf/pikepdf) | A Python library for reading and writing PDF, powered by QPDF. | 🟣 OSS | 2.8k |
+| [pdfbox](https://github.com/apache/pdfbox) | Java library for working with PDF documents. | 🟣 OSS | 3.2k |
+| [pikepdf](https://github.com/pikepdf/pikepdf) | A Python library for reading and writing PDF, powered by QPDF. | 🟣 OSS | 2.9k |
 
 ## Chunking & data pipelines
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [magika](https://github.com/google/magika) | AI-powered file-type detection. | 🟣 OSS | 18.9k |
+| [magika](https://github.com/google/magika) | AI-powered file-type detection. | 🟣 OSS | 19.2k |
 | [dvc](https://github.com/treeverse/dvc) | Data Versioning and ML Experiments. | 🟣 OSS | 16.1k |
 | [chonkie](https://github.com/feyninc/chonkie) | Lightweight ingestion library for fast, efficient, robust RAG pipelines. | 🟣 OSS | 4.9k |
 | [datatrove](https://github.com/huggingface/datatrove) | Platform-agnostic pipeline blocks for large-scale data processing. | 🟣 OSS | 3.5k |

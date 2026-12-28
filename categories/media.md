@@ -13,7 +13,7 @@ Generate and edit images, video, music, 3D and design assets.
 | [OpenAI Images API](https://platform.openai.com/docs/guides/image-generation) | Generate and edit images from text. | 🔵 Paid | — |
 | [Replicate](https://replicate.com) | Run thousands of open image, video and audio models via API. | 🔵 Paid | — |
 | [fal.ai](https://fal.ai) | Fast inference for image and video generation models. | 🔵 Paid | — |
-| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | Node-based diffusion workflow engine with an API. | 🟣 OSS | 152.3k |
+| [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | Node-based diffusion workflow engine with an API. | 🟣 OSS | 153.6k |
 | [Runway API](https://docs.dev.runwayml.com) | Video generation and editing models. | 🔵 Paid | — |
 | [FFmpeg](https://ffmpeg.org) | The universal tool agents call to cut, convert and stitch media. | 🟣 OSS | — |
 | [Figma MCP server](https://help.figma.com/hc/en-us/articles/32132100833559) | Official MCP server that gives agents design context from Figma files. | 🟡 Free tier | — |
@@ -24,92 +24,92 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generates short videos from a topic with an automated LLM workflow. | 🟣 OSS | 150.1k |
-| [hyperframes](https://github.com/heygen-com/hyperframes) | HTML-to-video rendering framework built for agents. | 🟣 OSS | 111.4k |
-| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | World's first open-source, agentic video production system. 12 production pipelines, 100+ tools. | 🟣 OSS | 90.2k |
-| [video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents. | 🟣 OSS | 32.6k |
-| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Automated short-video engine using ComfyUI image generation and text-to-speech. | 🟣 OSS | 31k |
+| [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generates short videos from a topic with an automated LLM workflow. | 🟣 OSS | 151.2k |
+| [hyperframes](https://github.com/heygen-com/hyperframes) | HTML-to-video rendering framework built for agents. | 🟣 OSS | 115.5k |
+| [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | World's first open-source, agentic video production system. 12 production pipelines, 100+ tools. | 🟣 OSS | 91.6k |
+| [video-use](https://github.com/browser-use/video-use) | Edit videos with coding agents. | 🟣 OSS | 32.8k |
+| [Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | Automated short-video engine using ComfyUI image generation and text-to-speech. | 🟣 OSS | 31.1k |
 | [Open-Sora](https://github.com/hpcaitech/Open-Sora) | Open video generation. | 🟣 OSS | 30k |
-| [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Self-hosted AI tool for making short dramas and motion comics, from script and storyboard to video. | 🟣 OSS | 25k |
-| [openmotion](https://github.com/nexu-io/openmotion) | Open-source agentic video studio turning reference videos into editable motion graphics. | 🟣 OSS | 20.5k |
-| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Open and advanced large-scale video generative models from Alibaba. | 🟣 OSS | 20.4k |
-| [huobao-drama](https://github.com/chatfire-AI/huobao-drama) | AI-powered platform for generating short videos from scripts automatically. | 🟣 OSS | 18.6k |
+| [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Self-hosted AI tool for making short dramas and motion comics, from script and storyboard to video. | 🟣 OSS | 25.6k |
+| [openmotion](https://github.com/nexu-io/openmotion) | Open-source agentic video studio turning reference videos into editable motion graphics. | 🟣 OSS | 21.3k |
+| [Wan2.2](https://github.com/Wan-Video/Wan2.2) | Open and advanced large-scale video generative models from Alibaba. | 🟣 OSS | 21.2k |
+| [huobao-drama](https://github.com/chatfire-AI/huobao-drama) | AI-powered platform for generating short videos from scripts automatically. | 🟣 OSS | 18.7k |
 | [Wan 2.1](https://github.com/Wan-Video/Wan2.1) | Alibaba's open text/image-to-video generation and video-editing model suite. | 🟣 OSS | 17.8k |
+| [stickman-video-director](https://github.com/kaomei/stickman-video-director) | Automated tool for creating stickman-style videos from scripts. | 🟣 OSS | 15.2k |
 | [waoowaoo](https://github.com/waooAI/waoowaoo) | AI agent platform for controllable film and video production, including storyboards. | 🟣 OSS | 15.1k |
-| [ViMax](https://github.com/HKUDS/ViMax) | Agentic video generation that combines director, screenwriter, producer and video generator roles. | 🟣 OSS | 13.5k |
-| [stickman-video-director](https://github.com/kaomei/stickman-video-director) | Automated tool for creating stickman-style videos from scripts. | 🟣 OSS | 13k |
+| [ViMax](https://github.com/HKUDS/ViMax) | Agentic video generation that combines director, screenwriter, producer and video generator roles. | 🟣 OSS | 13.8k |
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Large-scale open video generation model framework. | 🟣 OSS | 13k |
+| [NarratoAI](https://github.com/linyqh/NarratoAI) | Uses large AI models to narrate and edit videos in one click. | 🟣 OSS | 12.3k |
 | [Open-Sora-Plan](https://github.com/PKU-YuanGroup/Open-Sora-Plan) | Open-source effort to reproduce Sora-class text-to-video. | 🟣 OSS | 12.2k |
-| [NarratoAI](https://github.com/linyqh/NarratoAI) | Uses large AI models to narrate and edit videos in one click. | 🟣 OSS | 12.2k |
-| [LTX Video](https://github.com/Lightricks/LTX-Video) | Lightricks' open real-time text-to-video generation model. | 🟣 OSS | 11.8k |
+| [LTX Video](https://github.com/Lightricks/LTX-Video) | Lightricks' open real-time text-to-video generation model. | 🟣 OSS | 11.9k |
 | [LTX-2](https://github.com/Lightricks/LTX-2) | Official Python inference and LoRA training package for the LTX-2 audio-video generation model. | 🟣 OSS | 10.8k |
 | [LongCat-Video](https://github.com/meituan-longcat/LongCat-Video) | Meituan's open video generation model. | 🟣 OSS | 10k |
-| [seedance-2.0](https://github.com/Emily2040/seedance-2.0) | Comprehensive production pipeline for quad-modal AI filmmaking. | 🟣 OSS | 8.7k |
+| [seedance-2.0](https://github.com/Emily2040/seedance-2.0) | Comprehensive production pipeline for quad-modal AI filmmaking. | 🟣 OSS | 8.8k |
 | [SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) | Infinite-length AI film generation model. | 🟣 OSS | 7.9k |
-| [Jellyfish](https://github.com/Forget-C/Jellyfish) | End-to-end workspace that turns scripts into AI-generated short dramas with video export. | 🟣 OSS | 7.7k |
-| [ArcReel](https://github.com/ArcReel/ArcReel) | Self-hosted AI video workspace that turns novels and scripts into storyboards and videos. | 🟣 OSS | 7.7k |
-| [printfilm](https://github.com/yi1108/printfilm) | AI short-video marketing and short-drama creation platform. | 🟣 OSS | 7.1k |
-| [short-video-factory](https://github.com/YILS-LIN/short-video-factory) | Beautiful desktop tool for AI batch short-video generation and automated marketing clipping. | 🟣 OSS | 6.5k |
-| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | Runs the MiniMax H3 video model on consumer hardware with as little as 8 GB of VRAM. | 🟣 OSS | 6.5k |
+| [ArcReel](https://github.com/ArcReel/ArcReel) | Self-hosted AI video workspace that turns novels and scripts into storyboards and videos. | 🟣 OSS | 7.9k |
+| [Jellyfish](https://github.com/Forget-C/Jellyfish) | End-to-end workspace that turns scripts into AI-generated short dramas with video export. | 🟣 OSS | 7.8k |
+| [printfilm](https://github.com/yi1108/printfilm) | AI short-video marketing and short-drama creation platform. | 🟣 OSS | 7k |
+| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | Runs the MiniMax H3 video model on consumer hardware with as little as 8 GB of VRAM. | 🟣 OSS | 6.7k |
+| [short-video-factory](https://github.com/YILS-LIN/short-video-factory) | Beautiful desktop tool for AI batch short-video generation and automated marketing clipping. | 🟣 OSS | 6.6k |
 | [Awesome-Video-Diffusion](https://github.com/showlab/Awesome-Video-Diffusion) | A curated list of recent diffusion models for video generation, editing, and various other applications. | 🟣 OSS | 5.9k |
-| [dramaclaw](https://github.com/dramaclaw/dramaclaw) | General-purpose AIGC video engine that turns scripts into finished films, ads and product videos. | 🟣 OSS | 5.6k |
+| [dramaclaw](https://github.com/dramaclaw/dramaclaw) | General-purpose AIGC video engine that turns scripts into finished films, ads and product videos. | 🟣 OSS | 5.2k |
 | [VideoCrafter](https://github.com/AILab-CVC/VideoCrafter) | Video diffusion models for high-quality text-to-video generation. | 🟣 OSS | 5.1k |
 | [moyin-creator](https://github.com/MemeCalculate/moyin-creator) | AI-powered film production tool supporting end-to-end video creation. | 🟣 OSS | 4.9k |
 | [FastVideo](https://github.com/hao-ai-lab/FastVideo) | Unified inference and post-training framework for accelerated video generation. | 🟣 OSS | 4.9k |
 | [stable-diffusion-videos](https://github.com/nateraw/stable-diffusion-videos) | Create videos with Stable Diffusion by exploring the latent space and morphing prompts. | 🟣 OSS | 4.7k |
-| [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | Lightweight open video generation model. | 🟣 OSS | 4.6k |
+| [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | Lightweight open video generation model. | 🟣 OSS | 4.7k |
 | [lingbot-world](https://github.com/Robbyant/lingbot-world) | Open-source world models with image-to-video generation. | 🟣 OSS | 4.6k |
 | [TurboDiffusion](https://github.com/thu-ml/TurboDiffusion) | 100-200x faster video diffusion inference. | 🟣 OSS | 3.9k |
+| [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | A starter kit for animating hand-painted cartoons with Claude using p5.js. | 🟣 OSS | 3.8k |
 | [MAGI-1](https://github.com/SandAI-org/MAGI-1) | Autoregressive video generation model designed for large-scale generation. | 🟣 OSS | 3.8k |
 | [mochi](https://github.com/genmoai/mochi) | Open-source text-to-video generation models by Genmo. | 🟣 OSS | 3.8k |
-| [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) | A starter kit for animating hand-painted cartoons with Claude using p5.js. | 🟣 OSS | 3.7k |
 | [Matrix-Game](https://github.com/SkyworkAI/Matrix-Game) | Streaming neural rendering for interactive playable games and world models. | 🟣 OSS | 3.1k |
+| [BeefTV](https://github.com/glanderness/BeefTV) | Video creation workspace with an infinite canvas where an agent helps connect ideas and assets. | 🟣 OSS | 3.1k |
 | [MultiTalk](https://github.com/MeiGen-AI/MultiTalk) | Audio-driven model for generating multi-person conversational videos. | 🟣 OSS | 3.1k |
-| [BeefTV](https://github.com/glanderness/BeefTV) | Video creation workspace with an infinite canvas where an agent helps connect ideas and assets. | 🟣 OSS | 3k |
-| [openjutsu](https://github.com/D3voz/openjutsu) | One-click character swap for videos built on ComfyUI and MiniMax H3. | 🟣 OSS | 2.9k |
+| [openjutsu](https://github.com/D3voz/openjutsu) | One-click character swap for videos built on ComfyUI and MiniMax H3. | 🟣 OSS | 3k |
 | [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | Open-source local tool that turns stories into storyboards and short drama videos. | 🟣 OSS | 2.7k |
+| [Code2Video](https://github.com/showlab/Code2Video) | Generates educational videos by writing code with a multi-agent framework. | 🟣 OSS | 2.7k |
 | [Stable-Video-Infinity](https://github.com/vita-epfl/Stable-Video-Infinity) | Infinite-length video generation with error recycling. | 🟣 OSS | 2.6k |
-| [Code2Video](https://github.com/showlab/Code2Video) | Generates educational videos by writing code with a multi-agent framework. | 🟣 OSS | 2.6k |
-| [fogsight](https://github.com/fogsightai/fogsight) | AI agent and animation engine that turns prompts into animations using LLMs. | 🟣 OSS | 2.6k |
 | [LTX-Desktop](https://github.com/Lightricks/LTX-Desktop) | Open-source desktop app for generating videos with LTX models. | 🟣 OSS | 2.6k |
+| [fogsight](https://github.com/fogsightai/fogsight) | AI agent and animation engine that turns prompts into animations using LLMs. | 🟣 OSS | 2.6k |
 | [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | An industrial-grade AI director platform to generate short videos and dramas from scripts. | 🟣 OSS | 2.5k |
 | [ttt-video-dit](https://github.com/test-time-training/ttt-video-dit) | PyTorch implementation for one-minute video generation using test-time training. | 🟣 OSS | 2.5k |
 | [Paper2Video](https://github.com/showlab/Paper2Video) | Generates videos automatically from scientific papers. | 🟣 OSS | 2.4k |
 | [video-starter-kit](https://github.com/fal-ai-community/video-starter-kit) | Starter kit to enable AI models for video production in the browser. | 🟣 OSS | 2.4k |
 | [VideoX-Fun](https://github.com/aigc-apps/VideoX-Fun) | Flexible video generation at any resolution, from text or images. | 🟣 OSS | 2.4k |
+| [JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit) | Real-Time Open-Ended Video Editing with Autoregressive Diffusion. | 🟣 OSS | 2.3k |
 | [videoeditor](https://github.com/trykimu/videoeditor) | AI-assisted video editing application with creative tools. | 🟣 OSS | 2.3k |
 | [Helios](https://github.com/PKU-YuanGroup/Helios) | Real-time long video generation model. | 🟣 OSS | 2.3k |
-| [JoyAI-Video-Edit](https://github.com/jd-opensource/JoyAI-Video-Edit) | Real-Time Open-Ended Video Editing with Autoregressive Diffusion. | 🟣 OSS | 2.3k |
-| [aistory](https://github.com/xhongc/ai_story) | Automated generation tool for AI videos and short dramas. | 🟣 OSS | 2.2k |
+| [aistory](https://github.com/xhongc/ai_story) | Automated generation tool for AI videos and short dramas. | 🟣 OSS | 2.3k |
+| [aid-studio](https://github.com/shijue-aid/aid-studio) | Open-source platform for creating AI anime, short dramas, movies, and comics. | 🟣 OSS | 2.2k |
 | [reelmimic](https://github.com/edenfunf/reelmimic) | Agent crew that recreates the style of a video you show it. | 🟣 OSS | 2.1k |
-| [aid-studio](https://github.com/shijue-aid/aid-studio) | Open-source platform for creating AI anime, short dramas, movies, and comics. | 🟣 OSS | 2.1k |
-| [motionbricks](https://github.com/NVlabs/motionbricks) | Official implementation of a modular latent generative model for scalable real-time motion generation. | 🟣 OSS | 2k |
+| [motionbricks](https://github.com/NVlabs/motionbricks) | Official implementation of a modular latent generative model for scalable real-time motion generation. | 🟣 OSS | 2.1k |
 | [AIComicBuilder](https://github.com/LingyiChen-AI/AIComicBuilder) | AI-powered animated comic generator from scripts to videos. | 🟣 OSS | 2k |
-| [VideoClaw](https://github.com/HITsz-TMG/VideoClaw) | AI fully automated video generation tool that turns ideas into films. | 🟣 OSS | 1.9k |
+| [VideoClaw](https://github.com/HITsz-TMG/VideoClaw) | AI fully automated video generation tool that turns ideas into films. | 🟣 OSS | 2k |
 | [Latte](https://github.com/Vchitect/Latte) | Latent Diffusion Transformer for video generation. | 🟣 OSS | 1.9k |
 | [ReCamMaster](https://github.com/KlingAIResearch/ReCamMaster) | Camera-controlled generative rendering from a single video. | 🟣 OSS | 1.9k |
 | [ai-fusion-video](https://github.com/Stonewuu/ai-fusion-video) | Agent-based platform for creating AI short dramas and videos, built on Java and AgentScope. | 🟣 OSS | 1.9k |
 | [Genjustsu-Open-Source-Workflow](https://github.com/sirioberati/Genjustsu-Open-Source-Workflow) | Open-source AI video replacement workflow combining depth maps, segmentation and audio processing. | 🟣 OSS | 1.8k |
-| [clipforge](https://github.com/xixihhhh/clipforge) | AI tool that generates e-commerce short videos. | 🟣 OSS | 1.7k |
+| [clipforge](https://github.com/xixihhhh/clipforge) | AI tool that generates e-commerce short videos. | 🟣 OSS | 1.8k |
 | [LingGuo-Drama](https://github.com/LingGuoAI/LingGuo-Drama) | Platform that generates mini-dramas and motion comics using AI. | 🟣 OSS | 1.7k |
 | [HunyuanWorld-Voyager](https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager) | An interactive RGBD video generation model for 3D reconstruction. | 🟣 OSS | 1.6k |
 | [autoshorts](https://github.com/JayWebtech/autoshorts) | Local desktop app that turns long recordings into vertical short clips. | 🟣 OSS | 1.6k |
 | [Pallaidium](https://github.com/tin2tin/Pallaidium) | Blender add-on for generating video, images, audio and speech inside the Video Editor. | 🟣 OSS | 1.6k |
 | [lumenx](https://github.com/alibaba/lumenx) | AI short-drama production platform that turns novel text into video, from script to storyboard. | 🟣 OSS | 1.6k |
-| [cosmos-predict2.5](https://github.com/nvidia-cosmos/cosmos-predict2.5) | World foundation model specialized for simulating and predicting future states as video. | 🟣 OSS | 1.4k |
 | [Imagination-Studio-by-keys-Wasserman](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) | AI film studio for rendering images and videos with sound. | 🟣 OSS | 1.4k |
+| [cosmos-predict2.5](https://github.com/nvidia-cosmos/cosmos-predict2.5) | World foundation model specialized for simulating and predicting future states as video. | 🟣 OSS | 1.4k |
 | [JJYBAIVideoAutoCut](https://github.com/jianjieyiban/JJYB_AI_VideoAutoCut) | AI video auto-editing tool with offline TTS, narration, and dubbing. | 🟣 OSS | 1.4k |
 | [MagicTime](https://github.com/PKU-YuanGroup/MagicTime) | Time-lapse video generation model for metamorphic simulation. | 🟣 OSS | 1.3k |
-| [Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex) | Inference code for video and audio generation models. | 🟣 OSS | 1.3k |
 | [StableAvatar](https://github.com/Francis-Rings/StableAvatar) | StableAvatar: End-to-end video diffusion transformer for infinite-length audio-driven avatar videos. | 🟣 OSS | 1.3k |
 | [SoulX-LiveAct](https://github.com/Soul-AILab/SoulX-LiveAct) | Inference code for real-time human animation with Neighbor Forcing and ConvKV Memory. | 🟣 OSS | 1.3k |
+| [Pika-H3-Flex](https://github.com/Pika-Labs/Pika-H3-Flex) | Inference code for video and audio generation models. | 🟣 OSS | 1.3k |
 | [flowkit](https://github.com/crisng95/flowkit) | AI agent can create video content better than you. | 🟣 OSS | 1.2k |
-| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | Local-first AI video recasting with draft review and source-audio restoration. | 🟣 OSS | 1.2k |
 | [motion-anything](https://github.com/nexu-io/motion-anything) | An open-source, chat-driven engine for generating motion graphics and animations. | 🟣 OSS | 1.2k |
+| [open-genjutsu](https://github.com/Anil-matcha/open-genjutsu) | Local-first AI video recasting with draft review and source-audio restoration. | 🟣 OSS | 1.2k |
 | [ardy](https://github.com/nv-tlabs/ardy) | Research code for interactive human motion generation using autoregressive diffusion models. | 🟣 OSS | 1.2k |
 | [movie-narrator](https://github.com/zcbacxc/movie-narrator) | Generates narrated movie recap videos from a single text prompt. | 🟣 OSS | 1.2k |
 | [MOVA](https://github.com/OpenMOSS/MOVA) | Foundation model that generates synchronized video and audio from prompts. | 🟣 OSS | 1.2k |
-| [yt-short-clipper](https://github.com/jipraks/yt-short-clipper) | Converts long YouTube videos into short-form clips with AI highlight detection. | 🟣 OSS | 1.1k |
+| [yt-short-clipper](https://github.com/jipraks/yt-short-clipper) | Converts long YouTube videos into short-form clips with AI highlight detection. | 🟣 OSS | 1.2k |
 | [VisoMaster-Fusion](https://github.com/VisoMasterFusion/VisoMaster-Fusion) | Video face swapping and editing software using computer vision. | 🟣 OSS | 1.1k |
 | [StoryGen-Atelier](https://github.com/0xsline/StoryGen-Atelier) | AI-assisted storyboard and video generation tool. | 🟣 OSS | 1.1k |
 | [CutClaw](https://github.com/GVCLab/CutClaw) | Agentic video editing system that synchronizes cuts to music for hours-long content. | 🟣 OSS | 1k |
@@ -118,46 +118,46 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) 🔌 | MCP server and addon that lets LLMs control Blender 3D. | 🟣 OSS | 40.5k |
-| [DouyinTikTokDownloadAPI](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) 🔌 | Self-hosted TikTok & Douyin data collection and no-watermark video download API, with MCP support and one-click Docker deployment. | 🟣 OSS | 22.1k |
-| [unity-mcp](https://github.com/CoplayDev/unity-mcp) 🔌 | MCP bridge that gives AI assistants control of the Unity Editor. | 🟣 OSS | 16.9k |
+| [mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) 🔌 | MCP server and addon that lets LLMs control Blender 3D. | 🟣 OSS | 42.1k |
+| [DouyinTikTokDownloadAPI](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) 🔌 | Self-hosted TikTok & Douyin data collection and no-watermark video download API, with MCP support and one-click Docker deployment. | 🟣 OSS | 22.2k |
+| [unity-mcp](https://github.com/CoplayDev/unity-mcp) 🔌 | MCP bridge that gives AI assistants control of the Unity Editor. | 🟣 OSS | 17.1k |
 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) 🔌 | MCP server to provide Figma layout information to AI coding agents like Cursor. | 🟣 OSS | 16.5k |
-| [corsair](https://github.com/corsairdev/corsair) | Connect your users to their apps. | 🟣 OSS | 15.6k |
-| [omniget](https://github.com/tonhowtf/omniget) 🔌 | Local MCP server giving your coding agent a desktop toolbox: downloads, media conversion, files and chats. | 🟣 OSS | 15k |
-| [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) 🔌 | MCP server connecting IDA Pro to LLMs for reverse engineering. | 🟣 OSS | 13.8k |
-| [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) 🔌 | Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your r. | 🟣 OSS | 13.1k |
+| [corsair](https://github.com/corsairdev/corsair) | Connect your users to their apps. | 🟣 OSS | 15.5k |
+| [omniget](https://github.com/tonhowtf/omniget) 🔌 | Local MCP server giving your coding agent a desktop toolbox: downloads, media conversion, files and chats. | 🟣 OSS | 15.1k |
+| [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) 🔌 | MCP server connecting IDA Pro to LLMs for reverse engineering. | 🟣 OSS | 13.9k |
+| [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) 🔌 | Free SEO MCP server + open-source SEO and GEO skills for Claude: keyword research, rank tracking, audits, backlinks, AI visibility on your r. | 🟣 OSS | 13.2k |
 | [amazing-qr](https://github.com/x-hw/amazing-qr) | QR code generator supporting animated GIF output. | 🟣 OSS | 10.9k |
 | [DesktopCommanderMCP](https://github.com/wonderwhy-er/DesktopCommanderMCP) 🔌 | This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities. | 🟣 OSS | 10.7k |
 | [dashboard-icons](https://github.com/homarr-labs/dashboard-icons) 🔌 | 3,400+ curated icons and logos for dashboards and AI agents, with an MCP server for Claude Code, Codex, ChatGPT, Cursor and more. | 🟣 OSS | 9.3k |
-| [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) 🔌 | MCP server for controlling and managing Home Assistant. | 🟣 OSS | 8.5k |
-| [browsermcp/mcp](https://github.com/browsermcp/mcp) 🔌 | Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser. | 🟣 OSS | 7.5k |
+| [ha-mcp](https://github.com/homeassistant-ai/ha-mcp) 🔌 | MCP server for controlling and managing Home Assistant. | 🟣 OSS | 8.6k |
+| [browsermcp/mcp](https://github.com/browsermcp/mcp) 🔌 | Browser MCP is a Model Context Provider (MCP) server that allows AI applications to control your browser. | 🟣 OSS | 7.6k |
+| [godot-mcp](https://github.com/Coding-Solo/godot-mcp) 🔌 | MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output. | 🟣 OSS | 7.4k |
 | [tradingview-mcp](https://github.com/tradesdontlie/tradingview-mcp) 🔌 | AI-assisted TradingView chart analysis: connect Claude Code to your TradingView charts. | 🟣 OSS | 7.4k |
-| [godot-mcp](https://github.com/Coding-Solo/godot-mcp) 🔌 | MCP server for interfacing with Godot game engine. Provides tools for launching the editor, running projects, and capturing debug output. | 🟣 OSS | 7.2k |
+| [magic-mcp](https://github.com/21st-dev/magic-mcp) 🔌 | V0-style UI component generation inside your editor. | 🟣 OSS | 7.3k |
 | [cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) 🔌 | MCP integration between coding agents and Figma. | 🟣 OSS | 7.2k |
-| [magic-mcp](https://github.com/21st-dev/magic-mcp) 🔌 | V0-style UI component generation inside your editor. | 🟣 OSS | 7.2k |
 | [chat-on-steroids](https://github.com/totec448-spec/chat-on-steroids) 🔌 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact and Resume, and durable multi-agent workflows. | 🟣 OSS | 6k |
-| [tabularis](https://github.com/TabularisDB/tabularis) | Open-source desktop SQL workspace with 3 built-in database drivers and 16 shipped plugins, including SQL Server, DuckDB, ClickHouse and Redi. | 🟣 OSS | 5.8k |
-| [go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) 🔌 | WhatsApp REST API with multi-account, webhook and MCP support. | 🟣 OSS | 5.3k |
+| [tabularis](https://github.com/TabularisDB/tabularis) | Open-source desktop SQL workspace with 3 built-in database drivers and 16 shipped plugins, including SQL Server, DuckDB, ClickHouse and Redi. | 🟣 OSS | 5.9k |
+| [go-whatsapp-web-multidevice](https://github.com/aldinokemal/go-whatsapp-web-multidevice) 🔌 | WhatsApp REST API with multi-account, webhook and MCP support. | 🟣 OSS | 5.4k |
 | [whodb](https://github.com/clidey/whodb) 🔌 | Self-hosted database workspace with a built-in MCP server for AI tools. | 🟣 OSS | 5.1k |
-| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) 🔌 | MCP server that lets AI agents control DaVinci Resolve Studio. | 🟣 OSS | 4.9k |
-| [radar](https://github.com/skyhook-io/radar) 🔌 🎖️ | Open-source Kubernetes UI with a built-in MCP server for AI agents. | 🟣 OSS | 4.5k |
-| [mcp-server-chart](https://github.com/antvis/mcp-server-chart) 🔌 🎖️ | MCP server and skills that generate 25+ chart types with AntV for data analysis. | 🟣 OSS | 4.4k |
-| [godot-ai](https://github.com/hi-godot/godot-ai) 🔌 | MCP server and AI tools for the Godot game engine. | 🟣 OSS | 4.2k |
-| [KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) 🔌 | MCP server letting LLMs like Claude directly interact with KiCAD for printed circuit board design. | 🟣 OSS | 4k |
+| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) 🔌 | MCP server that lets AI agents control DaVinci Resolve Studio. | 🟣 OSS | 5k |
+| [radar](https://github.com/skyhook-io/radar) 🔌 🎖️ | Open-source Kubernetes UI with a built-in MCP server for AI agents. | 🟣 OSS | 4.6k |
+| [mcp-server-chart](https://github.com/antvis/mcp-server-chart) 🔌 🎖️ | MCP server and skills that generate 25+ chart types with AntV for data analysis. | 🟣 OSS | 4.5k |
+| [godot-ai](https://github.com/hi-godot/godot-ai) 🔌 | MCP server and AI tools for the Godot game engine. | 🟣 OSS | 4.4k |
+| [KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) 🔌 | MCP server letting LLMs like Claude directly interact with KiCAD for printed circuit board design. | 🟣 OSS | 4.2k |
+| [freecad-mcp](https://github.com/neka-nat/freecad-mcp) 🔌 | MCP server that lets LLMs control the FreeCAD CAD application. | 🟣 OSS | 3.9k |
 | [agent-toolkit-for-aws](https://github.com/aws/agent-toolkit-for-aws) 🔌 | Official AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS. | 🟣 OSS | 3.9k |
-| [freecad-mcp](https://github.com/neka-nat/freecad-mcp) 🔌 | MCP server that lets LLMs control the FreeCAD CAD application. | 🟣 OSS | 3.8k |
+| [figma-console-mcp](https://github.com/southleft/figma-console-mcp) 🔌 | Your design system as an API: connect AI to Figma for extraction, creation and debugging. | 🟣 OSS | 3.7k |
 | [fli](https://github.com/punitarani/fli) 🔌 | Google Flights MCP server, CLI and Python library. | 🟣 OSS | 3.7k |
-| [figma-console-mcp](https://github.com/southleft/figma-console-mcp) 🔌 | Your design system as an API: connect AI to Figma for extraction, creation and debugging. | 🟣 OSS | 3.6k |
+| [Pinky](https://github.com/DIYgod/pinky) 🔌 | Let any AI agent use your iPhone or Android phone over MCP, with you in the loop approving risky steps. | 🟣 OSS | 3.7k |
 | [ableton-mcp](https://github.com/ahujasid/ableton-mcp) 🔌 | Control Ableton Live with any LLM: create tracks, arrange clips & compose music via MCP. | 🟣 OSS | 3.6k |
-| [Pinky](https://github.com/DIYgod/pinky) 🔌 | Let any AI agent use your iPhone or Android phone over MCP, with you in the loop approving risky steps. | 🟣 OSS | 3.6k |
 | [stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) 🔌 | Stealth browser automation for AI agents over MCP and the Chrome DevTools Protocol. | 🟣 OSS | 3.5k |
 | [mcpexcalidraw](https://github.com/yctimlin/mcp_excalidraw) 🔌 | MCP server and skill for creating, editing and exporting Excalidraw diagrams with agents. | 🟣 OSS | 2.8k |
 | [ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) 🔌 | MCP server for interacting with the iOS simulator. | 🟣 OSS | 2.2k |
 | [iMCP](https://github.com/mattt/iMCP) 🔌 | A macOS app that provides an MCP server to your Messages, Contacts, Reminders and more. | 🟣 OSS | 2.1k |
 | [mcp-unity](https://github.com/CoderGamester/mcp-unity) 🔌 | MCP plugin connecting the Unity Editor to Cursor, Claude Code, Codex, Windsurf and other IDEs. | 🟣 OSS | 2k |
-| [docs-mcp-server](https://github.com/arabold/docs-mcp-server) 🔌 | Grounded Docs MCP Server: open-source alternative to Context7, Nia, and Ref.Tools — version-aware docs search for AI coding assistants. | 🟣 OSS | 2k |
 | [matlab-mcp-server](https://github.com/matlab/matlab-mcp-server) 🔌 | Run MATLAB® using AI applications with the official MATLAB MCP Server from MathWorks®. | 🟣 OSS | 2k |
-| [ida-mcp](https://github.com/HexRaysSA/ida-mcp) 🔌 | Official MCP server from Hex-Rays for the IDA disassembler. | 🟣 OSS | 1.8k |
+| [docs-mcp-server](https://github.com/arabold/docs-mcp-server) 🔌 | Grounded Docs MCP Server: open-source alternative to Context7, Nia, and Ref.Tools — version-aware docs search for AI coding assistants. | 🟣 OSS | 2k |
+| [ida-mcp](https://github.com/HexRaysSA/ida-mcp) 🔌 | Official MCP server from Hex-Rays for the IDA disassembler. | 🟣 OSS | 1.9k |
 | [mcp-windbg](https://github.com/svnscha/mcp-windbg) 🔌 | MCP server that lets AI assistants analyze crash dumps and debug with WinDbg. | 🟣 OSS | 1.7k |
 | [MCPJungle](https://github.com/mcpjungle/MCPJungle) 🔌 | One place to manage and connect to all your MCP servers. | 🟣 OSS | 1.7k |
 | [MiniMax-MCP](https://github.com/MiniMax-AI/MiniMax-MCP) 🔌 | Official MiniMax MCP server for text-to-speech, image generation and video generation APIs. | 🟣 OSS | 1.6k |
@@ -166,35 +166,35 @@ Generate and edit images, video, music, 3D and design assets.
 | [drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) 🔌 | MCP server for working with Draw.io diagrams. | 🟣 OSS | 1.5k |
 | [drawio-scientific-illustrator](https://github.com/icebird1998/drawio-scientific-illustrator) 🔌 | Live MCP control of a draw.io canvas for step-by-step scientific illustration in Codex. | 🟣 OSS | 1.5k |
 | [rhinomcp](https://github.com/jingcheng-chen/rhinomcp) 🔌 | MCP server that connects Rhino 3D software to AI agents. | 🟣 OSS | 1.3k |
-| [Gearboy](https://github.com/drhelius/Gearboy) 🔌 | Game Boy emulator with an embedded MCP server for external control. | 🟣 OSS | 1.2k |
+| [Gearboy](https://github.com/drhelius/Gearboy) 🔌 | Game Boy emulator with an embedded MCP server for external control. | 🟣 OSS | 1.3k |
+| [Unrealmcp](https://github.com/ChiR24/Unreal_mcp) 🔌 | MCP server letting AI assistants control Unreal Engine via the Automation Bridge. | 🟣 OSS | 1.2k |
 | [Pixelle-MCP](https://github.com/ATH-MaaS/Pixelle-MCP) 🔌 | Multimodal AIGC solution integrating ComfyUI with the Model Context Protocol. | 🟣 OSS | 1.1k |
-| [Unrealmcp](https://github.com/ChiR24/Unreal_mcp) 🔌 | MCP server letting AI assistants control Unreal Engine via the Automation Bridge. | 🟣 OSS | 1.1k |
 
 ## ComfyUI extensions
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) | Extension manager and workflow hub for ComfyUI. | 🟣 OSS | 17.1k |
+| [ComfyUI-Manager](https://github.com/Comfy-Org/ComfyUI-Manager) | Extension manager and workflow hub for ComfyUI. | 🟣 OSS | 17.2k |
 | [ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) | Run WanVideo generation models inside ComfyUI. | 🟣 OSS | 6.9k |
 | [ComfyUI-Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot) | AI-powered ComfyUI assistant for workflow automation and guidance. | 🟣 OSS | 5.6k |
 | [ComfyuiExamples](https://github.com/comfyanonymous/ComfyUI_examples) | Examples of ComfyUI workflows. | 🟣 OSS | 4.8k |
 | [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) | Run quantized GGUF diffusion models natively inside ComfyUI. | 🟣 OSS | 4.4k |
-| [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) | ComfyUI nodes for LTX-Video text and image to video generation. | 🟣 OSS | 4.3k |
+| [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) | ComfyUI nodes for LTX-Video text and image to video generation. | 🟣 OSS | 4.4k |
 | [comfyuicontrolnetaux](https://github.com/Fannovel16/comfyui_controlnet_aux) | ControlNet auxiliary preprocessors for ComfyUI. | 🟣 OSS | 4.3k |
 | [ComfyUI-3D-Pack](https://github.com/MrForExample/ComfyUI-3D-Pack) | Process 3D meshes and textures inside ComfyUI. | 🟣 OSS | 4k |
 | [rgthree-comfy](https://github.com/rgthree/rgthree-comfy) | ComfyUI usability upgrades and workflow nodes. | 🟣 OSS | 3.8k |
 | [ComfyUI-AnimateDiff-Evolved](https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved) | AnimateDiff video generation nodes for ComfyUI. | 🟣 OSS | 3.6k |
-| [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) | Handy utility and experimental nodes for ComfyUI. | 🟣 OSS | 3.5k |
+| [ComfyUI-KJNodes](https://github.com/kijai/ComfyUI-KJNodes) | Handy utility and experimental nodes for ComfyUI. | 🟣 OSS | 3.6k |
 | [ComfyUI-Impact-Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack) | Detection, detailer, and upscaling nodes for ComfyUI. | 🟣 OSS | 3.4k |
 | [ComfyUI-Custom-Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) | UI enhancements and experiments for ComfyUI. | 🟣 OSS | 3.3k |
 | [ComfyUILayerStyle](https://github.com/chflame163/ComfyUI_LayerStyle) | ComfyUI nodes that composite layers and masks for Photoshop-like effects. | 🟣 OSS | 3.2k |
-| [ComfyUIMiniMaxH3Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director) | Multi-segment director extension for MiniMax H3 in ComfyUI. | 🟣 OSS | 3.1k |
-| [ComfyUI-SeedVR2VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | ComfyUI nodes for SeedVR2 diffusion-based video and image upscaling. | 🟣 OSS | 3k |
+| [ComfyUIMiniMaxH3Director](https://github.com/AIMixer/ComfyUI_MiniMaxH3_Director) | Multi-segment director extension for MiniMax H3 in ComfyUI. | 🟣 OSS | 3.2k |
+| [ComfyUI-SeedVR2VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | ComfyUI nodes for SeedVR2 diffusion-based video and image upscaling. | 🟣 OSS | 3.1k |
 | [ComfyUI-nunchaku](https://github.com/nunchux-ai/ComfyUI-nunchaku) | ComfyUI plugin for fast 4-bit quantized diffusion models via Nunchaku. | 🟣 OSS | 2.9k |
 | [ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use) | Simplified nodes and presets making ComfyUI easier to use. | 🟣 OSS | 2.9k |
 | [ComfyUI-to-Python-Extension](https://github.com/pydn/ComfyUI-to-Python-Extension) | Extension that translates ComfyUI workflows into executable Python code. | 🟣 OSS | 2.4k |
-| [ComfyUI-SUPIR](https://github.com/kijai/ComfyUI-SUPIR) | SUPIR upscaling wrapper for ComfyUI. | 🟣 OSS | 2.3k |
 | [ComfyUI-RMBG](https://github.com/1038lab/ComfyUI-RMBG) | ComfyUI nodes for AI background removal and segmentation. | 🟣 OSS | 2.3k |
+| [ComfyUI-SUPIR](https://github.com/kijai/ComfyUI-SUPIR) | SUPIR upscaling wrapper for ComfyUI. | 🟣 OSS | 2.3k |
 | [WhatDreamsCost-ComfyUI](https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI) | Custom nodes and workflows for ComfyUI. | 🟣 OSS | 2.1k |
 | [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | Video workflow nodes: loading, combining, and exporting. | 🟣 OSS | 2k |
 | [was-node-suite-comfyui](https://github.com/WASasquatch/was-node-suite-comfyui) | Extensive suite of nodes for ComfyUI, covering image processing, logic, and files. | 🟣 OSS | 1.9k |
@@ -212,18 +212,18 @@ Generate and edit images, video, music, 3D and design assets.
 | [Comfy-WaveSpeed](https://github.com/chengzeyi/Comfy-WaveSpeed) | Inference optimization solution for ComfyUI image generation workflows. | 🟣 OSS | 1.2k |
 | [ComfyUI-Inpaint-CropAndStitch](https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch) | ComfyUI nodes for cropping and stitching to accelerate the inpainting process. | 🟣 OSS | 1.2k |
 | [ComfyUISonic](https://github.com/smthemex/ComfyUI_Sonic) | ComfyUI extension for audio-driven portrait animation. | 🟣 OSS | 1.1k |
-| [ComfyuiTTPToolset](https://github.com/TTPlanetPig/Comfyui_TTP_Toolset) | Image tiling and modification tools for advanced control in ComfyUI. | 🟣 OSS | 1k |
+| [ComfyuiTTPToolset](https://github.com/TTPlanetPig/Comfyui_TTP_Toolset) | Image tiling and modification tools for advanced control in ComfyUI. | 🟣 OSS | 1.1k |
 | [ComfyUI-Advanced-ControlNet](https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet) | ControlNet scheduling and masking nodes for ComfyUI. | 🟣 OSS | 1k |
 
 ## Image editing, upscaling & restoration
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [upscayl](https://github.com/upscayl/upscayl) | Free open-source AI image upscaler for desktop. | 🟣 OSS | 54.7k |
-| [facefusion](https://github.com/facefusion/facefusion) | Industry-leading face swap and manipulation platform. | 🟣 OSS | 31.2k |
-| [rembg](https://github.com/danielgatis/rembg) | Remove image backgrounds with AI, via CLI or library. | 🟣 OSS | 26.3k |
-| [video2x](https://github.com/k4yt3x/video2x) | ML-based video super-resolution and frame interpolation. | 🟣 OSS | 23.2k |
-| [HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | Lightweight AI ID photo maker. | 🟣 OSS | 21.9k |
+| [upscayl](https://github.com/upscayl/upscayl) | Free open-source AI image upscaler for desktop. | 🟣 OSS | 55.1k |
+| [facefusion](https://github.com/facefusion/facefusion) | Industry-leading face swap and manipulation platform. | 🟣 OSS | 31.3k |
+| [rembg](https://github.com/danielgatis/rembg) | Remove image backgrounds with AI, via CLI or library. | 🟣 OSS | 26.4k |
+| [video2x](https://github.com/k4yt3x/video2x) | ML-based video super-resolution and frame interpolation. | 🟣 OSS | 23.3k |
+| [HivisionIDPhotos](https://github.com/Zeyi-Lin/HivisionIDPhotos) | Lightweight AI ID photo maker. | 🟣 OSS | 22k |
 | [Waifu2x-Extension-GUI](https://github.com/AaronFeng753/Waifu2x-Extension-GUI) | Upscales video, images and GIFs and interpolates video frames using Waifu2x, Real-ESRGAN and RIFE. | 🟣 OSS | 17.4k |
 | [manga-image-translator](https://github.com/zyddnys/manga-image-translator) | OCR plus translation pipeline that rewrites text inside images and manga. | 🟣 OSS | 10.8k |
 | [logocreator](https://github.com/Nutlope/logocreator) | Free open-source AI logo generator powered by Flux. | 🟣 OSS | 9k |
@@ -237,12 +237,12 @@ Generate and edit images, video, music, 3D and design assets.
 | [ml-mgie](https://github.com/apple-aiml-research/ml-mgie) | MLLM-guided image editing model from Apple AI/ML research. | 🟣 OSS | 3.9k |
 | [MagicQuill](https://github.com/robbyant-research/MagicQuill) | Intelligent interactive image editing system powered by multimodal language models. | 🟣 OSS | 3.7k |
 | [QualityScaler](https://github.com/Djdefrag/QualityScaler) | Windows app that upscales images and video with AI on AMD, Intel and NVIDIA GPUs. | 🟣 OSS | 3.3k |
-| [perfectPixel](https://github.com/theamusing/perfectPixel) | Refine and quantize messy AI pixel art into clean, perfect pixels. | 🟣 OSS | 2.4k |
-| [WatermarkRemover-AI](https://github.com/D-Ogi/WatermarkRemover-AI) | AI-powered tool for removing watermarks from images and videos. | 🟣 OSS | 2.2k |
+| [perfectPixel](https://github.com/theamusing/perfectPixel) | Refine and quantize messy AI pixel art into clean, perfect pixels. | 🟣 OSS | 2.5k |
+| [WatermarkRemover-AI](https://github.com/D-Ogi/WatermarkRemover-AI) | AI-powered tool for removing watermarks from images and videos. | 🟣 OSS | 2.3k |
 | [Anime2Sketch](https://github.com/Mukosame/Anime2Sketch) | Sketch extractor that turns anime and illustration images into line drawings. | 🟣 OSS | 2.2k |
 | [flowframes](https://github.com/n00mkrad/flowframes) | Windows GUI for video interpolation using AI models. | 🟣 OSS | 2.1k |
 | [FlashVSR](https://github.com/OpenImagingLab/FlashVSR) | A real-time diffusion-based streaming video super-resolution framework. | 🟣 OSS | 2k |
-| [StableGen](https://github.com/sakalond/StableGen) | Blender plugin that generates 3D textures using generative AI like Stable Diffusion. | 🟣 OSS | 1.9k |
+| [StableGen](https://github.com/sakalond/StableGen) | Blender plugin that generates 3D textures using generative AI like Stable Diffusion. | 🟣 OSS | 2k |
 | [image-matting](https://github.com/pangxiaobin/image-matting) | AI image matting, format conversion, compression, and ID photo generation tool. | 🟣 OSS | 1.8k |
 | [MatAnyone](https://github.com/pq-yang/MatAnyone) | Stable video matting with consistent memory propagation. | 🟣 OSS | 1.7k |
 | [removerized](https://github.com/yossdotpro/removerized) | Browser-based AI image toolkit for background removal and upscaling that runs offline. | 🟣 OSS | 1.6k |
@@ -260,11 +260,11 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Stable Diffusion web UI. | 🟣 OSS | 165.4k |
-| [Fooocus](https://github.com/lllyasviel/Fooocus) | Focus on prompting and generating; Midjourney-style UI for SDXL. | 🟣 OSS | 54.1k |
-| [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Open-source web studio UI for generating AI images and videos across multiple models. | 🟣 OSS | 39.7k |
-| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Creative engine for Stable Diffusion with a pro UI. | 🟣 OSS | 29.4k |
-| [open-higgsfield](https://github.com/wide-trace/open-higgsfield) | Studio for image and video generation with unified prompt and gallery. | 🟣 OSS | 11.9k |
+| [stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Stable Diffusion web UI. | 🟣 OSS | 165.5k |
+| [Fooocus](https://github.com/lllyasviel/Fooocus) | Focus on prompting and generating; Midjourney-style UI for SDXL. | 🟣 OSS | 54.2k |
+| [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Open-source web studio UI for generating AI images and videos across multiple models. | 🟣 OSS | 40.5k |
+| [InvokeAI](https://github.com/invoke-ai/InvokeAI) | Creative engine for Stable Diffusion with a pro UI. | 🟣 OSS | 29.5k |
+| [open-higgsfield](https://github.com/wide-trace/open-higgsfield) | Studio for image and video generation with unified prompt and gallery. | 🟣 OSS | 13.4k |
 | [krita-ai-diffusion](https://github.com/Acly/krita-ai-diffusion) | Krita plugin for AI image generation, inpainting and outpainting. | 🟣 OSS | 11.1k |
 | [easydiffusion](https://github.com/easydiffusion/easydiffusion) | One-click browser UI for generating images from text prompts and images on your own PC. | 🟣 OSS | 10.5k |
 | [StabilityMatrix](https://github.com/LykosAI/StabilityMatrix) | Cross-platform package manager and launcher for Stable Diffusion UIs. | 🟣 OSS | 9.2k |
@@ -279,12 +279,12 @@ Generate and edit images, video, music, 3D and design assets.
 | [gptimageplayground](https://github.com/CookSleep/gpt_image_playground) | Image generation and editing tool supporting GPT Image, Gemini, and Grok. | 🟣 OSS | 4.3k |
 | [HeliosGen](https://github.com/SegFault42/HeliosGen) | A self-hosted desktop application for generative AI tasks. | 🟣 OSS | 3.5k |
 | [nvzhuang](https://github.com/paipiange/nvzhuang) | A platform for AI-generated fashion images and virtual try-on. | 🟣 OSS | 3.3k |
-| [sd-webui-prompt-all-in-one](https://github.com/Physton/sd-webui-prompt-all-in-one) | Stable Diffusion webui extension with prompt input, auto-translation, history and bookmarks. | 🟣 OSS | 3.2k |
 | [notion-avatar](https://github.com/Mayandev/notion-avatar) | AI-powered online tool for making notion-style avatars. | 🟣 OSS | 3.2k |
+| [sd-webui-prompt-all-in-one](https://github.com/Physton/sd-webui-prompt-all-in-one) | Stable Diffusion webui extension with prompt input, auto-translation, history and bookmarks. | 🟣 OSS | 3.2k |
 | [sd-webui-lobe-theme](https://github.com/lobehub/sd-webui-lobe-theme) | Modern customizable theme for the Stable Diffusion web UI with React and TypeScript. | 🟣 OSS | 2.7k |
 | [Stable-Diffusion-Webui-Civitai-Helper](https://github.com/butaixianran/Stable-Diffusion-Webui-Civitai-Helper) | Stable Diffusion WebUI extension for browsing and managing Civitai models. | 🟣 OSS | 2.5k |
-| [ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) | One-click portable ComfyUI installer with a desktop dashboard for packages and environments. | 🟣 OSS | 2.2k |
 | [dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | AI image studio for DeepSeek Harness — generate, edit, and compare images in chat, with 500+ built-in prompts, a gallery, multi-model workflows, and ComfyUI support. | 🟣 OSS | 2.2k |
+| [ComfyUI-Easy-Install](https://github.com/Tavris1/ComfyUI-Easy-Install) | One-click portable ComfyUI installer with a desktop dashboard for packages and environments. | 🟣 OSS | 2.2k |
 | [ComfyUIVNCCS](https://github.com/AHEKOT/ComfyUI_VNCCS) | Visual novel character creation tool with consistent sprite generation. | 🟣 OSS | 1.9k |
 | [sd-webui-regional-prompter](https://github.com/hako-mikan/sd-webui-regional-prompter) | Stable Diffusion WebUI extension that applies separate prompts to divided image regions. | 🟣 OSS | 1.8k |
 | [ComfyUI-Docker](https://github.com/YanWenKun/ComfyUI-Docker) | Dockerfile and startup scripts for running ComfyUI in a container. | 🟣 OSS | 1.7k |
@@ -301,20 +301,20 @@ Generate and edit images, video, music, 3D and design assets.
 | [diffusers](https://github.com/huggingface/diffusers) | State-of-the-art diffusion models for image, video and audio. | 🟣 OSS | 35.2k |
 | [generative-models](https://github.com/Stability-AI/generative-models) | Stability AI generative model releases. | 🟣 OSS | 27.4k |
 | [ml-stable-diffusion](https://github.com/apple-aiml-research/ml-stable-diffusion) | Stable Diffusion with Core ML on Apple Silicon. | 🟣 OSS | 18k |
-| [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | Engine for running and training diffusion models for image and video generation. | 🟣 OSS | 13.5k |
+| [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) | Engine for running and training diffusion models for image and video generation. | 🟣 OSS | 13.6k |
 | [denoising-diffusion-pytorch](https://github.com/lucidrains/denoising-diffusion-pytorch) | PyTorch implementation of the Denoising Diffusion Probabilistic Model. | 🟣 OSS | 10.7k |
 | [Sana](https://github.com/NVlabs/Sana) | Efficient high-resolution text-to-image with linear diffusion transformers. | 🟣 OSS | 10.1k |
 | [Qwen-Image](https://github.com/QwenLM/Qwen-Image) | Image generation foundation model with strong text rendering. | 🟣 OSS | 8.6k |
-| [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) | Pure C/C++ inference for Stable Diffusion, Flux, Wan and other diffusion models. | 🟣 OSS | 8.4k |
+| [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) | Pure C/C++ inference for Stable Diffusion, Flux, Wan and other diffusion models. | 🟣 OSS | 8.5k |
 | [fast-stable-diffusion](https://github.com/TheLastBen/fast-stable-diffusion) | Notebooks and scripts for fast Stable Diffusion and DreamBooth training. | 🟣 OSS | 7.9k |
 | [Bagel](https://github.com/ByteDance-Seed/Bagel) | Open-source unified multimodal model for image generation and editing. | 🟣 OSS | 6.2k |
 | [OmniGen](https://github.com/VectorSpaceLab/OmniGen) | Unified image generation model for multi-task image processing. | 🟣 OSS | 4.3k |
 | [HunyuanDiT](https://github.com/Tencent-Hunyuan/HunyuanDiT) | Multi-resolution diffusion transformer with fine language understanding. | 🟣 OSS | 4.3k |
 | [OmniGen2](https://github.com/VectorSpaceLab/OmniGen2) | Exploration of advanced multimodal generation models. | 🟣 OSS | 4.1k |
 | [PromptEnhancer](https://github.com/Hunyuan-PromptEnhancer/PromptEnhancer) | Prompt-rewriting tool that turns prompts into clearer, structured ones for image generation. | 🟣 OSS | 3.8k |
-| [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) | A 5B-parameter base DiT model featuring high-quality text rendering and layout generation. | 🟣 OSS | 3.3k |
+| [MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) | A 5B-parameter base DiT model featuring high-quality text rendering and layout generation. | 🟣 OSS | 3.4k |
 | [HunyuanImage-3.0](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) | Native multimodal model for image generation from Tencent Hunyuan. | 🟣 OSS | 3.3k |
-| [flux2](https://github.com/black-forest-labs/flux2) | Official inference repository for FLUX.2 image generation models. | 🟣 OSS | 2.9k |
+| [flux2](https://github.com/black-forest-labs/flux2) | Official inference repository for FLUX.2 image generation models. | 🟣 OSS | 3k |
 | [Everlyn-1](https://github.com/Everlyn-Labs/Everlyn-1) | An open autoregressive foundational video AI model. | 🟣 OSS | 2.9k |
 | [mflux](https://github.com/mflux-community/mflux) | Apple MLX implementations of image and video generation models. | 🟣 OSS | 2.8k |
 | [k-diffusion](https://github.com/crowsonkb/k-diffusion) | PyTorch implementation of Karras et al. (2022) diffusion models. | 🟣 OSS | 2.6k |
@@ -336,33 +336,33 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [hypit](https://github.com/hypit-ai/hypit) | Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one. | 🟣 OSS | 33.3k |
-| [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Toolbox of film styles made in code for Claude Code: 59 ready-to-use cinematic looks. | 🟣 OSS | 31.6k |
+| [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Toolbox of film styles made in code for Claude Code: 59 ready-to-use cinematic looks. | 🟣 OSS | 34.1k |
+| [hypit](https://github.com/hypit-ai/hypit) | Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one. | 🟣 OSS | 33.7k |
 | [palmier-pro](https://github.com/palmier-io/palmier-pro) | MacOS video editor built for AI. | 🟣 OSS | 14.9k |
-| [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | Structured 3D latents for scalable and versatile 3D generation. | 🟣 OSS | 14.6k |
-| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Model for 3D generation using native, compact structured latents. | 🟣 OSS | 13.9k |
-| [infinite-canvas](https://github.com/basketikun/infinite-canvas) | Open-source infinite canvas for AI creative work: image and video generation, agent assistant, canvas orchestration and prompt library. | 🟣 OSS | 11.4k |
-| [openfilm](https://github.com/openfilm/openfilm) | The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes. | 🟣 OSS | 11k |
-| [openshorts](https://github.com/mutonby/openshorts) 🔌 🎖️ | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. | 🟣 OSS | 10.7k |
-| [modly](https://github.com/lightningpixel/modly) | Desktop app that generates 3D models from images or prompts with local AI on your GPU. | 🟣 OSS | 9.1k |
+| [microsoft/TRELLIS](https://github.com/microsoft/TRELLIS) | Structured 3D latents for scalable and versatile 3D generation. | 🟣 OSS | 14.7k |
+| [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Model for 3D generation using native, compact structured latents. | 🟣 OSS | 14.1k |
+| [infinite-canvas](https://github.com/basketikun/infinite-canvas) | Open-source infinite canvas for AI creative work: image and video generation, agent assistant, canvas orchestration and prompt library. | 🟣 OSS | 11.5k |
+| [openfilm](https://github.com/openfilm/openfilm) | The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes. | 🟣 OSS | 11.5k |
+| [openshorts](https://github.com/mutonby/openshorts) 🔌 🎖️ | Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. | 🟣 OSS | 10.9k |
+| [modly](https://github.com/lightningpixel/modly) | Desktop app that generates 3D models from images or prompts with local AI on your GPU. | 🟣 OSS | 9.3k |
 | [AI4Animation](https://github.com/sebastianstarke/AI4Animation) | Bringing characters to life with computer brains in Unity. | 🟣 OSS | 9k |
-| [raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make — videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. | 🟣 OSS | 6.5k |
-| [Paper2Slides](https://github.com/HKUDS/Paper2Slides) | Paper2Slides: From Paper to Presentation in One Click". | 🟣 OSS | 3.9k |
+| [raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: tell your AI what to make — videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. | 🟣 OSS | 6.9k |
+| [huashu-motion](https://github.com/alchaincyf/huashu-motion) | Commercial-grade launch films by your coding agent, with music and point-at-frame edits. | 🟣 OSS | 3.9k |
 | [BlenderProc](https://github.com/DLR-RM/BlenderProc) | Procedural Blender pipeline for generating photorealistic training images. | 🟣 OSS | 3.9k |
-| [huashu-motion](https://github.com/alchaincyf/huashu-motion) | Commercial-grade launch films by your coding agent, with music and point-at-frame edits. | 🟣 OSS | 3.8k |
-| [cinecode](https://github.com/sarpstar/cinecode) | Films made with code: an AI coding agent writes and renders short films, YouTube videos, ads and explainers. | 🟣 OSS | 3.6k |
-| [HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0) | Generate explorable 3D worlds from text or images. | 🟣 OSS | 3k |
+| [Paper2Slides](https://github.com/HKUDS/Paper2Slides) | Paper2Slides: From Paper to Presentation in One Click". | 🟣 OSS | 3.9k |
+| [cinecode](https://github.com/sarpstar/cinecode) | Films made with code: an AI coding agent writes and renders short films, YouTube videos, ads and explainers. | 🟣 OSS | 3.7k |
+| [sand3d](https://github.com/Sandflow-ai/sand3d) | 3D modeling library in Python designed for LLM-driven procedural generation. | 🟣 OSS | 3.2k |
+| [HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0) | Generate explorable 3D worlds from text or images. | 🟣 OSS | 3.1k |
 | [lyra](https://github.com/nv-tlabs/lyra) | Open generative 3D world models. | 🟣 OSS | 3k |
 | [HY-World-2.0](https://github.com/Tencent-Hunyuan/HY-World-2.0) | Multi-modal world model for 3D world reconstruction, generation, and simulation. | 🟣 OSS | 3k |
 | [oh-my-ppt](https://github.com/arcsin1/oh-my-ppt) | Describe what you need and let the AI build clean, beautiful HTML slides for you. Local-first. | 🟣 OSS | 2.9k |
-| [sand3d](https://github.com/Sandflow-ai/sand3d) | 3D modeling library in Python designed for LLM-driven procedural generation. | 🟣 OSS | 2.8k |
 | [3DCellForge](https://github.com/huangserva/3DCellForge) | AI-powered interactive 3D model generation, inspection, and presentation studio. | 🟣 OSS | 2.7k |
 | [PartCrafter](https://github.com/wgsxm/PartCrafter) | Structured 3D mesh generation using compositional latent diffusion transformers. | 🟣 OSS | 2.6k |
 | [WorldGen](https://github.com/ZiYang-xie/WorldGen) | Generate Any 3D Scene in Seconds. | 🟣 OSS | 2.3k |
 | [BrickGPT](https://github.com/AvaLovelace1/BrickGPT) | Official code for generating physically stable toy brick models from text prompts. | 🟣 OSS | 1.7k |
+| [image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) | An open-source image-to-3D pipeline for game assets. | 🟣 OSS | 1.6k |
 | [LucidDreamer](https://github.com/luciddreamer-cvlab/LucidDreamer) | Domain-free 3D Gaussian Splatting scene generation from the LucidDreamer paper. | 🟣 OSS | 1.5k |
 | [Hunyuan3D-WorldClaw](https://github.com/Tencent-Hunyuan/Hunyuan3D-WorldClaw) | Agentic pipeline for generating large 3D open worlds. | 🟣 OSS | 1.5k |
-| [image-to-3dlab](https://github.com/Bingeljell/image-to-3dlab) | An open-source image-to-3D pipeline for game assets. | 🟣 OSS | 1.5k |
 | [Roblox/cube](https://github.com/Roblox/cube) | Foundation model for generating 3D shapes and assets from text. | 🟣 OSS | 1.4k |
 | [FastGS](https://github.com/fastgs/FastGS) | Accelerated 3D Gaussian Splatting training achieving 100-second training times. | 🟣 OSS | 1.3k |
 | [deepopen-3d-webs](https://github.com/deepopen-com/deepopen-3d-webs) | Image-driven 3D scene generation with Gaussian splatting and camera trajectory control. | 🟣 OSS | 1.1k |
@@ -371,13 +371,13 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Animate portraits into talking videos from a single photo. | 🟣 OSS | 19.8k |
-| [Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | Open-source offline toolkit for AI avatars and digital human cloning. | 🟣 OSS | 16.9k |
-| [LiveTalking](https://github.com/lipku/LiveTalking) | Real-time interactive streaming digital human with lip-synced talking avatars. | 🟣 OSS | 12.1k |
-| [aigcpanel](https://github.com/modstart-lib/aigcpanel) | One-stop AI digital human system for avatar video synthesis, voice generation, and voice cloning. | 🟣 OSS | 5.9k |
-| [echomimic](https://github.com/antgroup/echomimic) | Lifelike audio-driven portrait animation with editable landmarks. | 🟣 OSS | 4.3k |
+| [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | Animate portraits into talking videos from a single photo. | 🟣 OSS | 20k |
+| [Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | Open-source offline toolkit for AI avatars and digital human cloning. | 🟣 OSS | 17k |
+| [LiveTalking](https://github.com/lipku/LiveTalking) | Real-time interactive streaming digital human with lip-synced talking avatars. | 🟣 OSS | 12.2k |
+| [aigcpanel](https://github.com/modstart-lib/aigcpanel) | One-stop AI digital human system for avatar video synthesis, voice generation, and voice cloning. | 🟣 OSS | 6k |
+| [echomimic](https://github.com/antgroup/echomimic) | Lifelike audio-driven portrait animation with editable landmarks. | 🟣 OSS | 4.4k |
 | [jixiaozhong/Sonic](https://github.com/jixiaozhong/Sonic) | Audio-driven portrait animation with global audio perception. | 🟣 OSS | 3.3k |
-| [rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) | Command-line tool that generates 2D mouth animation from voice recordings. | 🟣 OSS | 2.9k |
+| [rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) | Command-line tool that generates 2D mouth animation from voice recordings. | 🟣 OSS | 3k |
 | [LHM](https://github.com/aigc3d/LHM) | Large animatable human reconstruction model from a single image. | 🟣 OSS | 2.7k |
 | [TalkingHead](https://github.com/met4citizen/TalkingHead) | JavaScript 3D talking heads with real-time lip-sync. | 🟣 OSS | 1.8k |
 | [fantasy-talking](https://github.com/Fantasy-AMAP/fantasy-talking) | Realistic talking portrait generation via coherent motion synthesis. | 🟣 OSS | 1.6k |
@@ -389,7 +389,7 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [ai-toolkit](https://github.com/ostris/ai-toolkit) | Toolkit for fine-tuning diffusion models: LoRA and DreamBooth. | 🟣 OSS | 12.9k |
+| [ai-toolkit](https://github.com/ostris/ai-toolkit) | Toolkit for fine-tuning diffusion models: LoRA and DreamBooth. | 🟣 OSS | 13k |
 | [kohyass](https://github.com/bmaltais/kohya_ss) | GUI for Kohya training scripts: DreamBooth, LoRA, and fine-tuning. | 🟣 OSS | 12.7k |
 | [sd-scripts](https://github.com/kohya-ss/sd-scripts) | Training scripts for DreamBooth, LoRA, and diffusion fine-tuning. | 🟣 OSS | 7.3k |
 | [lora-scripts](https://github.com/Akegarasu/lora-scripts) | LoRA and Dreambooth training scripts and GUI for diffusion models, built on kohya-ss's trainer. | 🟣 OSS | 6.3k |
@@ -405,12 +405,12 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | Local music generation model supporting Mac, AMD, Intel and CUDA devices. | 🟣 OSS | 16.4k |
-| [YuE](https://github.com/multimodal-art-projection/YuE) | Frontier open music generation with lyrics and song structure. | 🟣 OSS | 14.1k |
+| [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | Local music generation model supporting Mac, AMD, Intel and CUDA devices. | 🟣 OSS | 16.9k |
+| [YuE](https://github.com/multimodal-art-projection/YuE) | Frontier open music generation with lyrics and song structure. | 🟣 OSS | 14.2k |
 | [ACE-Step](https://github.com/ace-step/ACE-Step) | Music generation foundation model for creating audio from text prompts. | 🟣 OSS | 5.3k |
 | [stable-audio-tools](https://github.com/Stability-AI/stable-audio-tools) | Conditional audio and music generation models. | 🟣 OSS | 3.9k |
 | [heartlib](https://github.com/HeartMuLa/heartlib) | Open-source music generation model and library from HeartMuLa. | 🟣 OSS | 3.9k |
-| [YuE2-Studio](https://github.com/timoncool/YuE2-Studio) | Local AI song generator with an editable score. | 🟣 OSS | 3.2k |
+| [YuE2-Studio](https://github.com/timoncool/YuE2-Studio) | Local AI song generator with an editable score. | 🟣 OSS | 3.4k |
 | [magenta-realtime](https://github.com/magenta/magenta-realtime) | Open-weights live music generation model. | 🟣 OSS | 2.3k |
 | [magenta-js](https://github.com/magenta/magenta-js) | Magenta.js: Music and Art Generation with Machine Learning in the browser. | 🟣 OSS | 2.1k |
 | [AI-Song-Cover-RVC](https://github.com/ardha27/AI-Song-Cover-RVC) | A toolkit for creating AI song covers using RVC models. | 🟣 OSS | 1.3k |
@@ -419,30 +419,30 @@ Generate and edit images, video, music, 3D and design assets.
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [Open Design](https://github.com/nexu-io/open-design) | Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes t. | 🟣 OSS | 113k |
+| [Open Design](https://github.com/nexu-io/open-design) | Best DeepSeek Harness Design Plugin. The open-source Claude Design alternative. 🖥️ Local-first desktop app. 🖼️ Your coding agent becomes t. | 🟣 OSS | 113.8k |
 
 ## Media ingestion
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download videos from YouTube and 1000+ sites. | 🟣 OSS | 217.2k |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Download videos from YouTube and 1000+ sites. | 🟣 OSS | 219.1k |
 
 ## MCP server
 
 | Tool | What it does | Pricing | ⭐ Stars |
 |------|--------------|---------|---------:|
-| [openscreen](https://github.com/getopenscreen/openscreen) 🔌 🎖️ | Free, open-source screen recorder and video editor that agents drive over stdio (the desktop app's own executable started with mcp): record the screen, trim, zoom… | 🟣 OSS | 9.8k |
-| [clips-studio](https://github.com/ColinGPT9/clips-studio) 🔌 🎖️ | Drive the Clips Kitty desktop clipper over stdio: queue a Twitch, Kick or YouTube VOD or a local video, start the queue, follow the job, list the 9:16 clips it picked… | 🟣 OSS | 909 |
-| [WeftCut](https://github.com/WeftCut/WeftCut) 🔌 🎖️ | Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs. | 🟣 OSS | 813 |
-| [oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) 🔌 🎖️ | Turn raw clips into a finished cut through chat. | 🟣 OSS | 209 |
+| [openscreen](https://github.com/getopenscreen/openscreen) 🔌 🎖️ | Free, open-source screen recorder and video editor that agents drive over stdio (the desktop app's own executable started with mcp): record the screen, trim, zoom… | 🟣 OSS | 10.1k |
+| [clips-studio](https://github.com/ColinGPT9/clips-studio) 🔌 🎖️ | Drive the Clips Kitty desktop clipper over stdio: queue a Twitch, Kick or YouTube VOD or a local video, start the queue, follow the job, list the 9:16 clips it picked… | 🟣 OSS | 943 |
+| [WeftCut](https://github.com/WeftCut/WeftCut) 🔌 🎖️ | Drive the WeftCut desktop video editor: trim and split clips, keyframes, effects, captions, audio mixing, markers and export, with live edits and dry runs. | 🟣 OSS | 863 |
+| [oh-my-cassette](https://github.com/Cassette-Editor/oh-my-cassette) 🔌 🎖️ | Turn raw clips into a finished cut through chat. | 🟣 OSS | 211 |
+| [torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) 🔌 🎖️ | Search and discover movies and TV shows with torrent links, quality scoring, streaming availability and cast/crew metadata. | 🟣 OSS | 22 |
 | [clipkit](https://github.com/clipkit-video/clipkit) 🔌 🎖️ | Compose motion-graphics videos from a single JSON document: author, validate and preview frames, add captions and promo templates, and render MP4s on GPU. | 🟣 OSS | 21 |
-| [torrentclaw-mcp](https://github.com/torrentclaw/torrentclaw-mcp) 🔌 🎖️ | Search and discover movies and TV shows with torrent links, quality scoring, streaming availability and cast/crew metadata. | 🟣 OSS | 20 |
+| [lathe](https://github.com/taddeimania/lathe) 🔌 🎖️ | A free, open-source DAW with its own MCP server: read the session, play any bars, build tracks and plug-in chains, write MIDI in a compact note notation, mix with… | 🟣 OSS | 6 |
 | [labelgrid-mcp](https://github.com/labelgrid/labelgrid-mcp) 🔌 🎖️ | Manage your LabelGrid music distribution catalog, releases, analytics and royalties. | 🟣 OSS | 5 |
-| [lathe](https://github.com/taddeimania/lathe) 🔌 🎖️ | A free, open-source DAW with its own MCP server: read the session, play any bars, build tracks and plug-in chains, write MIDI in a compact note notation, mix with… | 🟣 OSS | 5 |
 | [aidc-ai-mcp](https://github.com/aidc2026ai-melon/aidc-ai-mcp) 🔌 🎖️ | Deterministic AI data-center design for Korea (NVIDIA Rubin era, 22.9 kV intake): rack count, PUE, total MVA, cooling split, CDU planning, cost and timeline. | 🟣 OSS | 4 |
+| [memeboat-mcp](https://github.com/memebo-at/memeboat-mcp) 🔌 🎖️ | Create memes from memebo.at templates: search the catalog, caption a template and get a shareable meme. | 🟣 OSS | 3 |
 | [spicy-mcp](https://github.com/spicyapi-ai/spicy-mcp) 🔌 🎖️ | Official SpicyAPI server: browse 200+ image, video, audio and chat models (Seedance, Kling, Wan, MiniMax, Suno), get exact USD quotes, upload local files, create… | 🟣 OSS | 3 |
 | [m4r-data](https://github.com/luchtan-GIT/m4r-data) 🔌 🎖️ | Music For Robots (The Mechanical Ear) catalog and cognitive calibration enhancer: breaks autoregressive lock-in without compacting context by letting multimodal agents… | 🟣 OSS | 2 |
-| [memeboat-mcp](https://github.com/memebo-at/memeboat-mcp) 🔌 🎖️ | Create memes from memebo.at templates: search the catalog, caption a template and get a shareable meme. | 🟣 OSS | 2 |
 | [nightmarquee-mcp](https://github.com/ant-dev-lab/nightmarquee-mcp) 🔌 🎖️ | Art-directed website prompts as slash commands for hero sections, landing pages, SaaS, portfolios, e-commerce and 3D/WebGL scenes, each with a live demo. | 🟣 OSS | 2 |
 | [picoberry-mcp](https://github.com/UModeler/picoberry-mcp) 🔌 🎖️ | Generate 3D models and images from text or reference images, then remesh, retexture, auto-rig, animate and export GLB/FBX/OBJ via the PicoBerry API. | 🟣 OSS | 2 |
 | [verse-mcp](https://github.com/dev-vinayagastya/verse-mcp) 🔌 🎖️ | Verse Engine: publish 3D scenes, walkthroughs and worlds, from a single product to a whole city, as links that open in any browser, with embed code, private share links… | 🟣 OSS | 2 |
